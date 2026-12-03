@@ -181,8 +181,17 @@
 }
 
 .iconButton:disabled {
+  color: var(--colors-neutral-400);
   cursor: not-allowed;
-  opacity: 0.5;
+  opacity: 1;
+}
+
+.iconButton:disabled img {
+  filter: var(--icons-color-neutral-400-filter);
+}
+
+.neutralIcon img {
+  filter: var(--icons-color-neutral-400-filter);
 }
 
 .iconButton:focus-visible {

@@ -117,7 +117,7 @@ const iconSizes = {
 };
 
 const editingActions = [
-  { label: "Tilføj indhold", icon: "add-item.svg", panel: "items" },
+  { label: "Tilføj indhold", icon: "add-item.svg", panel: "items", className: styles.neutralIcon },
   { label: "Skift farve", icon: "palette.svg", panel: "colors" },
   { label: "Tekstformatering", icon: "A.svg", panel: "typography" },
   { label: "Tilføj checkliste", icon: "checkbox.svg", command: "checklist" },
