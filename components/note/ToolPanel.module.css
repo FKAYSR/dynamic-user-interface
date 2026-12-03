@@ -15,7 +15,7 @@
 .labelError {
   margin: 0;
   color: hsl(0 60% 35%);
-  font-size: 14px;
+  font-size: var(--typography-sizes-14px);
 }
 
 .typographyPanel {
@@ -89,7 +89,7 @@
   background: transparent;
   color: var(--colors-text);
   text-align: left;
-  font: 400 16px/1.4 var(--typography-font-family-tekst, Inter, Arial, sans-serif);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/1.4 var(--typography-font-family-tekst);
   letter-spacing: -0.48px;
   cursor: pointer;
   position: relative;
@@ -188,7 +188,7 @@
 }
 
 .fullScreenLabelHeader h2 {
-  font: 400 16px/24px var(--typography-font-family-tekst, Inter, Arial, sans-serif);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px var(--typography-font-family-tekst);
 }
 
 .fullScreenLabelPanel .labelSearch {
@@ -204,7 +204,7 @@
 }
 
 .fullScreenLabelPanel .labelSearch input {
-  font-size: 16px;
+  font-size: var(--typography-sizes-16px);
   line-height: 24px;
 }
 
@@ -223,7 +223,7 @@
 }
 
 .fullScreenClear span {
-  font-size: 32px;
+  font-size: var(--typography-sizes-24px);
   line-height: 1;
 }
 
@@ -260,7 +260,7 @@
   align-items: center;
   gap: 16px;
   color: var(--colors-text);
-  font: 400 16px/24px var(--typography-font-family-tekst, Inter, Arial, sans-serif);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px var(--typography-font-family-tekst);
 }
 
 .fullScreenLabelRow > img {
@@ -330,7 +330,7 @@
   outline: 0;
   background: transparent;
   color: var(--colors-text);
-  font: 400 16px/24px var(--typography-font-family-tekst, Inter, Arial, sans-serif);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px var(--typography-font-family-tekst);
 }
 
 .labelHeader {
@@ -341,7 +341,7 @@
 
 .labelHeader h2 {
   margin: 0;
-  font: 400 14px/20px var(--typography-font-family-tekst, Inter, Arial, sans-serif);
+  font: var(--typography-weight-regular) var(--typography-sizes-14px)/20px var(--typography-font-family-tekst);
 }
 
 .labelClose {
@@ -395,13 +395,13 @@
   outline: 0;
   background: transparent;
   color: var(--colors-text);
-  font: 400 16px/24px var(--typography-font-family-tekst, Inter, Arial, sans-serif);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px var(--typography-font-family-tekst);
 }
 
 .labelClear {
   width: 24px;
   height: 32px;
-  font-size: 24px;
+  font-size: var(--typography-sizes-24px);
   line-height: 1;
 }
 
@@ -455,14 +455,14 @@
 }
 
 .iconPickerHeader h3 {
-  font: 500 16px/20px var(--typography-font-family-tekst, Inter, Arial, sans-serif);
+  font: 500 var(--typography-sizes-16px)/20px var(--typography-font-family-tekst);
 }
 
 .iconPickerHeader span {
   display: block;
   margin-top: 2px;
   color: var(--colors-neutral-600);
-  font: 400 12px/16px var(--typography-font-family-tekst, Inter, Arial, sans-serif);
+  font: var(--typography-weight-regular) var(--typography-sizes-12px)/16px var(--typography-font-family-tekst);
 }
 
 .iconPickerHeader button {
@@ -471,7 +471,7 @@
   border: 0;
   border-radius: 8px;
   background: transparent;
-  font-size: 26px;
+  font-size: var(--typography-sizes-24px);
   line-height: 1;
   cursor: pointer;
 }
@@ -488,7 +488,7 @@
 
 .iconCategory h4 {
   margin-bottom: 6px;
-  font: 500 14px/18px var(--typography-font-family-tekst, Inter, Arial, sans-serif);
+  font: 500 var(--typography-sizes-14px)/18px var(--typography-font-family-tekst);
   text-transform: capitalize;
 }
 
@@ -536,7 +536,7 @@
   background: transparent;
   color: var(--colors-text);
   text-align: left;
-  font: 400 16px/24px var(--typography-font-family-tekst, Inter, Arial, sans-serif);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px var(--typography-font-family-tekst);
   cursor: pointer;
 }
 
@@ -585,7 +585,7 @@
   display: block;
   padding: 16px 0;
   color: var(--colors-neutral-600);
-  font-size: 14px;
+  font-size: var(--typography-sizes-14px);
 }
 
 .labelCreate {
@@ -593,7 +593,7 @@
   padding: 0 12px;
   margin-top: -8px;
   border-top: 1px solid var(--colors-neutral-300);
-  font: 400 14px/20px var(--typography-font-family-tekst, Inter, Arial, sans-serif);
+  font: var(--typography-weight-regular) var(--typography-sizes-14px)/20px var(--typography-font-family-tekst);
 }
 
 .labelCreate img {
@@ -625,7 +625,7 @@
 
 .paperPanel h2 {
   margin: 0;
-  font: 400 16px/19px var(--typography-font-family-tekst, Inter, Arial, sans-serif);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/19px var(--typography-font-family-tekst);
 }
 
 .paperOptions {
@@ -677,7 +677,7 @@
 
 .colorPanel h2 {
   margin: 0;
-  font: 400 16px/19px var(--typography-font-family-tekst, Inter, Arial, sans-serif);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/19px var(--typography-font-family-tekst);
   letter-spacing: -0.48px;
   color: var(--colors-text);
 }

@@ -33,7 +33,7 @@
 
 .sectionHeading h2 {
   color: var(--colors-text);
-  font-size: 12px;
+  font-size: var(--typography-sizes-12px);
   font-weight: var(--typography-weight-bold);
   line-height: 1;
 }
@@ -44,7 +44,7 @@
   color: var(--colors-neutral-500);
   background: transparent;
   font: inherit;
-  font-size: 12px;
+  font-size: var(--typography-sizes-12px);
   cursor: pointer;
 }
 
@@ -74,7 +74,7 @@
 
 .colorSection h2 {
   color: var(--colors-text);
-  font-size: 12px;
+  font-size: var(--typography-sizes-12px);
   font-weight: var(--typography-weight-bold);
   letter-spacing: 0;
   line-height: 1.2;
