@@ -853,10 +853,12 @@ export default function NotePage({ initialNote = null }) {
         </div>
       )}
       {isDeleting && (
-        <img
+        <Image
           className={styles.paperBall}
           src="/images/curled-paper.svg"
           alt=""
+          width={500}
+          height={500}
           aria-hidden="true"
         />
       )}

@@ -190,6 +190,6 @@
   border-radius: 8px;
   background: hsl(0 70% 95%);
   color: hsl(0 60% 35%);
-  font-size: var(--typography-sizes-12px);
+  font-size: var(--typography-sizes-14px);
   line-height: 1.3;
 }
