@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Keep Dynamic",
+  title: "Dynamiske Noter",
   description: "App lavet i et skole eksamens projekt",
 };
 

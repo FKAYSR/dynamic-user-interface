@@ -6,7 +6,7 @@ import styles from "./page.module.css";
 export const instant = false;
 
 export const metadata = {
-  title: "Log In",
+  title: "Log ind",
 };
 
 // Godkender loginoplysninger og sender brugeren videre til det rette sted.

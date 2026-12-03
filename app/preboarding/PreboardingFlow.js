@@ -55,7 +55,7 @@ export default function PreboardingFlow({
       {step === 1 ? (
         <section className={styles.welcomeCard} data-node-id="545:2464">
           <h1>Velkommen!</h1>
-          <p>Vi er så glade for at du har valgt at bruge Notes.</p>
+          <p>Vi er så glade for, at du har valgt at bruge Dynamiske Noter.</p>
           <p>
             For at sikre den bedste oplevelse, skal du vælge dit personlige
             udseende til appen

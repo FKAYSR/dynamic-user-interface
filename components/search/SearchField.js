@@ -5,7 +5,7 @@ import styles from "./SearchField.module.css";
 
 // Viser et søgefelt med tilbage-link og sender formularen videre til søgeren.
 export default function SearchField({
-  placeholder = "Søg i Keep Noter",
+  placeholder = "Søg i Dynamiske Noter",
   backHref = "/",
   value = "",
   onChange,
