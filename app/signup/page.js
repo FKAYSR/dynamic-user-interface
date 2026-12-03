@@ -6,7 +6,7 @@ import styles from "./page.module.css";
 export const instant = false;
 
 export const metadata = {
-  title: "Sign Up",
+  title: "Tilmeld",
 };
 
 // Opretter en konto og sender den nye bruger videre til onboarding.
