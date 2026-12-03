@@ -106,12 +106,20 @@
 .itemRow:disabled {
   color: var(--colors-neutral-500);
   cursor: default;
+}
+
+.itemRow:disabled span {
   opacity: 0.65;
 }
 
 .itemRow:disabled img {
   filter: grayscale(1);
   opacity: 0.65;
+}
+
+.itemsPanel .itemRow:disabled img {
+  filter: var(--icons-color-neutral-400-filter);
+  opacity: 1;
 }
 
 .itemRow img {

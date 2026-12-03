@@ -100,7 +100,7 @@
 
 .personName {
   overflow: hidden;
-  font-size: var(--typography-sizes-12px);
+  font-size: var(--typography-sizes-14px);
   text-overflow: ellipsis;
   white-space: nowrap;
 }

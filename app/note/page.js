@@ -117,7 +117,7 @@ const iconSizes = {
 };
 
 const editingActions = [
-  { label: "Tilføj indhold", icon: "add-item.svg", panel: "items" },
+  { label: "Tilføj indhold", icon: "add-item.svg", panel: "items", className: styles.neutralIcon },
   { label: "Skift farve", icon: "palette.svg", panel: "colors" },
   { label: "Tekstformatering", icon: "A.svg", panel: "typography" },
   { label: "Tilføj checkliste", icon: "checkbox.svg", command: "checklist" },
@@ -853,10 +853,12 @@ export default function NotePage({ initialNote = null }) {
         </div>
       )}
       {isDeleting && (
-        <img
+        <Image
           className={styles.paperBall}
           src="/images/curled-paper.svg"
           alt=""
+          width={500}
+          height={500}
           aria-hidden="true"
         />
       )}

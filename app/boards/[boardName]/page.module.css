@@ -49,9 +49,9 @@
   max-width: 100%;
   padding: 0 8px;
   overflow: hidden;
-  font-size: var(--typography-sizes-12px);
+  font-size: var(--typography-sizes-16px);
   font-weight: var(--typography-weight-regular);
-  line-height: 15px;
+  line-height: 1.2;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
