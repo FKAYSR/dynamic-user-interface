@@ -1,3 +1,14 @@
+@font-face {
+  font-family: "Shadows Into Light Two";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/ShadowsIntoLightTwo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191,
+    U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
   --colors-background: var(--colors-neutral-50);
   --colors-marked: hsl(196 100% 27%);
@@ -47,6 +58,7 @@
   --typography-sizes-h1: var(--typography-sizes-24px);
   --typography-sizes-h2: var(--typography-sizes-24px);
   --typography-font-family-tekst: var(--font-inter);
+  --font-sticky-note-label: "Shadows Into Light Two";
   --typography-weight-bold: 600;
   --typography-weight-regular: 400;
 
@@ -101,4 +113,66 @@ a {
 :focus-visible {
   outline: 3px solid var(--colors-marked);
   outline-offset: 3px;
+}
+
+::view-transition-group(.note-morph) {
+  animation-duration: 650ms;
+  animation-timing-function: cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+::view-transition-old(.note-morph) {
+  -webkit-mask-image: url("/images/note-peel-sprite.png");
+  mask-image: url("/images/note-peel-sprite.png");
+  mask-mode: alpha;
+  -webkit-mask-size: 1400% 100%;
+  mask-size: 1400% 100%;
+  -webkit-mask-position: 0 0;
+  mask-position: 0 0;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  animation: note-card-peel 420ms steps(13, end) both;
+}
+
+::view-transition-new(.note-morph) {
+  -webkit-mask-image: url("/images/note-peel-sprite.png");
+  mask-image: url("/images/note-peel-sprite.png");
+  mask-mode: alpha;
+  -webkit-mask-size: 1400% 100%;
+  mask-size: 1400% 100%;
+  -webkit-mask-position: 100% 0;
+  mask-position: 100% 0;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  animation: note-card-unpeel 420ms steps(13, end) both;
+}
+
+@keyframes note-card-peel {
+  from {
+    -webkit-mask-position: 0 0;
+    mask-position: 0 0;
+  }
+  to {
+    -webkit-mask-position: 100% 0;
+    mask-position: 100% 0;
+  }
+}
+
+@keyframes note-card-unpeel {
+  from {
+    -webkit-mask-position: 100% 0;
+    mask-position: 100% 0;
+  }
+  to {
+    -webkit-mask-position: 0 0;
+    mask-position: 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(.note-morph),
+  ::view-transition-new(.note-morph) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+  }
 }

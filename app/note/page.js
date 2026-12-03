@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, ViewTransition } from "react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
 import styles from "./page.module.css";
@@ -14,7 +14,6 @@ import PaperLayoutPanel from "../../components/note/PaperLayoutPanel";
 import LabelPanel from "../../components/note/LabelPanel";
 import noteColors from "../../components/note/noteColors";
 import { getNoteBlocks } from "../../components/note/noteContent";
-import { getBoardHref } from "@/components/navigation/boardUtils";
 import { iconPath } from "@/lib/iconPath";
 
 // Normaliserer ét gemt afsnit og genkender også den gamle tjeklistetekst.
@@ -166,9 +165,7 @@ function IconControl({
 export default function NotePage({ initialNote = null }) {
   // Samler editorens tilstand, så alle ændringer kan gemmes som én note.
   const router = useRouter();
-  const returnHref = initialNote?.board?.name
-    ? getBoardHref(initialNote.board)
-    : "/";
+  const returnHref = "/";
   const [title, setTitle] = useState(initialNote?.title ?? "");
   const [titleFocused, setTitleFocused] = useState(false);
   const [blocks, setBlocks] = useState(() =>
@@ -589,7 +586,7 @@ export default function NotePage({ initialNote = null }) {
     underline: Boolean(currentBlock?.underline),
   };
 
-  return (
+  const editor = (
     <main className={styles.screen} style={{ backgroundColor: noteColor }}>
       <h1 className={styles.visuallyHidden}>
         {title || "Redigér note"}
@@ -602,7 +599,7 @@ export default function NotePage({ initialNote = null }) {
           <nav className={styles.noteNav} aria-label="Notehandling" style={{ backgroundColor: noteColor }}>
             <IconControl
               href={returnHref}
-              label={initialNote?.board?.name ? "Tilbage til tavlen" : "Tilbage til forsiden"}
+              label="Tilbage til forsiden"
               icon="arrow-left.svg"
               className={styles.plainButton}
               onClick={async (event) => {
@@ -872,4 +869,14 @@ export default function NotePage({ initialNote = null }) {
       )}
     </main>
   );
+
+  return initialNote?.id ? (
+    <ViewTransition
+      name={`note-${initialNote.id}`}
+      share="note-morph"
+      default="none"
+    >
+      {editor}
+    </ViewTransition>
+  ) : editor;
 }
