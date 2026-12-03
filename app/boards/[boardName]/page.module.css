@@ -26,7 +26,7 @@
   content: "";
   width: 100%;
   height: 0.25rem;
-  border-radius: 9999px;
+  border-radius: var(--full-circle);
   background-color: var(--board-color);
 }
 
@@ -49,8 +49,8 @@
   max-width: 100%;
   padding: 0 8px;
   overflow: hidden;
-  font-size: 12px;
-  font-weight: 400;
+  font-size: var(--typography-sizes-12px);
+  font-weight: var(--typography-weight-regular);
   line-height: 15px;
   text-overflow: ellipsis;
   white-space: nowrap;

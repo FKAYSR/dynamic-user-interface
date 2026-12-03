@@ -48,7 +48,7 @@
 .appName {
   margin: 0;
   color: var(--colors-neutral-600);
-  font-size: 24px;
+  font-size: var(--typography-sizes-24px);
   line-height: 1.2;
 }
 
@@ -69,10 +69,10 @@
   gap: 16px;
   padding: 0 16px;
   border: 0;
-  border-radius: 999px;
+  border-radius: var(--full-circle);
   background: transparent;
   color: var(--colors-text);
-  font: 400 16px/1.2 var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/1.2 var(--typography-font-family-tekst);
   cursor: pointer;
 }
 
@@ -121,8 +121,8 @@
   margin: 0 0 4px;
   padding: 2px 8px;
   border-radius: 4px;
-  font-size: 12px;
-  font-weight: 400;
+  font-size: var(--typography-sizes-12px);
+  font-weight: var(--typography-weight-regular);
   line-height: 1;
 }
 
@@ -153,7 +153,7 @@
   border: 0;
   background: transparent;
   color: var(--colors-text);
-  font: 400 16px/1.2 var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/1.2 var(--typography-font-family-tekst);
   cursor: pointer;
 }
 
@@ -189,11 +189,11 @@
   align-items: center;
   gap: 16px;
   padding: 0 16px;
-  border-radius: 999px;
+  border-radius: var(--full-circle);
   border: 0;
   background: var(--colors-neutral-100);
   color: var(--colors-text);
-  font: 400 16px/1.2 var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/1.2 var(--typography-font-family-tekst);
   cursor: pointer;
 }
 
@@ -224,7 +224,7 @@
   border: 0;
   background: transparent;
   color: var(--colors-text);
-  font: 400 16px/1.2 var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/1.2 var(--typography-font-family-tekst);
   text-align: left;
 }
 
@@ -272,7 +272,7 @@
 
 .modal h2 {
   margin: 0;
-  font-size: 24px;
+  font-size: var(--typography-sizes-24px);
   line-height: 1;
 }
 
@@ -280,15 +280,15 @@
   display: flex;
   flex-direction: column;
   gap: 4px;
-  font-size: 16px;
+  font-size: var(--typography-sizes-16px);
 }
 
 .nameField small,
 .colorChoice span,
 .colorPicker small {
   color: var(--colors-neutral-500);
-  font-size: 14px;
-  font-weight: 400;
+  font-size: var(--typography-sizes-14px);
+  font-weight: var(--typography-weight-regular);
 }
 
 .nameField input {
@@ -299,7 +299,7 @@
   border-radius: var(--s-border-radius);
   background: var(--colors-background);
   color: var(--colors-text);
-  font: 400 16px/1 var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/1 var(--typography-font-family-tekst);
 }
 
 .nameField input:focus {
@@ -335,7 +335,7 @@
 
 .colorPicker small {
   color: var(--colors-neutral-500);
-  font-size: 14px;
+  font-size: var(--typography-sizes-14px);
   line-height: 1.2;
   text-align: center;
 }
@@ -358,8 +358,8 @@
   height: 48px;
   padding: 0 20px;
   border: 0;
-  border-radius: 999px;
-  font: 400 16px/1 var(--typography-font-family-tekst);
+  border-radius: var(--full-circle);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/1 var(--typography-font-family-tekst);
   cursor: pointer;
 }
 
@@ -381,7 +381,7 @@
 
 .formError {
   color: hsl(0 60% 35%);
-  font-size: 13px;
+  font-size: var(--typography-sizes-12px);
 }
 
 .colorBackdrop {
@@ -412,8 +412,8 @@
 
 .colorPanel h2 {
   margin: 0 0 12px;
-  font-size: 16px;
-  font-weight: 400;
+  font-size: var(--typography-sizes-16px);
+  font-weight: var(--typography-weight-regular);
 }
 
 .colorOptions {
@@ -443,7 +443,7 @@
   place-items: center;
   border-radius: 50%;
   background: var(--colors-neutral-50);
-  font-size: 14px;
+  font-size: var(--typography-sizes-14px);
 }
 
 @keyframes sideIn {

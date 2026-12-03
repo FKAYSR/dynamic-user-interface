@@ -678,9 +678,9 @@ export default function NotePage({ initialNote = null }) {
                     rows={1}
                     style={{
                       fontSize: block.heading === "h1"
-                        ? "2rem"
+                        ? "var(--typography-sizes-h1)"
                         : block.heading === "h2"
-                          ? "1.5rem"
+                          ? "var(--typography-sizes-24px)"
                           : undefined,
                       fontWeight: block.heading || block.bold
                         ? "var(--typography-weight-bold)"

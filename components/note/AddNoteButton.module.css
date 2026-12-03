@@ -37,7 +37,7 @@
   display: block;
   width: 1.125rem;
   height: 0.125rem;
-  border-radius: 1rem;
+  border-radius: var(--full-circle);
   background: var(--colors-neutral-800);
 }
 
