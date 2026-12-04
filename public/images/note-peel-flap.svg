@@ -20,7 +20,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_01____0_042_s {
-  animation: kf_Peel_01____0_042_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_01____0_042_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_02____0_048_s_opacity_0 {
   0% {
@@ -48,7 +48,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_02____0_048_s {
-  animation: kf_Peel_02____0_048_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_02____0_048_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_03____0_054_s_opacity_0 {
   0% {
@@ -76,7 +76,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_03____0_054_s {
-  animation: kf_Peel_03____0_054_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_03____0_054_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_04____0_059_s_opacity_0 {
   0% {
@@ -104,7 +104,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_04____0_059_s {
-  animation: kf_Peel_04____0_059_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_04____0_059_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_05____0_065_s_opacity_0 {
   0% {
@@ -132,7 +132,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_05____0_065_s {
-  animation: kf_Peel_05____0_065_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_05____0_065_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_06____0_071_s_opacity_0 {
   0% {
@@ -160,7 +160,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_06____0_071_s {
-  animation: kf_Peel_06____0_071_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_06____0_071_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_07____0_077_s_opacity_0 {
   0% {
@@ -188,7 +188,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_07____0_077_s {
-  animation: kf_Peel_07____0_077_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_07____0_077_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_08____0_083_s_opacity_0 {
   0% {
@@ -216,7 +216,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_08____0_083_s {
-  animation: kf_Peel_08____0_083_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_08____0_083_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_09____0_089_s_opacity_0 {
   0% {
@@ -244,7 +244,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_09____0_089_s {
-  animation: kf_Peel_09____0_089_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_09____0_089_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_10____0_095_s_opacity_0 {
   0% {
@@ -272,7 +272,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_10____0_095_s {
-  animation: kf_Peel_10____0_095_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_10____0_095_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_11____0_100_s_opacity_0 {
   0% {
@@ -300,7 +300,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_11____0_100_s {
-  animation: kf_Peel_11____0_100_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_11____0_100_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_12____0_106_s_opacity_0 {
   0% {
@@ -328,7 +328,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_12____0_106_s {
-  animation: kf_Peel_12____0_106_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_12____0_106_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_13____0_112_s_opacity_0 {
   0% {
@@ -356,7 +356,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_13____0_112_s {
-  animation: kf_Peel_13____0_112_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_13____0_112_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_14____0_118_s_opacity_0 {
   0% {
@@ -384,7 +384,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_14____0_118_s {
-  animation: kf_Peel_14____0_118_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_14____0_118_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_15____0_124_s_opacity_0 {
   0% {
@@ -412,7 +412,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_15____0_124_s {
-  animation: kf_Peel_15____0_124_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_15____0_124_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_16____0_130_s_opacity_0 {
   0% {
@@ -440,7 +440,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_16____0_130_s {
-  animation: kf_Peel_16____0_130_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_16____0_130_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_17____0_135_s_opacity_0 {
   0% {
@@ -468,7 +468,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_17____0_135_s {
-  animation: kf_Peel_17____0_135_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_17____0_135_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_18____0_141_s_opacity_0 {
   0% {
@@ -496,7 +496,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_18____0_141_s {
-  animation: kf_Peel_18____0_141_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_18____0_141_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_19____0_147_s_opacity_0 {
   0% {
@@ -524,7 +524,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_19____0_147_s {
-  animation: kf_Peel_19____0_147_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_19____0_147_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_20____0_153_s_opacity_0 {
   0% {
@@ -552,7 +552,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_20____0_153_s {
-  animation: kf_Peel_20____0_153_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_20____0_153_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_21____0_159_s_opacity_0 {
   0% {
@@ -580,7 +580,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_21____0_159_s {
-  animation: kf_Peel_21____0_159_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_21____0_159_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_22____0_164_s_opacity_0 {
   0% {
@@ -608,7 +608,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_22____0_164_s {
-  animation: kf_Peel_22____0_164_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_22____0_164_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_23____0_170_s_opacity_0 {
   0% {
@@ -636,7 +636,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_23____0_170_s {
-  animation: kf_Peel_23____0_170_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_23____0_170_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_24____0_176_s_opacity_0 {
   0% {
@@ -664,7 +664,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_24____0_176_s {
-  animation: kf_Peel_24____0_176_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_24____0_176_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_25____0_182_s_opacity_0 {
   0% {
@@ -692,7 +692,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_25____0_182_s {
-  animation: kf_Peel_25____0_182_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_25____0_182_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_26____0_188_s_opacity_0 {
   0% {
@@ -720,7 +720,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_26____0_188_s {
-  animation: kf_Peel_26____0_188_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_26____0_188_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_27____0_194_s_opacity_0 {
   0% {
@@ -748,7 +748,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_27____0_194_s {
-  animation: kf_Peel_27____0_194_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_27____0_194_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_28____0_200_s_opacity_0 {
   0% {
@@ -776,7 +776,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_28____0_200_s {
-  animation: kf_Peel_28____0_200_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_28____0_200_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_29____0_205_s_opacity_0 {
   0% {
@@ -804,7 +804,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_29____0_205_s {
-  animation: kf_Peel_29____0_205_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_29____0_205_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_30____0_211_s_opacity_0 {
   0% {
@@ -832,7 +832,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_30____0_211_s {
-  animation: kf_Peel_30____0_211_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_30____0_211_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_31____0_217_s_opacity_0 {
   0% {
@@ -860,7 +860,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_31____0_217_s {
-  animation: kf_Peel_31____0_217_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_31____0_217_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_32____0_223_s_opacity_0 {
   0% {
@@ -888,7 +888,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_32____0_223_s {
-  animation: kf_Peel_32____0_223_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_32____0_223_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_33____0_229_s_opacity_0 {
   0% {
@@ -916,7 +916,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_33____0_229_s {
-  animation: kf_Peel_33____0_229_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_33____0_229_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_34____0_234_s_opacity_0 {
   0% {
@@ -944,7 +944,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_34____0_234_s {
-  animation: kf_Peel_34____0_234_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_34____0_234_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_35____0_240_s_opacity_0 {
   0% {
@@ -972,7 +972,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_35____0_240_s {
-  animation: kf_Peel_35____0_240_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_35____0_240_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_36____0_246_s_opacity_0 {
   0% {
@@ -1000,7 +1000,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_36____0_246_s {
-  animation: kf_Peel_36____0_246_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_36____0_246_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_37____0_252_s_opacity_0 {
   0% {
@@ -1028,7 +1028,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_37____0_252_s {
-  animation: kf_Peel_37____0_252_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_37____0_252_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_38____0_258_s_opacity_0 {
   0% {
@@ -1056,7 +1056,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_38____0_258_s {
-  animation: kf_Peel_38____0_258_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_38____0_258_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_39____0_264_s_opacity_0 {
   0% {
@@ -1084,7 +1084,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_39____0_264_s {
-  animation: kf_Peel_39____0_264_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_39____0_264_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_40____0_269_s_opacity_0 {
   0% {
@@ -1112,7 +1112,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_40____0_269_s {
-  animation: kf_Peel_40____0_269_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_40____0_269_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_41____0_275_s_opacity_0 {
   0% {
@@ -1140,7 +1140,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_41____0_275_s {
-  animation: kf_Peel_41____0_275_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_41____0_275_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_42____0_281_s_opacity_0 {
   0% {
@@ -1168,7 +1168,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_42____0_281_s {
-  animation: kf_Peel_42____0_281_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_42____0_281_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_43____0_287_s_opacity_0 {
   0% {
@@ -1196,7 +1196,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_43____0_287_s {
-  animation: kf_Peel_43____0_287_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_43____0_287_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_44____0_293_s_opacity_0 {
   0% {
@@ -1224,7 +1224,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_44____0_293_s {
-  animation: kf_Peel_44____0_293_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_44____0_293_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_45____0_299_s_opacity_0 {
   0% {
@@ -1252,7 +1252,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_45____0_299_s {
-  animation: kf_Peel_45____0_299_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_45____0_299_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_46____0_304_s_opacity_0 {
   0% {
@@ -1280,7 +1280,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_46____0_304_s {
-  animation: kf_Peel_46____0_304_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_46____0_304_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_47____0_310_s_opacity_0 {
   0% {
@@ -1308,7 +1308,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_47____0_310_s {
-  animation: kf_Peel_47____0_310_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_47____0_310_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_48____0_316_s_opacity_0 {
   0% {
@@ -1336,7 +1336,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_48____0_316_s {
-  animation: kf_Peel_48____0_316_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_48____0_316_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_49____0_322_s_opacity_0 {
   0% {
@@ -1364,7 +1364,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_49____0_322_s {
-  animation: kf_Peel_49____0_322_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_49____0_322_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_50____0_328_s_opacity_0 {
   0% {
@@ -1392,7 +1392,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_50____0_328_s {
-  animation: kf_Peel_50____0_328_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_50____0_328_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_51____0_334_s_opacity_0 {
   0% {
@@ -1420,7 +1420,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_51____0_334_s {
-  animation: kf_Peel_51____0_334_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_51____0_334_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_52____0_339_s_opacity_0 {
   0% {
@@ -1448,7 +1448,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_52____0_339_s {
-  animation: kf_Peel_52____0_339_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_52____0_339_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_53____0_345_s_opacity_0 {
   0% {
@@ -1476,7 +1476,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_53____0_345_s {
-  animation: kf_Peel_53____0_345_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_53____0_345_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_54____0_351_s_opacity_0 {
   0% {
@@ -1504,7 +1504,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_54____0_351_s {
-  animation: kf_Peel_54____0_351_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_54____0_351_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_55____0_357_s_opacity_0 {
   0% {
@@ -1532,7 +1532,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_55____0_357_s {
-  animation: kf_Peel_55____0_357_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_55____0_357_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_56____0_363_s_opacity_0 {
   0% {
@@ -1560,7 +1560,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_56____0_363_s {
-  animation: kf_Peel_56____0_363_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_56____0_363_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_57____0_369_s_opacity_0 {
   0% {
@@ -1588,7 +1588,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_57____0_369_s {
-  animation: kf_Peel_57____0_369_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_57____0_369_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_58____0_374_s_opacity_0 {
   0% {
@@ -1616,7 +1616,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_58____0_374_s {
-  animation: kf_Peel_58____0_374_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_58____0_374_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_59____0_380_s_opacity_0 {
   0% {
@@ -1644,7 +1644,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_59____0_380_s {
-  animation: kf_Peel_59____0_380_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_59____0_380_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_60____0_386_s_opacity_0 {
   0% {
@@ -1672,7 +1672,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_60____0_386_s {
-  animation: kf_Peel_60____0_386_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_60____0_386_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_61____0_392_s_opacity_0 {
   0% {
@@ -1700,7 +1700,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_61____0_392_s {
-  animation: kf_Peel_61____0_392_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_61____0_392_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_62____0_398_s_opacity_0 {
   0% {
@@ -1728,7 +1728,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_62____0_398_s {
-  animation: kf_Peel_62____0_398_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_62____0_398_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_63____0_404_s_opacity_0 {
   0% {
@@ -1756,7 +1756,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_63____0_404_s {
-  animation: kf_Peel_63____0_404_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_63____0_404_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_64____0_409_s_opacity_0 {
   0% {
@@ -1784,7 +1784,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_64____0_409_s {
-  animation: kf_Peel_64____0_409_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_64____0_409_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_65____0_415_s_opacity_0 {
   0% {
@@ -1812,7 +1812,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_65____0_415_s {
-  animation: kf_Peel_65____0_415_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_65____0_415_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_66____0_421_s_opacity_0 {
   0% {
@@ -1840,7 +1840,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_66____0_421_s {
-  animation: kf_Peel_66____0_421_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_66____0_421_s_opacity_0 0.8335s linear infinite;
 }
 @keyframes kf_Peel_67____0_427_s_opacity_0 {
   0% {
@@ -1860,7 +1860,7 @@ svg { overflow: visible; }
   }
 }
 #Peel_67____0_427_s {
-  animation: kf_Peel_67____0_427_s_opacity_0 1.667s linear infinite;
+  animation: kf_Peel_67____0_427_s_opacity_0 0.8335s linear infinite;
 }
 </style>
 <g id="Flap____stationary_card">

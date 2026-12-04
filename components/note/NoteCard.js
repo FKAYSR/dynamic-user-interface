@@ -8,17 +8,19 @@ import { flushSync } from "react-dom";
 import styles from "./NoteCard.module.css";
 import noteColors from "./noteColors";
 import { getNoteText } from "./noteContent";
+import {
+  NOTE_TRANSITION_TIMINGS,
+  rememberNoteTransition,
+} from "./noteTransition";
 
 let cardNavigationInProgress = false;
-const openingTimings = {
-  peel: 375,
-  center: 312.5,
-  reverse: 375,
-  fade: 260,
-  expand: 406.25,
-};
 
-export default function NoteCard({ note, interactive = true }) {
+export default function NoteCard({
+  note,
+  interactive = true,
+  colorOverride,
+  peelMaskImage,
+}) {
   // Displays the note preview as an article or makes the whole card a link.
   const router = useRouter();
   const cardRef = useRef(null);
@@ -41,11 +43,12 @@ export default function NoteCard({ note, interactive = true }) {
     : preview
       ? `Åbn note: ${preview}${content.length > preview.length ? "…" : ""}${labelsDescription}`
       : `Åbn note uden titel eller indhold${labelsDescription}`;
-  const activeColor =
-    noteColors.find((color) => color.id === note.color)
-    ?? noteColors.find((color) => color.value === note.color)
-    ?? noteColors[0];
-  const href = `/note/${note.id}`;
+  const activeColor = colorOverride
+    ? { value: colorOverride }
+    : noteColors.find((color) => color.id === note.color)
+      ?? noteColors.find((color) => color.value === note.color)
+      ?? noteColors[0];
+  const href = interactive ? `/note/${note.id}` : undefined;
 
   useEffect(() => () => {
     if (navigationTimer.current !== null) {
@@ -91,17 +94,36 @@ export default function NoteCard({ note, interactive = true }) {
     }
 
     const rect = cardRef.current.getBoundingClientRect();
+    const cardRect = {
+      top: rect.top,
+      left: rect.left,
+      width: rect.width,
+      height: rect.height,
+    };
+    // Gem kildekortets mål og indhold, så noten kan lukkes tilbage til det.
+    rememberNoteTransition({
+      noteId: note.id,
+      rect: cardRect,
+      viewport: { width: window.innerWidth, height: window.innerHeight },
+      scroll: { left: window.scrollX, top: window.scrollY },
+      note: {
+        title: note.title,
+        content: note.content,
+        color: activeColor.value,
+        labels,
+      },
+    });
     setOpening({
       phase: "peeling",
       run: Date.now(),
-      rect: { top: rect.top, left: rect.left, width: rect.width, height: rect.height },
+      rect: cardRect,
       center: {
         top: (window.innerHeight - rect.height) / 2,
         left: (window.innerWidth - rect.width) / 2,
       },
     });
 
-    await waitForAnimation(openingTimings.peel);
+    await waitForAnimation(NOTE_TRANSITION_TIMINGS.peel);
     setOpeningPhase("moving");
     await new Promise((resolve) => {
       animationFrame.current = window.requestAnimationFrame(() => {
@@ -110,13 +132,13 @@ export default function NoteCard({ note, interactive = true }) {
       });
     });
     setOpeningPhase("centered");
-    await waitForAnimation(openingTimings.center);
+    await waitForAnimation(NOTE_TRANSITION_TIMINGS.center);
     setOpeningPhase("reversing", { reverseRun: Date.now() });
-    await waitForAnimation(openingTimings.reverse);
+    await waitForAnimation(NOTE_TRANSITION_TIMINGS.reverse);
     setOpeningPhase("fading");
-    await waitForAnimation(openingTimings.fade);
+    await waitForAnimation(NOTE_TRANSITION_TIMINGS.fade);
     setOpeningPhase("expanding");
-    await waitForAnimation(openingTimings.expand);
+    await waitForAnimation(NOTE_TRANSITION_TIMINGS.expand);
 
     // Reset before routing so a restored card renders in its passive state.
     flushSync(() => setOpening(null));
@@ -132,11 +154,11 @@ export default function NoteCard({ note, interactive = true }) {
   const maskRun = opening?.phase === "reversing"
     ? opening.reverseRun
     : opening?.run;
-  // The reverse variants play the same frames backward to restore the flat card.
+  // Reverse-SVG'erne afspiller de samme peel-frames baglæns og flader kortet ud.
   const maskSuffix = opening?.phase === "reversing" ? "-reverse" : "";
   const cardClassName = [
     styles.card,
-    isPeeling && styles.flapping,
+    (isPeeling || peelMaskImage) && styles.flapping,
     isFading && styles.fadingContent,
     isExpanding && styles.expandingCard,
   ].filter(Boolean).join(" ");
@@ -151,7 +173,7 @@ export default function NoteCard({ note, interactive = true }) {
         pointerEvents: "none",
         transition: opening.phase === "peeling"
           ? "none"
-          : `top ${openingTimings.center}ms ease, left ${openingTimings.center}ms ease, width ${openingTimings.expand}ms ease, height ${openingTimings.expand}ms ease`,
+          : `top ${NOTE_TRANSITION_TIMINGS.center}ms ease, left ${NOTE_TRANSITION_TIMINGS.center}ms ease, width ${NOTE_TRANSITION_TIMINGS.expand}ms ease, height ${NOTE_TRANSITION_TIMINGS.expand}ms ease`,
       }
     : undefined;
 
@@ -173,6 +195,7 @@ export default function NoteCard({ note, interactive = true }) {
         className={cardClassName}
         style={{
           "--note-color": activeColor.value,
+          ...(peelMaskImage && { "--peel-mask-image": peelMaskImage }),
           // Unique URLs restart the frame animations in the external SVG masks.
           ...(isPeeling && {
             "--peel-mask-image": `url("/images/note-peel-mask${maskSuffix}.svg?run=${maskRun}")`,
