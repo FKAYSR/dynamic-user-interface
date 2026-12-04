@@ -1,0 +1,2337 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="194" height="166" viewBox="0 0 194 166" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style>
+svg { overflow: visible; }
+@keyframes kf_Peel_01____0_042_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  2.38% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  2.39% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_01____0_042_s {
+  animation: kf_Peel_01____0_042_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_02____0_048_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  2.38% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  2.39% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  2.67% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  2.68% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_02____0_048_s {
+  animation: kf_Peel_02____0_048_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_03____0_054_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  2.67% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  2.68% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  2.97% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  2.98% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_03____0_054_s {
+  animation: kf_Peel_03____0_054_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_04____0_059_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  2.97% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  2.98% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  3.26% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  3.27% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_04____0_059_s {
+  animation: kf_Peel_04____0_059_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_05____0_065_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  3.26% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  3.27% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  3.55% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  3.56% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_05____0_065_s {
+  animation: kf_Peel_05____0_065_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_06____0_071_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  3.55% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  3.56% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  3.84% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  3.85% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_06____0_071_s {
+  animation: kf_Peel_06____0_071_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_07____0_077_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  3.84% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  3.85% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  4.13% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  4.14% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_07____0_077_s {
+  animation: kf_Peel_07____0_077_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_08____0_083_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  4.13% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  4.14% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  4.42% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  4.43% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_08____0_083_s {
+  animation: kf_Peel_08____0_083_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_09____0_089_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  4.42% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  4.43% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  4.72% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  4.73% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_09____0_089_s {
+  animation: kf_Peel_09____0_089_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_10____0_095_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  4.72% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  4.73% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.01% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.02% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_10____0_095_s {
+  animation: kf_Peel_10____0_095_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_11____0_100_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.01% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.02% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.3% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.31% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_11____0_100_s {
+  animation: kf_Peel_11____0_100_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_12____0_106_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.3% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.31% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.59% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.6% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_12____0_106_s {
+  animation: kf_Peel_12____0_106_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_13____0_112_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.59% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.6% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.88% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.89% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_13____0_112_s {
+  animation: kf_Peel_13____0_112_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_14____0_118_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.88% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.89% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  6.17% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  6.18% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_14____0_118_s {
+  animation: kf_Peel_14____0_118_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_15____0_124_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  6.17% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  6.18% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  6.47% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  6.48% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_15____0_124_s {
+  animation: kf_Peel_15____0_124_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_16____0_130_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  6.47% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  6.48% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  6.76% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  6.77% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_16____0_130_s {
+  animation: kf_Peel_16____0_130_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_17____0_135_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  6.76% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  6.77% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  7.05% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  7.06% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_17____0_135_s {
+  animation: kf_Peel_17____0_135_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_18____0_141_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  7.05% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  7.06% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  7.34% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  7.35% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_18____0_141_s {
+  animation: kf_Peel_18____0_141_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_19____0_147_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.47% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.48% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.88% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.89% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_19____0_147_s {
+  animation: kf_Peel_19____0_147_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_20____0_153_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.88% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.89% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.3% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.31% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_20____0_153_s {
+  animation: kf_Peel_20____0_153_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_21____0_159_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.3% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.31% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.72% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.73% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_21____0_159_s {
+  animation: kf_Peel_21____0_159_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_22____0_164_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  8.22% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  8.23% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  8.51% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  8.52% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_22____0_164_s {
+  animation: kf_Peel_22____0_164_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_23____0_170_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  8.51% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  8.52% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  8.8% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  8.81% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_23____0_170_s {
+  animation: kf_Peel_23____0_170_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_24____0_176_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  8.8% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  8.81% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.09% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.1% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_24____0_176_s {
+  animation: kf_Peel_24____0_176_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_25____0_182_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.09% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.1% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.38% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.39% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_25____0_182_s {
+  animation: kf_Peel_25____0_182_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_26____0_188_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.38% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.39% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.67% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.68% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_26____0_188_s {
+  animation: kf_Peel_26____0_188_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_27____0_194_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.67% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.68% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.97% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.98% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_27____0_194_s {
+  animation: kf_Peel_27____0_194_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_28____0_200_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.97% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.98% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.26% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.27% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_28____0_200_s {
+  animation: kf_Peel_28____0_200_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_29____0_205_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.26% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.27% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.55% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.56% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_29____0_205_s {
+  animation: kf_Peel_29____0_205_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_30____0_211_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.55% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.56% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.84% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.85% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_30____0_211_s {
+  animation: kf_Peel_30____0_211_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_31____0_217_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.84% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.85% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.13% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.14% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_31____0_217_s {
+  animation: kf_Peel_31____0_217_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_32____0_223_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.13% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.14% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.42% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.43% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_32____0_223_s {
+  animation: kf_Peel_32____0_223_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_33____0_229_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.42% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.43% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.72% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.73% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_33____0_229_s {
+  animation: kf_Peel_33____0_229_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_34____0_234_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.72% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.73% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.01% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.02% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_34____0_234_s {
+  animation: kf_Peel_34____0_234_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_35____0_240_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.01% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.02% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.3% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.31% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_35____0_240_s {
+  animation: kf_Peel_35____0_240_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_36____0_246_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.3% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.31% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.59% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.6% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_36____0_246_s {
+  animation: kf_Peel_36____0_246_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_37____0_252_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.59% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.6% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.88% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.89% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_37____0_252_s {
+  animation: kf_Peel_37____0_252_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_38____0_258_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.88% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.89% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  13.17% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  13.18% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_38____0_258_s {
+  animation: kf_Peel_38____0_258_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_39____0_264_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  13.17% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  13.18% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  13.47% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  13.48% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_39____0_264_s {
+  animation: kf_Peel_39____0_264_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_40____0_269_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  13.47% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  13.48% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  13.76% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  13.77% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_40____0_269_s {
+  animation: kf_Peel_40____0_269_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_41____0_275_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  13.76% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  13.77% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.05% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.06% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_41____0_275_s {
+  animation: kf_Peel_41____0_275_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_42____0_281_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.05% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.06% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.34% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.35% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_42____0_281_s {
+  animation: kf_Peel_42____0_281_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_43____0_287_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.34% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.35% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.63% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.64% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_43____0_287_s {
+  animation: kf_Peel_43____0_287_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_44____0_293_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.63% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.64% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.92% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.93% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_44____0_293_s {
+  animation: kf_Peel_44____0_293_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_45____0_299_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.92% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.93% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  15.22% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  15.23% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_45____0_299_s {
+  animation: kf_Peel_45____0_299_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_46____0_304_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  15.22% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  15.23% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  15.51% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  15.52% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_46____0_304_s {
+  animation: kf_Peel_46____0_304_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_47____0_310_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  15.51% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  15.52% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  15.8% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  15.81% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_47____0_310_s {
+  animation: kf_Peel_47____0_310_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_48____0_316_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  15.8% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  15.81% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.09% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.1% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_48____0_316_s {
+  animation: kf_Peel_48____0_316_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_49____0_322_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.09% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.1% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.38% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.39% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_49____0_322_s {
+  animation: kf_Peel_49____0_322_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_50____0_328_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.38% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.39% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.67% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.68% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_50____0_328_s {
+  animation: kf_Peel_50____0_328_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_51____0_334_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.67% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.68% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.97% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.98% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_51____0_334_s {
+  animation: kf_Peel_51____0_334_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_52____0_339_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.97% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.98% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  17.26% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  17.27% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_52____0_339_s {
+  animation: kf_Peel_52____0_339_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_53____0_345_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  17.26% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  17.27% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  17.55% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  17.56% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_53____0_345_s {
+  animation: kf_Peel_53____0_345_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_54____0_351_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  17.55% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  17.56% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  17.84% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  17.85% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_54____0_351_s {
+  animation: kf_Peel_54____0_351_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_55____0_357_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  17.84% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  17.85% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  18.13% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  18.14% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_55____0_357_s {
+  animation: kf_Peel_55____0_357_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_56____0_363_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  18.13% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  18.14% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  18.42% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  18.43% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_56____0_363_s {
+  animation: kf_Peel_56____0_363_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_57____0_369_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  18.42% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  18.43% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  18.72% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  18.73% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_57____0_369_s {
+  animation: kf_Peel_57____0_369_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_58____0_374_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  18.72% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  18.73% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.01% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.02% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_58____0_374_s {
+  animation: kf_Peel_58____0_374_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_59____0_380_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.01% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.02% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.3% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.31% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_59____0_380_s {
+  animation: kf_Peel_59____0_380_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_60____0_386_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.3% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.31% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.59% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.6% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_60____0_386_s {
+  animation: kf_Peel_60____0_386_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_61____0_392_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.59% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.6% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.88% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.89% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_61____0_392_s {
+  animation: kf_Peel_61____0_392_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_62____0_398_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.88% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.89% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  20.17% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  20.18% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_62____0_398_s {
+  animation: kf_Peel_62____0_398_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_63____0_404_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  20.17% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  20.18% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  20.46% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  20.47% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_63____0_404_s {
+  animation: kf_Peel_63____0_404_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_64____0_409_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  20.46% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  20.47% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  20.76% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  20.77% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_64____0_409_s {
+  animation: kf_Peel_64____0_409_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_65____0_415_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  20.76% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  20.77% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  21.05% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  21.06% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_65____0_415_s {
+  animation: kf_Peel_65____0_415_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_66____0_421_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  21.05% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  21.06% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  21.34% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  21.35% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_66____0_421_s {
+  animation: kf_Peel_66____0_421_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+@keyframes kf_Peel_67____0_427_s_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  21.34% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  21.35% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+#Peel_67____0_427_s {
+  animation: kf_Peel_67____0_427_s_opacity_0 0.8335s linear -0.6555s 1 reverse both;
+}
+</style>
+<g id="Flap____stationary_card">
+<g id="Peel_01____0_042_s" opacity="0">
+<g id="Paperflap" opacity="0" transform="translate(0 139.513)">
+<path d="M11.986 0C11.986 0 3.773 4.15307 0 1.69933C0.444 7.74054 10.654 14.725 27.524 19.0677C43.284 23.032 63.927 24.3537 63.927 24.3537C63.927 24.3537 43.95 20.955 28.412 12.4601C12.874 3.96425 11.986 0 11.986 0Z" id="Paperflap_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_02____0_048_s" opacity="0">
+<g id="Paperflap_2" opacity="0.01" transform="translate(0 164.848)">
+<path d="M0.946179 0C0.946179 0 0.297842 0.0258803 0 0.0105898C0.03505 0.0482353 0.841031 0.0917596 2.17276 0.118822C3.41685 0.143525 5.04642 0.151762 5.04642 0.151762C5.04642 0.151762 3.46943 0.130583 2.24285 0.0776461C1.01628 0.0247032 0.946179 0 0.946179 0Z" id="Paperflap_2_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_03____0_054_s" opacity="0">
+<g id="Paperflap_3" opacity="0.0241325" transform="translate(0 164.412)">
+<path d="M1.86198 0C1.86198 0 0.586122 0.100224 0 0.0410093C0.068974 0.186799 1.65506 0.35535 4.27575 0.460152C6.72401 0.555819 9.93083 0.587715 9.93083 0.587715C9.93083 0.587715 6.82747 0.505697 4.4137 0.300692C1.99993 0.0956677 1.86198 0 1.86198 0Z" id="Paperflap_3_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_04____0_059_s" opacity="0">
+<g id="Paperflap_4" opacity="0.052512" transform="translate(0 163.721)">
+<path d="M2.74665 0C2.74665 0 0.864602 0.218086 0 0.0892352C0.101745 0.406472 2.44142 0.773238 6.30726 1.00128C9.91874 1.20945 14.6492 1.27886 14.6492 1.27886C14.6492 1.27886 10.0714 1.10039 6.51075 0.654302C2.95014 0.208171 2.74665 0 2.74665 0Z" id="Paperflap_4_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_05____0_065_s" opacity="0">
+<g id="Paperflap_5" opacity="0.0901793" transform="translate(0 162.804)">
+<path d="M3.59938 0C3.59938 0 1.13303 0.374521 0 0.153244C0.133333 0.698037 3.19938 1.32789 8.26542 1.71951C12.9981 2.07701 19.1972 2.1962 19.1972 2.1962C19.1972 2.1962 13.1981 1.88971 8.53209 1.12364C3.86605 0.357494 3.59938 0 3.59938 0Z" id="Paperflap_5_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_06____0_071_s" opacity="0">
+<g id="Paperflap_6" opacity="0.135944" transform="translate(0 161.689)">
+<path d="M4.4193 0C4.4193 0 1.39113 0.564584 0 0.231014C0.163705 1.05228 3.92819 2.00177 10.1483 2.59214C15.959 3.13105 23.5702 3.31073 23.5702 3.31073C23.5702 3.31073 16.2046 2.8487 10.4757 1.69387C4.74672 0.538916 4.4193 0 4.4193 0Z" id="Paperflap_6_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_07____0_077_s" opacity="0">
+<g id="Paperflap_7" opacity="0.188615" transform="translate(0 160.407)">
+<path d="M5.20549 0C5.20549 0 1.6386 0.783329 0 0.320518C0.192828 1.45998 4.62701 2.77734 11.9536 3.59645C18.7981 4.34416 27.7634 4.59345 27.7634 4.59345C27.7634 4.59345 19.0874 3.95242 12.3393 2.35015C5.59115 0.747715 5.20549 0 5.20549 0Z" id="Paperflap_7_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_08____0_083_s" opacity="0">
+<g id="Paperflap_8" opacity="0.247001" transform="translate(0 158.985)">
+<path d="M5.95694 0C5.95694 0 1.87515 1.02581 0 0.419736C0.220664 1.91192 5.29495 3.63708 13.6792 4.70974C21.5118 5.68891 31.7712 6.01538 31.7712 6.01538C31.7712 6.01538 21.8428 5.1759 14.1205 3.07764C6.39827 0.979174 5.95694 0 5.95694 0Z" id="Paperflap_8_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_09____0_089_s" opacity="0">
+<g id="Paperflap_9" opacity="0.309912" transform="translate(0 157.452)">
+<path d="M6.67258 0C6.67258 0 2.10042 1.28709 0 0.526643C0.247174 2.39889 5.93106 4.56345 15.3225 5.90931C24.0961 7.13788 35.588 7.54749 35.588 7.54749C35.588 7.54749 24.4669 6.49421 15.8169 3.86152C7.16692 1.22857 6.67258 0 6.67258 0Z" id="Paperflap_9_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_10____0_095_s" opacity="0">
+<g id="Paperflap_10" opacity="0.376157" transform="translate(0 155.839)">
+<path d="M7.35121 0C7.35121 0 2.31404 1.56221 0 0.639215C0.272313 2.91166 6.53428 5.53891 16.8809 7.17246C26.5468 8.66364 39.2075 9.16081 39.2075 9.16081C39.2075 9.16081 26.9553 7.88238 17.4256 4.68694C7.89584 1.49118 7.35121 0 7.35121 0Z" id="Paperflap_10_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_11____0_100_s" opacity="0">
+<g id="Paperflap_11" opacity="0.444546" transform="translate(0 154.174)">
+<path d="M7.99158 0C7.99158 0 2.51562 1.84623 0 0.75543C0.296034 3.44103 7.10348 6.54593 18.3514 8.47647C28.8593 10.2388 42.6229 10.8263 42.6229 10.8263C42.6229 10.8263 29.3033 9.31546 18.9435 5.53907C8.58365 1.76229 7.99158 0 7.99158 0Z" id="Paperflap_11_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_12____0_106_s" opacity="0">
+<g id="Paperflap_12" opacity="0.513887" transform="translate(0 152.485)">
+<path d="M8.59228 0C8.59228 0 2.70471 2.13421 0 0.873264C0.318286 3.97777 7.63742 7.56698 19.7308 9.79865C31.0285 11.8358 45.8267 12.515 45.8267 12.515C45.8267 12.515 31.506 10.7685 20.3674 6.40306C9.22885 2.03718 8.59228 0 8.59228 0Z" id="Paperflap_12_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_13____0_112_s" opacity="0">
+<g id="Paperflap_13" opacity="0.58299" transform="translate(0 150.802)">
+<path d="M9.15177 0C9.15177 0 2.88083 2.4212 0 0.990693C0.339011 4.51266 8.13473 8.58452 21.0156 11.1163C33.049 13.4274 48.8107 14.198 48.8107 14.198C48.8107 14.198 33.5575 12.2166 21.6936 7.26409C9.82979 2.31112 9.15177 0 9.15177 0Z" id="Paperflap_13_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_14____0_118_s" opacity="0">
+<g id="Paperflap_14" opacity="0.650665" transform="translate(0 149.154)">
+<path d="M9.66836 0C9.66836 0 3.04344 2.70225 0 1.10569C0.358147 5.0365 8.59392 9.58102 22.2019 12.4067C34.9145 14.9861 51.5659 15.8461 51.5659 15.8461C51.5659 15.8461 35.4517 13.6347 22.9182 8.10731C10.3847 2.5794 9.66836 0 9.66836 0Z" id="Paperflap_14_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_15____0_124_s" opacity="0">
+<g id="Paperflap_15" opacity="0.715719" transform="translate(0 147.57)">
+<path d="M10.1402 0C10.1402 0 3.19197 2.97243 0 1.21624C0.375625 5.54005 9.0133 10.5389 23.2854 13.6471C36.6183 16.4844 54.0824 17.4304 54.0824 17.4304C54.0824 17.4304 37.1818 14.9979 24.0366 8.9179C10.8914 2.83729 10.1402 0 10.1402 0Z" id="Paperflap_15_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_16____0_130_s" opacity="0">
+<g id="Paperflap_16" opacity="0.776963" transform="translate(0 146.078)">
+<path d="M10.5651 0C10.5651 0 3.32573 3.22678 0 1.32032C0.391366 6.01412 9.39102 11.4408 24.2612 14.8149C38.1529 17.895 56.3488 18.9219 56.3488 18.9219C56.3488 18.9219 38.74 16.2813 25.0439 9.681C11.3479 3.08008 10.5651 0 10.5651 0Z" id="Paperflap_16_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_17____0_135_s" opacity="0">
+<g id="Paperflap_17" opacity="0.833206" transform="translate(0 144.708)">
+<path d="M10.9408 0C10.9408 0 3.444 3.46036 0 1.41589C0.405284 6.44947 9.72498 12.2689 25.1239 15.8873C39.5097 19.1904 58.3526 20.2916 58.3526 20.2916C58.3526 20.2916 40.1176 17.4598 25.9345 10.3818C11.7514 3.30304 10.9408 0 10.9408 0Z" id="Paperflap_17_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_18____0_141_s" opacity="0">
+<g id="Paperflap_18" opacity="0.883257" transform="translate(0 143.489)">
+<path d="M11.2647 0C11.2647 0 3.54593 3.66823 0 1.50095C0.417279 6.83689 10.0128 13.0059 25.8675 16.8417C40.6791 20.3431 60.0797 21.5106 60.0797 21.5106C60.0797 21.5106 41.305 18.5087 26.7021 11.0054C12.0992 3.50146 11.2647 0 11.2647 0Z" id="Paperflap_18_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_19____0_147_s" opacity="0">
+<g id="Paperflap_19" opacity="0.925926" transform="translate(0 142.45)">
+<path d="M11.5335 0C11.5335 0 3.63057 3.84543 0 1.57345C0.427239 7.16717 10.2518 13.6342 26.485 17.6553C41.65 21.3259 61.5138 22.5497 61.5138 22.5497C61.5138 22.5497 42.2909 19.4028 27.3395 11.5371C12.388 3.6706 11.5335 0 11.5335 0Z" id="Paperflap_19_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_20____0_153_s" opacity="0">
+<g id="Paperflap_20" opacity="0.960021" transform="translate(0 141.62)">
+<path d="M11.744 0C11.744 0 3.69681 3.98703 0 1.63139C0.435034 7.43108 10.4389 14.1363 26.9682 18.3054C42.41 22.1112 62.6361 23.38 62.6361 23.38C62.6361 23.38 43.0625 20.1172 27.8383 11.9619C12.614 3.80577 11.744 0 11.744 0Z" id="Paperflap_20_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_21____0_159_s" opacity="0">
+<g id="Paperflap_21" opacity="0.984352" transform="translate(0 141.027)">
+<path d="M11.8919 0C11.8919 0 3.74336 4.08808 0 1.67274C0.440512 7.61942 10.5703 14.4946 27.3078 18.7693C42.944 22.6716 63.4249 23.9726 63.4249 23.9726C63.4249 23.9726 43.6048 20.6271 28.1888 12.2651C12.7729 3.90222 11.8919 0 11.8919 0Z" id="Paperflap_21_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_22____0_164_s" opacity="0">
+<g id="Paperflap_22" opacity="0.997728" transform="translate(0 140.702)">
+<path d="M11.9724 0C11.9724 0 3.76871 4.14363 0 1.69547C0.443495 7.72295 10.6419 14.6915 27.4927 19.0244C43.2348 22.9796 63.8543 24.2983 63.8543 24.2983C63.8543 24.2983 43.9 20.9074 28.3797 12.4317C12.8594 3.95525 11.9724 0 11.9724 0Z" id="Paperflap_22_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_23____0_170_s" opacity="0">
+<g id="Paperflap_23" transform="translate(0 139.502)">
+<path d="M11.9919 0C11.9919 0 3.77486 4.15512 0 1.70017C0.444219 7.74436 10.6592 14.7322 27.5376 19.0771C43.3063 23.0436 63.9585 24.3657 63.9585 24.3657C63.9585 24.3657 43.9716 20.9653 28.426 12.4662C12.8803 3.96621 11.9919 0 11.9919 0Z" id="Paperflap_23_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_24____0_176_s" opacity="0">
+<g id="Paperflap_24" transform="translate(0 139.369)">
+<path d="M12.0572 0C12.0572 0 3.79542 4.17779 0 1.70944C0.446637 7.78661 10.7173 14.8126 27.6875 19.1812C43.5533 23.173 64.3068 24.4986 64.3068 24.4986C64.3068 24.4986 44.2111 21.0797 28.5808 12.5342C12.9505 3.98785 12.0572 0 12.0572 0Z" id="Paperflap_24_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_25____0_182_s" opacity="0">
+<g id="Paperflap_25" transform="translate(0 139.096)">
+<path d="M12.1921 0C12.1921 0 3.83788 4.2246 0 1.72859C0.45163 7.87385 10.8372 14.9786 27.9972 19.3961C44.0632 23.44 65.0261 24.7731 65.0261 24.7731C65.0261 24.7731 44.7056 21.3159 28.9005 12.6747C13.0953 4.03254 12.1921 0 12.1921 0Z" id="Paperflap_25_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_26____0_188_s" opacity="0">
+<g id="Paperflap_26" transform="translate(0 138.689)">
+<path d="M12.3931 0C12.3931 0 3.90118 4.2944 0 1.75715C0.459075 8.00392 11.0159 15.2261 28.4589 19.7165C44.8234 23.8382 66.0984 25.1824 66.0984 25.1824C66.0984 25.1824 45.4428 21.6681 29.3771 12.884C13.3113 4.09916 12.3931 0 12.3931 0Z" id="Paperflap_26_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_27____0_194_s" opacity="0">
+<g id="Paperflap_27" transform="translate(0 138.155)">
+<path d="M12.6571 0C12.6571 0 3.98426 4.38601 0 1.79462C0.468846 8.17465 11.2505 15.5509 29.065 20.1371C45.8214 24.3608 67.506 25.7196 67.506 25.7196C67.506 25.7196 46.4106 22.1303 30.0027 13.1589C13.5948 4.18662 12.6571 0 12.6571 0Z" id="Paperflap_27_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_28____0_200_s" opacity="0">
+<g id="Paperflap_28" transform="translate(0 137.501)">
+<path d="M12.9805 0C12.9805 0 4.08609 4.49829 0 1.84055C0.480822 8.38389 11.538 15.949 29.8077 20.6526C47.0443 25.0013 69.231 26.3779 69.231 26.3779C69.231 26.3779 47.5965 22.6968 30.7693 13.4957C13.9422 4.2938 12.9805 0 12.9805 0Z" id="Paperflap_28_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_29____0_205_s" opacity="0">
+<g id="Paperflap_29" transform="translate(0 136.732)">
+<path d="M13.3601 0C13.3601 0 4.2056 4.63007 0 1.89446C0.494877 8.62946 11.8755 16.4162 30.6794 21.2575C48.4797 25.7531 71.2557 27.1506 71.2557 27.1506C71.2557 27.1506 48.9884 23.3617 31.6692 13.891C14.3499 4.41959 13.3601 0 13.3601 0Z" id="Paperflap_29_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_30____0_211_s" opacity="0">
+<g id="Paperflap_30" transform="translate(0 135.857)">
+<path d="M13.7926 0C13.7926 0 4.34174 4.78018 0 1.95587C0.510889 8.90921 12.2599 16.9484 31.6724 21.9467C50.1148 26.6094 73.562 28.0308 73.562 28.0308C73.562 28.0308 50.5741 24.119 32.6942 14.3414C14.8144 4.56289 13.7926 0 13.7926 0Z" id="Paperflap_30_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_31____0_217_s" opacity="0">
+<g id="Paperflap_31" transform="translate(0 134.882)">
+<path d="M14.2745 0C14.2745 0 4.49346 4.94747 0 2.02431C0.528733 9.22097 12.6882 17.5415 32.7791 22.7147C51.937 27.5638 76.1323 29.0117 76.1323 29.0117C76.1323 29.0117 52.3412 24.9631 33.8366 14.8433C15.332 4.72259 14.2745 0 14.2745 0Z" id="Paperflap_31_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_32____0_223_s" opacity="0">
+<g id="Paperflap_32" transform="translate(0 133.813)">
+<path d="M14.8026 0C14.8026 0 4.65971 5.13078 0 2.0993C0.548285 9.56258 13.1576 18.1915 33.9917 23.5562C53.9337 28.6095 78.9487 30.0866 78.9487 30.0866C78.9487 30.0866 54.2774 25.888 35.0883 15.3932C15.8992 4.89757 14.8026 0 14.8026 0Z" id="Paperflap_32_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_33____0_229_s" opacity="0">
+<g id="Paperflap_33" transform="translate(0 132.658)">
+<path d="M15.3735 0C15.3735 0 4.83943 5.32895 0 2.18036C0.569421 9.93188 13.6651 18.8941 35.3026 24.466C56.0923 29.7399 81.9934 31.2485 81.9934 31.2485C81.9934 31.2485 56.3706 26.8878 36.4415 15.9877C16.5123 5.08674 15.3735 0 15.3735 0Z" id="Paperflap_33_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_34____0_234_s" opacity="0">
+<g id="Paperflap_34" transform="translate(0 131.423)">
+<path d="M15.9838 0C15.9838 0 5.03157 5.54081 0 2.26703C0.592019 10.3267 14.2076 19.6452 36.7041 25.4386C58.4 30.9485 85.2485 32.4908 85.2485 32.4908C85.2485 32.4908 58.6085 27.9567 37.8882 16.6233C17.1679 5.28898 15.9838 0 15.9838 0Z" id="Paperflap_34_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_35____0_240_s" opacity="0">
+<g id="Paperflap_35" transform="translate(0 130.114)">
+<path d="M16.6303 0C16.6303 0 5.23508 5.76521 0 2.35883C0.615954 10.7449 14.7822 20.4408 38.1886 26.4688C60.8442 32.2287 88.6961 33.8066 88.6961 33.8066C88.6961 33.8066 60.9787 29.0889 39.4205 17.2965C17.8622 5.50319 16.6303 0 16.6303 0Z" id="Paperflap_35_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_36____0_246_s" opacity="0">
+<g id="Paperflap_36" transform="translate(0 128.74)">
+<path d="M17.3095 0C17.3095 0 5.44891 6.00098 0 2.45528C0.641102 11.1843 15.386 21.2768 39.7482 27.5512C63.4124 33.5737 92.3186 35.189 92.3186 35.189C92.3186 35.189 63.4692 30.2785 41.0304 18.0038C18.5917 5.72826 17.3095 0 17.3095 0Z" id="Paperflap_36_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_37____0_252_s" opacity="0">
+<g id="Paperflap_37" transform="translate(0 127.306)">
+<path d="M18.0181 0C18.0181 0 5.672 6.24697 0 2.55591C0.667339 11.6427 16.0159 22.1489 41.3755 28.6804C66.0918 34.9769 96.0979 36.6314 96.0979 36.6314C96.0979 36.6314 66.0675 31.5196 42.7101 18.7418C19.3528 5.96307 18.0181 0 18.0181 0Z" id="Paperflap_37_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_38____0_258_s" opacity="0">
+<g id="Paperflap_38" transform="translate(0 125.819)">
+<path d="M18.7528 0C18.7528 0 5.9033 6.50201 0 2.66024C0.694542 12.118 16.6689 23.0532 43.0626 29.8513C68.8698 36.4318 100.016 38.1269 100.016 38.1269C100.016 38.1269 68.7614 32.8064 44.4517 19.5069C20.1419 6.20653 18.7528 0 18.7528 0Z" id="Paperflap_38_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_39____0_264_s" opacity="0">
+<g id="Paperflap_39" transform="translate(0 124.286)">
+<path d="M19.5103 0C19.5103 0 6.14176 6.76494 0 2.7678C0.722587 12.608 17.3422 23.9854 44.8019 31.0583C71.7338 37.9318 104.056 39.6686 104.056 39.6686C104.056 39.6686 71.5387 34.133 46.2471 20.2957C20.9555 6.45752 19.5103 0 19.5103 0Z" id="Paperflap_39_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_40____0_269_s" opacity="0">
+<g id="Paperflap_40" transform="translate(0 122.713)">
+<path d="M20.2872 0C20.2872 0 6.38632 7.03461 0 2.87812C0.751349 13.1105 18.0328 24.9415 46.5858 32.2963C74.6711 39.4701 108.199 41.2498 108.199 41.2498C108.199 41.2498 74.3871 35.4935 48.0885 21.1047C21.7899 6.71494 20.2872 0 20.2872 0Z" id="Paperflap_40_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_41____0_275_s" opacity="0">
+<g id="Paperflap_41" transform="translate(0 121.109)">
+<path d="M21.0801 0C21.0801 0 6.63594 7.30984 0 2.99071C0.780707 13.6234 18.7376 25.9174 48.4065 33.5599C77.6691 41.0402 112.428 42.8636 112.428 42.8636C112.428 42.8636 77.2944 36.8822 49.9679 21.9304C22.6415 6.97768 21.0801 0 21.0801 0Z" id="Paperflap_41_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_42____0_281_s" opacity="0">
+<g id="Paperflap_42" transform="translate(0 119.478)">
+<path d="M21.8857 0C21.8857 0 6.88955 7.58949 0 3.10511C0.810534 14.1446 19.4537 26.9088 50.2564 34.8437C80.7151 42.6355 116.725 44.5034 116.725 44.5034C116.725 44.5034 80.2482 38.2931 51.8775 22.7693C23.5067 7.24463 21.8857 0 21.8857 0Z" id="Paperflap_42_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_43____0_287_s" opacity="0">
+<g id="Paperflap_43" transform="translate(0 117.829)">
+<path d="M22.7006 0C22.7006 0 7.14612 7.87238 0 3.22083C0.840708 14.6718 20.1781 27.9118 52.1278 36.1424C83.7966 44.2493 121.071 46.1621 121.071 46.1621C121.071 46.1621 83.2364 39.7205 53.8092 23.618C24.3821 7.51468 22.7006 0 22.7006 0Z" id="Paperflap_43_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_44____0_293_s" opacity="0">
+<g id="Paperflap_44" transform="translate(0 116.167)">
+<path d="M23.5216 0C23.5216 0 7.40458 8.15737 0 3.33742C0.871105 15.2029 20.9078 28.9223 54.013 37.4507C86.9008 45.8751 125.45 47.8332 125.45 47.8332C125.45 47.8332 86.2467 41.1583 55.7552 24.473C25.2638 7.78673 23.5216 0 23.5216 0Z" id="Paperflap_44_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_45____0_299_s" opacity="0">
+<g id="Paperflap_45" transform="translate(0 114.501)">
+<path d="M24.3453 0C24.3453 0 7.66388 8.44328 0 3.45438C0.901601 15.7357 21.64 29.936 55.9044 38.7633C90.0151 47.5061 129.842 49.5097 129.842 49.5097C129.842 49.5097 89.2667 42.6009 57.7076 25.3307C26.1485 8.05965 24.3453 0 24.3453 0Z" id="Paperflap_45_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_46____0_304_s" opacity="0">
+<g id="Paperflap_46" transform="translate(0 112.835)">
+<path d="M25.1683 0C25.1683 0 7.92297 8.72896 0 3.57125C0.932072 16.2681 22.3715 30.9489 57.7942 40.0748C93.1268 49.1358 134.232 51.1848 134.232 51.1848C134.232 51.1848 92.2843 44.0423 59.6584 26.1877C27.0324 8.33237 25.1683 0 25.1683 0Z" id="Paperflap_46_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_47____0_310_s" opacity="0">
+<g id="Paperflap_47" transform="translate(0 111.177)">
+<path d="M25.9873 0C25.9873 0 8.18079 9.01325 0 3.68754C0.962395 16.7979 23.0995 31.9568 59.6748 41.3799C96.2235 50.7576 138.599 52.8517 138.599 52.8517C138.599 52.8517 95.2872 45.4766 61.5996 27.0406C27.9121 8.60374 25.9873 0 25.9873 0Z" id="Paperflap_47_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_48____0_316_s" opacity="0">
+<g id="Paperflap_48" transform="translate(0 109.535)">
+<path d="M26.7989 0C26.7989 0 8.43631 9.29499 0 3.8028C0.992446 17.3229 23.8209 32.9557 61.5386 42.6733C99.2923 52.3648 142.928 54.5037 142.928 54.5037C142.928 54.5037 98.2631 46.8981 63.5234 27.8858C28.7838 8.87269 26.7989 0 26.7989 0Z" id="Paperflap_48_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_49____0_322_s" opacity="0">
+<g id="Paperflap_49" transform="translate(0 107.914)">
+<path d="M27.5998 0C27.5998 0 8.68845 9.57301 0 3.91653C1.0221 17.841 24.5329 33.9414 63.3777 43.9497C102.321 53.9508 147.2 56.1339 147.2 56.1339C147.2 56.1339 101.2 48.3008 65.4219 28.7199C29.644 9.13809 27.5998 0 27.5998 0Z" id="Paperflap_49_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_50____0_328_s" opacity="0">
+<g id="Paperflap_50" transform="translate(0 106.321)">
+<path d="M28.3867 0C28.3867 0 8.93617 9.84616 0 4.02827C1.05123 18.35 25.2323 34.9099 65.1846 45.2037C105.296 55.509 151.396 57.7355 151.396 57.7355C151.396 57.7355 104.085 49.679 67.2871 29.5393C30.4892 9.39882 28.3867 0 28.3867 0Z" id="Paperflap_50_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_51____0_334_s" opacity="0">
+<g id="Paperflap_51" transform="translate(0 104.764)">
+<path d="M29.1562 0C29.1562 0 9.17842 10.1133 0 4.13754C1.07972 18.8478 25.9163 35.8569 66.9516 46.4299C108.205 57.0328 155.5 59.3017 155.5 59.3017C155.5 59.3017 106.906 51.0267 69.111 30.3407C31.3156 9.65381 29.1562 0 29.1562 0Z" id="Paperflap_51_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_52____0_339_s" opacity="0">
+<g id="Paperflap_52" transform="translate(0 103.249)">
+<path d="M29.905 0C29.905 0 9.41414 10.3732 0 4.24387C1.10745 19.3322 26.5819 36.7785 68.671 47.6231C111.036 58.5155 159.494 60.8258 159.494 60.8258C159.494 60.8258 109.652 52.338 70.8858 31.1204C32.1198 9.90192 29.905 0 29.905 0Z" id="Paperflap_52_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_53____0_345_s" opacity="0">
+<g id="Paperflap_53" transform="translate(0 101.782)">
+<path d="M30.6296 0C30.6296 0 9.64228 10.6247 0 4.34677C1.13428 19.801 27.226 37.6704 70.3351 48.778C113.777 59.9505 163.358 62.3008 163.358 62.3008C163.358 62.3008 112.309 53.6072 72.6036 31.8751C32.8982 10.1421 30.6296 0 30.6296 0Z" id="Paperflap_53_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_54____0_351_s" opacity="0">
+<g id="Paperflap_54" transform="translate(0 100.371)">
+<path d="M31.3269 0C31.3269 0 9.86179 10.8668 0 4.44579C1.16009 20.252 27.8458 38.5285 71.9362 49.8891C116.413 61.3313 167.077 63.72 167.077 63.72C167.077 63.72 114.866 54.8284 74.2564 32.6012C33.6471 10.3731 31.3269 0 31.3269 0Z" id="Paperflap_54_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_55____0_357_s" opacity="0">
+<g id="Paperflap_55" transform="translate(0 99.0221)">
+<path d="M31.9934 0C31.9934 0 10.0716 11.0981 0 4.54043C1.18477 20.6832 28.4383 39.3488 73.4667 50.9513C118.933 62.6511 170.632 65.0766 170.632 65.0766C170.632 65.0766 117.309 55.9958 75.8362 33.2953C34.363 10.594 31.9934 0 31.9934 0Z" id="Paperflap_55_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_56____0_363_s" opacity="0">
+<g id="Paperflap_56" transform="translate(0 97.7423)">
+<path d="M32.6258 0C32.6258 0 10.2707 11.3177 0 4.63024C1.20819 21.0923 29.0004 40.1271 74.9188 51.9591C121.324 63.9034 174.005 66.3638 174.005 66.3638C174.005 66.3638 119.628 57.1033 77.3352 33.9538C35.0422 10.8035 32.6258 0 32.6258 0Z" id="Paperflap_56_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_57____0_369_s" opacity="0">
+<g id="Paperflap_57" transform="translate(0 96.5382)">
+<path d="M33.2208 0C33.2208 0 10.458 11.5242 0 4.71472C1.23021 21.4772 29.5293 40.8594 76.285 52.9072C123.574 65.0816 177.178 67.5748 177.178 67.5748C177.178 67.5748 121.81 58.1453 78.7455 34.5734C35.6812 11.0007 33.2208 0 33.2208 0Z" id="Paperflap_57_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_58____0_374_s" opacity="0">
+<g id="Paperflap_58" transform="translate(0 95.4167)">
+<path d="M33.7749 0C33.7749 0 10.6325 11.7166 0 4.79342C1.25073 21.8356 30.0219 41.5414 77.5575 53.7903C125.669 66.1789 180.133 68.7027 180.133 68.7027C180.133 68.7027 123.842 59.1159 80.059 35.1505C36.2764 11.1843 33.7749 0 33.7749 0Z" id="Paperflap_58_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_59____0_380_s" opacity="0">
+<g id="Paperflap_59" transform="translate(0 94.3845)">
+<path d="M34.285 0C34.285 0 10.793 11.8936 0 4.86584C1.26962 22.1656 30.4752 42.1691 78.7287 54.6031C127.597 67.1889 182.853 69.7408 182.853 69.7408C182.853 69.7408 125.712 60.0091 81.2679 35.6816C36.8242 11.3533 34.285 0 34.285 0Z" id="Paperflap_59_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_60____0_386_s" opacity="0">
+<g id="Paperflap_60" transform="translate(0 93.4484)">
+<path d="M34.7475 0C34.7475 0 10.9386 12.0542 0 4.93152C1.28674 22.4648 30.8864 42.7384 79.7908 55.3402C129.346 68.1048 185.32 70.6823 185.32 70.6823C185.32 70.6823 127.408 60.8192 82.3643 36.1633C37.321 11.5066 34.7475 0 34.7475 0Z" id="Paperflap_60_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_61____0_392_s" opacity="0">
+<g id="Paperflap_61" transform="translate(0 92.6151)">
+<path d="M35.1592 0C35.1592 0 11.0683 12.1971 0 4.98999C1.30199 22.7311 31.2523 43.2451 80.7363 55.9963C130.903 68.9201 187.516 71.5203 187.516 71.5203C187.516 71.5203 128.917 61.5403 83.3402 36.5921C37.7632 11.643 35.1592 0 35.1592 0Z" id="Paperflap_61_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_62____0_398_s" opacity="0">
+<g id="Paperflap_62" transform="translate(0 91.8915)">
+<path d="M35.5168 0C35.5168 0 11.1808 12.3212 0 5.04076C1.31523 22.9624 31.5701 43.6851 81.5573 56.5661C132.255 69.6282 189.423 72.248 189.423 72.248C189.423 72.248 130.228 62.1665 84.1877 36.9644C38.1472 11.7615 35.5168 0 35.5168 0Z" id="Paperflap_62_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_63____0_404_s" opacity="0">
+<g id="Paperflap_63" transform="translate(0 91.2843)">
+<path d="M35.8168 0C35.8168 0 11.2753 12.4253 0 5.08337C1.32633 23.1565 31.8368 44.0544 82.2463 57.0442C133.39 70.2223 191.023 72.8587 191.023 72.8587C191.023 72.8587 131.328 62.692 84.8989 37.2769C38.4695 11.8609 35.8168 0 35.8168 0Z" id="Paperflap_63_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_64____0_409_s">
+<g id="Paperflap_64" transform="translate(0 90.8002)">
+<path d="M36.056 0C36.056 0 11.3506 12.5084 0 5.11733C1.33519 23.3113 32.0495 44.3488 82.7955 57.4254C134.294 70.696 192.299 73.3456 192.299 73.3456C192.299 73.3456 132.205 63.1109 85.4659 37.526C38.7264 11.9401 36.056 0 36.056 0Z" id="Paperflap_64_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_65____0_415_s" opacity="0">
+<g id="Paperflap_65" transform="translate(0 90.4461)">
+<path d="M36.231 0C36.231 0 11.4057 12.5691 0 5.14218C1.34167 23.4244 32.205 44.5641 83.1973 57.7042C134.956 71.0425 193.232 73.7017 193.232 73.7017C193.232 73.7017 132.847 63.4174 85.8807 37.7082C38.9143 11.9981 36.231 0 36.231 0Z" id="Paperflap_65_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_66____0_421_s" opacity="0">
+<g id="Paperflap_66" transform="translate(0 90.2286)">
+<path d="M36.3384 0C36.3384 0 11.4395 12.6064 0 5.15744C1.34565 23.494 32.3005 44.6964 83.4441 57.8755C135.362 71.2552 193.805 73.9204 193.805 73.9204C193.805 73.9204 133.241 63.6056 86.1353 37.8201C39.0297 12.0337 36.3384 0 36.3384 0Z" id="Paperflap_66_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+<g id="Peel_67____0_427_s" opacity="0">
+<g id="Paperflap_67" transform="translate(0 90.1546)">
+<path d="M36.375 0C36.375 0 11.451 12.6191 0 5.16263C1.347 23.5176 32.333 44.7414 83.528 57.9337C135.5 71.3276 194 73.9948 194 73.9948C194 73.9948 133.375 63.6696 86.222 37.8581C39.069 12.0458 36.375 0 36.375 0Z" id="Paperflap_67_bg_0" fill="#fff">
+</path>
+
+</g>
+</g>
+</g>
+</svg>

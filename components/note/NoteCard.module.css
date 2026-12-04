@@ -9,6 +9,23 @@
   text-decoration: none;
 }
 
+.cardSlot {
+  position: relative;
+  width: 100%;
+}
+
+.fadingContent .labelsBox,
+.fadingContent .body {
+  opacity: 0;
+  transition: opacity 125ms ease;
+}
+
+.expandingCard .paper {
+  -webkit-mask-image: none;
+  mask-image: none;
+  box-shadow: none;
+}
+
 .paper {
   position: absolute;
   inset: 0;

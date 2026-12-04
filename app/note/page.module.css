@@ -1,3 +1,19 @@
+.transitionRoot {
+  position: relative;
+  min-height: 100dvh;
+  isolation: isolate;
+}
+
+.homeBackdrop {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  pointer-events: none;
+}
+
 .screen {
   width: 100%;
   min-height: 100dvh;
@@ -7,6 +23,73 @@
   flex-direction: column;
   background: var(--colors-sticky-notes-standard);
   color: var(--colors-text);
+}
+
+.screenAboveBackdrop {
+  position: relative;
+  z-index: 1;
+}
+
+/* Editorens flade krymper over den indlæste forside. */
+.closingScreen {
+  pointer-events: none;
+}
+
+.closingScreen > :not(.closingSurface):not(.closingPreview):not(.closingFlap) {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 125ms ease;
+}
+
+.closingSurface,
+.closingPreview,
+.closingFlap {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.closingSurface {
+  z-index: 0;
+}
+
+.closingScreen > .noteLayout {
+  position: relative;
+  z-index: 1;
+}
+
+.closingPreview {
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 125ms ease;
+}
+
+.closingPreviewVisible {
+  opacity: 1;
+}
+
+.closingSurfacePeeling,
+.closingPreviewPeeling,
+.closingFlap {
+  -webkit-mask-image: var(--closing-peel-mask-image);
+  mask-image: var(--closing-peel-mask-image);
+  mask-mode: alpha;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+.closingFlap {
+  z-index: 3;
+  background-image: linear-gradient(
+    135deg,
+    transparent 0%,
+    rgb(0 0 0 / 13%) 100%
+  );
+  -webkit-mask-image: var(--closing-peel-flap-mask-image);
+  mask-image: var(--closing-peel-flap-mask-image);
+  filter: drop-shadow(0 -1px 2px rgb(0 0 0 / 20%));
 }
 
 .statusBar {
