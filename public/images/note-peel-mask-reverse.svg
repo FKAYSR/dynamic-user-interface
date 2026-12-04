@@ -1,0 +1,1938 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="194" height="166" viewBox="0 0 194 166" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style>
+svg { overflow: visible; }
+@keyframes kf_Peel_01____0_042_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  2.38% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  2.39% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_01____0_042_s____silhouette {
+  animation: kf_Peel_01____0_042_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_02____0_048_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  2.38% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  2.39% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  2.67% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  2.68% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_02____0_048_s____silhouette {
+  animation: kf_Peel_02____0_048_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_03____0_054_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  2.67% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  2.68% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  2.97% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  2.98% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_03____0_054_s____silhouette {
+  animation: kf_Peel_03____0_054_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_04____0_059_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  2.97% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  2.98% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  3.26% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  3.27% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_04____0_059_s____silhouette {
+  animation: kf_Peel_04____0_059_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_05____0_065_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  3.26% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  3.27% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  3.55% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  3.56% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_05____0_065_s____silhouette {
+  animation: kf_Peel_05____0_065_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_06____0_071_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  3.55% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  3.56% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  3.84% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  3.85% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_06____0_071_s____silhouette {
+  animation: kf_Peel_06____0_071_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_07____0_077_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  3.84% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  3.85% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  4.13% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  4.14% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_07____0_077_s____silhouette {
+  animation: kf_Peel_07____0_077_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_08____0_083_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  4.13% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  4.14% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  4.42% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  4.43% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_08____0_083_s____silhouette {
+  animation: kf_Peel_08____0_083_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_09____0_089_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  4.42% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  4.43% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  4.72% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  4.73% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_09____0_089_s____silhouette {
+  animation: kf_Peel_09____0_089_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_10____0_095_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  4.72% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  4.73% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.01% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.02% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_10____0_095_s____silhouette {
+  animation: kf_Peel_10____0_095_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_11____0_100_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.01% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.02% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.3% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.31% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_11____0_100_s____silhouette {
+  animation: kf_Peel_11____0_100_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_12____0_106_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.3% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.31% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.59% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.6% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_12____0_106_s____silhouette {
+  animation: kf_Peel_12____0_106_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_13____0_112_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.59% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.6% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.88% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  5.89% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_13____0_112_s____silhouette {
+  animation: kf_Peel_13____0_112_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_14____0_118_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.88% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  5.89% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  6.17% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  6.18% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_14____0_118_s____silhouette {
+  animation: kf_Peel_14____0_118_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_15____0_124_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  6.17% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  6.18% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  6.47% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  6.48% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_15____0_124_s____silhouette {
+  animation: kf_Peel_15____0_124_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_16____0_130_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  6.47% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  6.48% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  6.76% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  6.77% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_16____0_130_s____silhouette {
+  animation: kf_Peel_16____0_130_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_17____0_135_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  6.76% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  6.77% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  7.05% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  7.06% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_17____0_135_s____silhouette {
+  animation: kf_Peel_17____0_135_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_18____0_141_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  7.05% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  7.06% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  7.34% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  7.35% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_18____0_141_s____silhouette {
+  animation: kf_Peel_18____0_141_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_19____0_147_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.47% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.48% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.88% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.89% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_19____0_147_s____silhouette {
+  animation: kf_Peel_19____0_147_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_20____0_153_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.88% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.89% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.3% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.31% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_20____0_153_s____silhouette {
+  animation: kf_Peel_20____0_153_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_21____0_159_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.3% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.31% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.72% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.73% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_21____0_159_s____silhouette {
+  animation: kf_Peel_21____0_159_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_22____0_164_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  8.22% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  8.23% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  8.51% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  8.52% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_22____0_164_s____silhouette {
+  animation: kf_Peel_22____0_164_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_23____0_170_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  8.51% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  8.52% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  8.8% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  8.81% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_23____0_170_s____silhouette {
+  animation: kf_Peel_23____0_170_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_24____0_176_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  8.8% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  8.81% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.09% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.1% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_24____0_176_s____silhouette {
+  animation: kf_Peel_24____0_176_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_25____0_182_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.09% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.1% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.38% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.39% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_25____0_182_s____silhouette {
+  animation: kf_Peel_25____0_182_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_26____0_188_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.38% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.39% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.67% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.68% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_26____0_188_s____silhouette {
+  animation: kf_Peel_26____0_188_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_27____0_194_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.67% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.68% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.97% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  9.98% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_27____0_194_s____silhouette {
+  animation: kf_Peel_27____0_194_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_28____0_200_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.97% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  9.98% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.26% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.27% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_28____0_200_s____silhouette {
+  animation: kf_Peel_28____0_200_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_29____0_205_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.26% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.27% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.55% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.56% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_29____0_205_s____silhouette {
+  animation: kf_Peel_29____0_205_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_30____0_211_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.55% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.56% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.84% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  10.85% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_30____0_211_s____silhouette {
+  animation: kf_Peel_30____0_211_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_31____0_217_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.84% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  10.85% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.13% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.14% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_31____0_217_s____silhouette {
+  animation: kf_Peel_31____0_217_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_32____0_223_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.13% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.14% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.42% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.43% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_32____0_223_s____silhouette {
+  animation: kf_Peel_32____0_223_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_33____0_229_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.42% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.43% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.72% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  11.73% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_33____0_229_s____silhouette {
+  animation: kf_Peel_33____0_229_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_34____0_234_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.72% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  11.73% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.01% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.02% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_34____0_234_s____silhouette {
+  animation: kf_Peel_34____0_234_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_35____0_240_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.01% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.02% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.3% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.31% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_35____0_240_s____silhouette {
+  animation: kf_Peel_35____0_240_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_36____0_246_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.3% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.31% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.59% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.6% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_36____0_246_s____silhouette {
+  animation: kf_Peel_36____0_246_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_37____0_252_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.59% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.6% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.88% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  12.89% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_37____0_252_s____silhouette {
+  animation: kf_Peel_37____0_252_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_38____0_258_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.88% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  12.89% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  13.17% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  13.18% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_38____0_258_s____silhouette {
+  animation: kf_Peel_38____0_258_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_39____0_264_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  13.17% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  13.18% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  13.47% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  13.48% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_39____0_264_s____silhouette {
+  animation: kf_Peel_39____0_264_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_40____0_269_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  13.47% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  13.48% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  13.76% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  13.77% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_40____0_269_s____silhouette {
+  animation: kf_Peel_40____0_269_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_41____0_275_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  13.76% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  13.77% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.05% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.06% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_41____0_275_s____silhouette {
+  animation: kf_Peel_41____0_275_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_42____0_281_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.05% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.06% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.34% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.35% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_42____0_281_s____silhouette {
+  animation: kf_Peel_42____0_281_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_43____0_287_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.34% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.35% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.63% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.64% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_43____0_287_s____silhouette {
+  animation: kf_Peel_43____0_287_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_44____0_293_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.63% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.64% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.92% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  14.93% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_44____0_293_s____silhouette {
+  animation: kf_Peel_44____0_293_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_45____0_299_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.92% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  14.93% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  15.22% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  15.23% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_45____0_299_s____silhouette {
+  animation: kf_Peel_45____0_299_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_46____0_304_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  15.22% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  15.23% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  15.51% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  15.52% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_46____0_304_s____silhouette {
+  animation: kf_Peel_46____0_304_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_47____0_310_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  15.51% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  15.52% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  15.8% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  15.81% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_47____0_310_s____silhouette {
+  animation: kf_Peel_47____0_310_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_48____0_316_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  15.8% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  15.81% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.09% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.1% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_48____0_316_s____silhouette {
+  animation: kf_Peel_48____0_316_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_49____0_322_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.09% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.1% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.38% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.39% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_49____0_322_s____silhouette {
+  animation: kf_Peel_49____0_322_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_50____0_328_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.38% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.39% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.67% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.68% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_50____0_328_s____silhouette {
+  animation: kf_Peel_50____0_328_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_51____0_334_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.67% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.68% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.97% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  16.98% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_51____0_334_s____silhouette {
+  animation: kf_Peel_51____0_334_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_52____0_339_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.97% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  16.98% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  17.26% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  17.27% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_52____0_339_s____silhouette {
+  animation: kf_Peel_52____0_339_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_53____0_345_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  17.26% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  17.27% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  17.55% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  17.56% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_53____0_345_s____silhouette {
+  animation: kf_Peel_53____0_345_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_54____0_351_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  17.55% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  17.56% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  17.84% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  17.85% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_54____0_351_s____silhouette {
+  animation: kf_Peel_54____0_351_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_55____0_357_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  17.84% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  17.85% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  18.13% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  18.14% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_55____0_357_s____silhouette {
+  animation: kf_Peel_55____0_357_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_56____0_363_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  18.13% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  18.14% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  18.42% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  18.43% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_56____0_363_s____silhouette {
+  animation: kf_Peel_56____0_363_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_57____0_369_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  18.42% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  18.43% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  18.72% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  18.73% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_57____0_369_s____silhouette {
+  animation: kf_Peel_57____0_369_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_58____0_374_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  18.72% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  18.73% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.01% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.02% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_58____0_374_s____silhouette {
+  animation: kf_Peel_58____0_374_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_59____0_380_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.01% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.02% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.3% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.31% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_59____0_380_s____silhouette {
+  animation: kf_Peel_59____0_380_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_60____0_386_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.3% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.31% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.59% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.6% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_60____0_386_s____silhouette {
+  animation: kf_Peel_60____0_386_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_61____0_392_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.59% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.6% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.88% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  19.89% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_61____0_392_s____silhouette {
+  animation: kf_Peel_61____0_392_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_62____0_398_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.88% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  19.89% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  20.17% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  20.18% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_62____0_398_s____silhouette {
+  animation: kf_Peel_62____0_398_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_63____0_404_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  20.17% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  20.18% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  20.46% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  20.47% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_63____0_404_s____silhouette {
+  animation: kf_Peel_63____0_404_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_64____0_409_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  20.46% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  20.47% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  20.76% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  20.77% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_64____0_409_s____silhouette {
+  animation: kf_Peel_64____0_409_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_65____0_415_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  20.76% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  20.77% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  21.05% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  21.06% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_65____0_415_s____silhouette {
+  animation: kf_Peel_65____0_415_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_66____0_421_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  21.05% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  21.06% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  21.34% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  21.35% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+#Peel_66____0_421_s____silhouette {
+  animation: kf_Peel_66____0_421_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+@keyframes kf_Peel_67____0_427_s____silhouette_opacity_0 {
+  0% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  21.34% {
+    animation-timing-function: linear;
+    opacity: 0;
+  }
+  21.35% {
+    animation-timing-function: linear;
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+#Peel_67____0_427_s____silhouette {
+  animation: kf_Peel_67____0_427_s____silhouette_opacity_0 1.667s linear -1.311s 1 reverse both;
+}
+</style>
+<mask id="mask0_3114_1265" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="194" height="166">
+<g id="Paper_silhouette____animated_mask">
+<path id="Peel_01____0_042_s____silhouette" opacity="0" d="M97.552 165H194V0H0V165H97.552Z" fill="#FBADC4"/>
+<path id="Peel_02____0_048_s____silhouette" opacity="0" d="M0 164.859V0H194V165H5.04642C5.04642 165 3.41685 164.992 2.17276 164.967C0.841031 164.94 0.03505 164.896 0 164.859Z" fill="#FBADC4"/>
+<path id="Peel_03____0_054_s____silhouette" opacity="0" d="M0 164.453V0H194V165H9.93083C9.93083 165 6.72401 164.968 4.27575 164.872C1.65506 164.768 0.068974 164.599 0 164.453Z" fill="#FBADC4"/>
+<path id="Peel_04____0_059_s____silhouette" opacity="0" d="M0 163.81V0H194V165H14.6492C14.6492 165 9.91874 164.931 6.30726 164.722C2.44142 164.494 0.101745 164.128 0 163.81Z" fill="#FBADC4"/>
+<path id="Peel_05____0_065_s____silhouette" opacity="0" d="M0 162.957V0H194V165H19.1972C19.1972 165 12.9981 164.881 8.26542 164.523C3.19938 164.132 0.133333 163.502 0 162.957Z" fill="#FBADC4"/>
+<path id="Peel_06____0_071_s____silhouette" opacity="0" d="M0 161.92V0H194V165H23.5702C23.5702 165 15.959 164.82 10.1483 164.281C3.92819 163.691 0.163705 162.742 0 161.92Z" fill="#FBADC4"/>
+<path id="Peel_07____0_077_s____silhouette" opacity="0" d="M0 160.727V0H194V165H27.7634C27.7634 165 18.7981 164.751 11.9536 164.003C4.62701 163.184 0.192828 161.867 0 160.727Z" fill="#FBADC4"/>
+<path id="Peel_08____0_083_s____silhouette" opacity="0" d="M0 159.404V0H194V165H31.7712C31.7712 165 21.5118 164.674 13.6792 163.694C5.29495 162.622 0.220664 160.897 0 159.404Z" fill="#FBADC4"/>
+<path id="Peel_09____0_089_s____silhouette" opacity="0" d="M0 157.979V0H194V165H35.588C35.588 165 24.0961 164.59 15.3225 163.362C5.93106 162.016 0.247174 159.851 0 157.979Z" fill="#FBADC4"/>
+<path id="Peel_10____0_095_s____silhouette" opacity="0" d="M0 156.478V0H194V165H39.2075C39.2075 165 26.5468 164.503 16.8809 163.012C6.53428 161.378 0.272313 158.751 0 156.478Z" fill="#FBADC4"/>
+<path id="Peel_11____0_100_s____silhouette" opacity="0" d="M0 154.929V0H194V165H42.6229C42.6229 165 28.8593 164.412 18.3514 162.65C7.10348 160.72 0.296034 157.615 0 154.929Z" fill="#FBADC4"/>
+<path id="Peel_12____0_106_s____silhouette" opacity="0" d="M0 153.358V0H194V165H45.8267C45.8267 165 31.0285 164.321 19.7308 162.284C7.63742 160.052 0.318286 156.463 0 153.358Z" fill="#FBADC4"/>
+<path id="Peel_13____0_112_s____silhouette" opacity="0" d="M0 151.793V0H194V165H48.8107C48.8107 165 33.049 164.229 21.0156 161.918C8.13473 159.387 0.339011 155.315 0 151.793Z" fill="#FBADC4"/>
+<path id="Peel_14____0_118_s____silhouette" opacity="0" d="M0 150.26V0H194V165H51.5659C51.5659 165 34.9145 164.14 22.2019 161.561C8.59392 158.735 0.358147 154.19 0 150.26Z" fill="#FBADC4"/>
+<path id="Peel_15____0_124_s____silhouette" opacity="0" d="M0 148.786V0H194V165H54.0824C54.0824 165 36.6183 164.054 23.2854 161.217C9.0133 158.109 0.375625 153.11 0 148.786Z" fill="#FBADC4"/>
+<path id="Peel_16____0_130_s____silhouette" opacity="0" d="M0 147.398V0H194V165H56.3488C56.3488 165 38.1529 163.973 24.2612 160.893C9.39102 157.519 0.391366 152.092 0 147.398Z" fill="#FBADC4"/>
+<path id="Peel_17____0_135_s____silhouette" opacity="0" d="M0 146.124V0H194V165H58.3526C58.3526 165 39.5097 163.899 25.1239 160.596C9.72498 156.977 0.405284 151.158 0 146.124Z" fill="#FBADC4"/>
+<path id="Peel_18____0_141_s____silhouette" opacity="0" d="M0 144.99V0H194V165H60.0797C60.0797 165 40.6791 163.833 25.8675 160.331C10.0128 156.495 0.417279 150.326 0 144.99Z" fill="#FBADC4"/>
+<path id="Peel_19____0_147_s____silhouette" opacity="0" d="M0 144.024V0H194V165H61.5138C61.5138 165 41.65 163.776 26.485 160.106C10.2518 156.085 0.427239 149.617 0 144.024Z" fill="#FBADC4"/>
+<path id="Peel_20____0_153_s____silhouette" opacity="0" d="M0 143.251V0H194V165H62.6361C62.6361 165 42.41 163.731 26.9682 159.925C10.4389 155.756 0.435034 149.051 0 143.251Z" fill="#FBADC4"/>
+<path id="Peel_21____0_159_s____silhouette" opacity="0" d="M0 142.7V0H194V165H63.4249C63.4249 165 42.944 163.699 27.3078 159.797C10.5703 155.522 0.440512 148.647 0 142.7Z" fill="#FBADC4"/>
+<path id="Peel_22____0_164_s____silhouette" opacity="0" d="M0 142.397V0H194V165H63.8543C63.8543 165 43.2348 163.681 27.4927 159.726C10.6419 155.393 0.443495 148.425 0 142.397Z" fill="#FBADC4"/>
+<path id="Peel_23____0_170_s____silhouette" opacity="0" d="M0 141.202V0H194V165L63.9585 163.867C63.9585 163.867 43.3063 162.545 27.5376 158.579C10.6592 154.234 0.444219 147.246 0 141.202Z" fill="#FBADC4"/>
+<path id="Peel_24____0_176_s____silhouette" opacity="0" d="M0 141.079V0H194V164.998L64.3068 163.868C64.3068 163.868 43.5533 162.542 27.6875 158.551C10.7173 154.182 0.446637 147.156 0 141.079Z" fill="#FBADC4"/>
+<path id="Peel_25____0_182_s____silhouette" opacity="0" d="M0 140.825V0H194V164.993L65.0261 163.87C65.0261 163.87 44.0632 162.536 27.9972 158.493C10.8372 154.075 0.45163 146.97 0 140.825Z" fill="#FBADC4"/>
+<path id="Peel_26____0_188_s____silhouette" opacity="0" d="M0 140.447V0H194V164.986L66.0984 163.872C66.0984 163.872 44.8234 162.528 28.4589 158.406C11.0159 153.916 0.459075 146.693 0 140.447Z" fill="#FBADC4"/>
+<path id="Peel_27____0_194_s____silhouette" opacity="0" d="M0 139.95V0H194V164.977L67.506 163.875C67.506 163.875 45.8214 162.516 29.065 158.292C11.2505 153.706 0.468846 146.33 0 139.95Z" fill="#FBADC4"/>
+<path id="Peel_28____0_200_s____silhouette" opacity="0" d="M0 139.341V0H194V164.965L69.231 163.879C69.231 163.879 47.0443 162.502 29.8077 158.153C11.538 153.45 0.480822 145.885 0 139.341Z" fill="#FBADC4"/>
+<path id="Peel_29____0_205_s____silhouette" opacity="0" d="M0 138.627V0H194V164.952L71.2557 163.883C71.2557 163.883 48.4797 162.486 30.6794 157.99C11.8755 153.149 0.494877 145.362 0 138.627Z" fill="#FBADC4"/>
+<path id="Peel_30____0_211_s____silhouette" opacity="0" d="M0 137.813V0H194V164.937L73.562 163.888C73.562 163.888 50.1148 162.467 31.6724 157.804C12.2599 152.806 0.510889 144.766 0 137.813Z" fill="#FBADC4"/>
+<path id="Peel_31____0_217_s____silhouette" opacity="0" d="M0 136.906V0H194V164.92L76.1323 163.894C76.1323 163.894 51.937 162.446 32.7791 157.597C12.6882 152.423 0.528733 144.103 0 136.906Z" fill="#FBADC4"/>
+<path id="Peel_32____0_223_s____silhouette" opacity="0" d="M0 135.912V0H194V164.902L78.9487 163.9C78.9487 163.9 53.9337 162.423 33.9917 157.369C13.1576 152.005 0.548285 143.376 0 135.912Z" fill="#FBADC4"/>
+<path id="Peel_33____0_229_s____silhouette" opacity="0" d="M0 134.838V0H194V164.882L81.9934 163.906C81.9934 163.906 56.0923 162.398 35.3026 157.124C13.6651 151.552 0.569421 142.59 0 134.838Z" fill="#FBADC4"/>
+<path id="Peel_34____0_234_s____silhouette" opacity="0" d="M0 133.69V0H194V164.861L85.2485 163.913C85.2485 163.913 58.4 162.371 36.7041 156.861C14.2076 151.068 0.592019 141.749 0 133.69Z" fill="#FBADC4"/>
+<path id="Peel_35____0_240_s____silhouette" opacity="0" d="M0 132.473V0H194V164.838L88.6961 163.921C88.6961 163.921 60.8442 162.343 38.1886 156.583C14.7822 150.555 0.615954 140.859 0 132.473Z" fill="#FBADC4"/>
+<path id="Peel_36____0_246_s____silhouette" opacity="0" d="M0 131.195V0H194V164.814L92.3186 163.929C92.3186 163.929 63.4124 162.313 39.7482 156.291C15.386 150.016 0.641102 139.924 0 131.195Z" fill="#FBADC4"/>
+<path id="Peel_37____0_252_s____silhouette" opacity="0" d="M0 129.861V0H194V164.79L96.0979 163.937C96.0979 163.937 66.0918 162.282 41.3755 155.986C16.0159 149.454 0.667339 138.948 0 129.861Z" fill="#FBADC4"/>
+<path id="Peel_38____0_258_s____silhouette" opacity="0" d="M0 128.479V0H194V164.764L100.016 163.945C100.016 163.945 68.8698 162.25 43.0626 155.67C16.6689 148.872 0.694542 137.937 0 128.479Z" fill="#FBADC4"/>
+<path id="Peel_39____0_264_s____silhouette" opacity="0" d="M0 127.053V0H194V164.738L104.056 163.954C104.056 163.954 71.7338 162.217 44.8019 155.344C17.3422 148.271 0.722587 136.894 0 127.053Z" fill="#FBADC4"/>
+<path id="Peel_40____0_269_s____silhouette" opacity="0" d="M0 125.592V0H194V164.711L108.199 163.963C108.199 163.963 74.6711 162.184 46.5858 155.01C18.0328 147.655 0.751349 135.824 0 125.592Z" fill="#FBADC4"/>
+<path id="Peel_41____0_275_s____silhouette" opacity="0" d="M0 124.099V0H194V164.683L112.428 163.972C112.428 163.972 77.6691 162.149 48.4065 154.669C18.7376 147.026 0.780707 134.732 0 124.099Z" fill="#FBADC4"/>
+<path id="Peel_42____0_281_s____silhouette" opacity="0" d="M0 122.583V0H194V164.655L116.725 163.982C116.725 163.982 80.7151 162.114 50.2564 154.322C19.4537 146.387 0.810534 133.623 0 122.583Z" fill="#FBADC4"/>
+<path id="Peel_43____0_287_s____silhouette" opacity="0" d="M0 121.05V0H194V164.626L121.071 163.991C121.071 163.991 83.7966 162.078 52.1278 153.971C20.1781 145.741 0.840708 132.501 0 121.05Z" fill="#FBADC4"/>
+<path id="Peel_44____0_293_s____silhouette" opacity="0" d="M0 119.505V0H194V164.598L125.45 164.001C125.45 164.001 86.9008 162.043 54.013 153.618C20.9078 145.09 0.871105 131.37 0 119.505Z" fill="#FBADC4"/>
+<path id="Peel_45____0_299_s____silhouette" opacity="0" d="M0 117.955V0H194V164.569L129.842 164.01C129.842 164.01 90.0151 162.007 55.9044 153.264C21.64 144.437 0.901601 130.236 0 117.955Z" fill="#FBADC4"/>
+<path id="Peel_46____0_304_s____silhouette" opacity="0" d="M0 116.406V0H194V164.54L134.232 164.02C134.232 164.02 93.1268 161.971 57.7942 152.91C22.3715 143.784 0.932072 129.103 0 116.406Z" fill="#FBADC4"/>
+<path id="Peel_47____0_310_s____silhouette" opacity="0" d="M0 114.865V0H194V164.512L138.599 164.029C138.599 164.029 96.2235 161.935 59.6748 152.557C23.0995 143.134 0.962395 127.975 0 114.865Z" fill="#FBADC4"/>
+<path id="Peel_48____0_316_s____silhouette" opacity="0" d="M0 113.338V0H194V164.483L142.928 164.039C142.928 164.039 99.2923 161.9 61.5386 152.208C23.8209 142.491 0.992446 126.858 0 113.338Z" fill="#FBADC4"/>
+<path id="Peel_49____0_322_s____silhouette" opacity="0" d="M0 111.831V0H194V164.456L147.2 164.048C147.2 164.048 102.321 161.865 63.3777 151.864C24.5329 141.855 1.0221 125.755 0 111.831Z" fill="#FBADC4"/>
+<path id="Peel_50____0_328_s____silhouette" opacity="0" d="M0 110.35V0H194V164.428L151.396 164.057C151.396 164.057 105.296 161.83 65.1846 151.525C25.2323 141.231 1.05123 124.672 0 110.35Z" fill="#FBADC4"/>
+<path id="Peel_51____0_334_s____silhouette" opacity="0" d="M0 108.902V0H194V164.401L155.5 164.066C155.5 164.066 108.205 161.797 66.9516 151.194C25.9163 140.621 1.07972 123.612 0 108.902Z" fill="#FBADC4"/>
+<path id="Peel_52____0_339_s____silhouette" opacity="0" d="M0 107.493V0H194V164.375L159.494 164.075C159.494 164.075 111.036 161.764 68.671 150.872C26.5819 140.027 1.10745 122.581 0 107.493Z" fill="#FBADC4"/>
+<path id="Peel_53____0_345_s____silhouette" opacity="0" d="M0 106.129V0H194V164.35L163.358 164.083C163.358 164.083 113.777 161.733 70.3351 150.56C27.226 139.453 1.13428 121.583 0 106.129Z" fill="#FBADC4"/>
+<path id="Peel_54____0_351_s____silhouette" opacity="0" d="M0 104.817V0H194V164.326L167.077 164.091C167.077 164.091 116.413 161.702 71.9362 150.26C27.8458 138.9 1.16009 120.623 0 104.817Z" fill="#FBADC4"/>
+<path id="Peel_55____0_357_s____silhouette" opacity="0" d="M0 103.563V0H194V164.302L170.632 164.099C170.632 164.099 118.933 161.673 73.4667 149.973C28.4383 138.371 1.18477 119.705 0 103.563Z" fill="#FBADC4"/>
+<path id="Peel_56____0_363_s____silhouette" opacity="0" d="M0 102.373V0H194V164.28L174.005 164.106C174.005 164.106 121.324 161.646 74.9188 149.701C29.0004 137.869 1.20819 118.835 0 102.373Z" fill="#FBADC4"/>
+<path id="Peel_57____0_369_s____silhouette" opacity="0" d="M0 101.253V0H194V164.259L177.178 164.113C177.178 164.113 123.574 161.62 76.285 149.445C29.5293 137.398 1.23021 118.015 0 101.253Z" fill="#FBADC4"/>
+<path id="Peel_58____0_374_s____silhouette" opacity="0" d="M0 100.21V0H194V164.24L180.133 164.119C180.133 164.119 125.669 161.596 77.5575 149.207C30.0219 136.958 1.25073 117.252 0 100.21Z" fill="#FBADC4"/>
+<path id="Peel_59____0_380_s____silhouette" opacity="0" d="M0 99.2503V0H194V164.222L182.853 164.125C182.853 164.125 127.597 161.573 78.7287 148.988C30.4752 136.554 1.26962 116.55 0 99.2503Z" fill="#FBADC4"/>
+<path id="Peel_60____0_386_s____silhouette" opacity="0" d="M0 98.3799V0H194V164.206L185.32 164.131C185.32 164.131 129.346 161.553 79.7908 148.789C30.8864 136.187 1.28674 115.913 0 98.3799Z" fill="#FBADC4"/>
+<path id="Peel_61____0_392_s____silhouette" opacity="0" d="M0 97.6051V0H194V164.192L187.516 164.135C187.516 164.135 130.903 161.535 80.7363 148.611C31.2523 135.86 1.30199 115.346 0 97.6051Z" fill="#FBADC4"/>
+<path id="Peel_62____0_398_s____silhouette" opacity="0" d="M0 96.9323V0H194V164.179L189.423 164.14C189.423 164.14 132.255 161.52 81.5573 148.458C31.5701 135.577 1.31523 114.854 0 96.9323Z" fill="#FBADC4"/>
+<path id="Peel_63____0_404_s____silhouette" opacity="0" d="M0 96.3676V0H194V164.169L191.023 164.143C191.023 164.143 133.39 161.507 82.2463 148.328C31.8368 135.339 1.32633 114.441 0 96.3676Z" fill="#FBADC4"/>
+<path id="Peel_64____0_409_s____silhouette" d="M0 95.9175V0H194V164.161L192.299 164.146C192.299 164.146 134.294 161.496 82.7955 148.226C32.0495 135.149 1.33519 114.111 0 95.9175Z" fill="#FBADC4"/>
+<path id="Peel_65____0_415_s____silhouette" opacity="0" d="M0 95.5883V0H194V164.155L193.232 164.148C193.232 164.148 134.956 161.489 83.1973 148.15C32.205 135.01 1.34167 113.871 0 95.5883Z" fill="#FBADC4"/>
+<path id="Peel_66____0_421_s____silhouette" opacity="0" d="M0 95.3861V0H194V164.151L193.805 164.149C193.805 164.149 135.362 161.484 83.4441 148.104C32.3005 134.925 1.34565 113.723 0 95.3861Z" fill="#FBADC4"/>
+<path id="Peel_67____0_427_s____silhouette" opacity="0" d="M0 95.3173V0H194V164.149C194 164.149 135.5 161.482 83.528 148.088C32.333 134.896 1.347 113.672 0 95.3173Z" fill="#FBADC4"/>
+</g>
+</mask>
+<rect width="194" height="165" fill="#fff" mask="url(#mask0_3114_1265)"/>
+</svg>
