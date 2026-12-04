@@ -7,9 +7,11 @@ import SearchItem from "./SearchItem";
 import styles from "@/app/search/page.module.css";
 import { iconPath } from "@/lib/iconPath";
 import Image from "next/image";
+import { BoardIcon } from "@/components/navigation/HomeSidePanel";
+import { getBoardHref } from "@/components/navigation/boardUtils";
 
 // Filtrerer forslag lokalt og åbner den valgte søgning eller filtrering.
-export default function SearchBrowser({ labels, types, colors }) {
+export default function SearchBrowser({ labels, boards, types, colors }) {
   const router = useRouter();
   const [query, setQuery] = useState("");
   const normalizedQuery = query.trim().toLocaleLowerCase("da-DK");
@@ -22,6 +24,11 @@ export default function SearchBrowser({ labels, types, colors }) {
   const filteredTypes = types.filter((type) =>
     normalizedQuery
       ? type.name.toLocaleLowerCase("da-DK").includes(normalizedQuery)
+      : true,
+  );
+  const filteredBoards = boards.filter((board) =>
+    normalizedQuery
+      ? board.name.toLocaleLowerCase("da-DK").includes(normalizedQuery)
       : true,
   );
   const filteredColors = colors.filter((color) =>
@@ -56,6 +63,25 @@ export default function SearchBrowser({ labels, types, colors }) {
                   title={label.name}
                   icon={iconPath(label.icon)}
                   onClick={() => router.push(`/?label=${encodeURIComponent(label.id)}`)}
+                />
+              ))}
+            </div>
+          </section>
+        )}
+
+        {filteredBoards.length > 0 && (
+          <section className={styles.section} aria-labelledby="search-boards">
+            <div className={styles.sectionHeading}>
+              <h2 id="search-boards">Tavler</h2>
+            </div>
+            <div className={styles.itemRow}>
+              {filteredBoards.map((board) => (
+                <SearchItem
+                  key={board.id}
+                  title={board.name}
+                  ariaLabel={`Åbn tavle: ${board.name}`}
+                  iconElement={<BoardIcon color={board.color} />}
+                  onClick={() => router.push(getBoardHref(board))}
                 />
               ))}
             </div>
@@ -105,11 +131,14 @@ export default function SearchBrowser({ labels, types, colors }) {
             </div>
           </section>
         )}
-        {filteredLabels.length === 0 && filteredTypes.length === 0 && filteredColors.length === 0 && (
-          <p className={styles.emptyState} role="status">
-            Ingen filtre matcher din søgning.
-          </p>
-        )}
+        {filteredLabels.length === 0 &&
+          filteredBoards.length === 0 &&
+          filteredTypes.length === 0 &&
+          filteredColors.length === 0 && (
+            <p className={styles.emptyState} role="status">
+              Ingen filtre matcher din søgning.
+            </p>
+          )}
       </div>
     </main>
   );

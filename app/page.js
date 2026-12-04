@@ -28,6 +28,7 @@ export default async function Home({ searchParams }) {
   const colorFilter = typeof params?.color === "string" ? params.color : "";
   const typeFilter = typeof params?.type === "string" ? params.type : "";
   const labelFilter = typeof params?.label === "string" ? params.label : "";
+  const isUnfilteredHome = !query && !colorFilter && !typeFilter && !labelFilter;
 
   const supabase = await createClient();
   const [notesResult, boardsResult, labelsResult, linksResult] = await Promise.all([
@@ -119,7 +120,7 @@ export default async function Home({ searchParams }) {
         title={selectedLabel?.name}
         titleIcon={selectedLabel ? (selectedLabel.icon || "tag.svg") : undefined}
       />
-      {!labelFilter && boards?.length > 0 && (
+      {isUnfilteredHome && boards?.length > 0 && (
         <section className={styles.boardCarousel} aria-label="Tavler">
           <h2 className={styles.visuallyHidden}>Tavler</h2>
           <div className={styles.boardCarouselItems}>
@@ -143,7 +144,7 @@ export default async function Home({ searchParams }) {
       <main className={styles.main}>
         <h1 className={styles.visuallyHidden}>Noter</h1>
         {noteCards.length > 0 ? (
-          <NoteGrid notes={noteCards} />
+          <NoteGrid notes={noteCards} returnToHome={Boolean(query)} />
         ) : (
           <p className={styles.emptyState} role="status">
             {query || colorFilter || typeFilter || labelFilter
@@ -152,7 +153,7 @@ export default async function Home({ searchParams }) {
           </p>
         )}
       </main>
-      <AddNoteButton />
+      <AddNoteButton labelId={selectedLabel?.id} />
     </div>
   );
 }
