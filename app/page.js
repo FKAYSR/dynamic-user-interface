@@ -8,6 +8,7 @@ import { BoardIcon } from "@/components/navigation/HomeSidePanel";
 import HomeHeader from "@/components/navigation/HomeHeader";
 import { getBoardHref, sortBoardsByLastAccessed } from "@/components/navigation/boardUtils";
 import getNotePreview from "@/components/note/notePreview";
+import groupNoteLabels from "@/components/note/noteLabelMap";
 
 export const instant = false;
 
@@ -65,6 +66,7 @@ export default async function Home({ searchParams }) {
   if (labelsError) throw labelsError;
   if (linksError) throw linksError;
 
+  const labelsByNoteId = groupNoteLabels(labels ?? [], links ?? []);
   let filteredNotes = notes ?? [];
   const selectedLabel = (labels ?? []).find((label) => label.id === labelFilter);
   if (colorFilter) {
@@ -106,6 +108,7 @@ export default async function Home({ searchParams }) {
     title: note.title,
     content: getNotePreview(note.content),
     color: note.color || "standard",
+    labels: labelsByNoteId.get(note.id) ?? [],
   }));
 
   return (

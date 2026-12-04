@@ -4,6 +4,10 @@
     "figma": {
       "url": "https://mcp.figma.com/mcp",
       "type": "http"
+    },
+    "supabase": {
+      "url": "https://mcp.supabase.com/mcp?project_ref=qyfltnanwygfhejjqyhf",
+      "type": "http"
     }
   }
 }

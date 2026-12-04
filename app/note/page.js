@@ -14,7 +14,6 @@ import PaperLayoutPanel from "../../components/note/PaperLayoutPanel";
 import LabelPanel from "../../components/note/LabelPanel";
 import noteColors from "../../components/note/noteColors";
 import { getNoteBlocks } from "../../components/note/noteContent";
-import { getBoardHref } from "@/components/navigation/boardUtils";
 import { iconPath } from "@/lib/iconPath";
 
 // Normaliserer ét gemt afsnit og genkender også den gamle tjeklistetekst.
@@ -166,9 +165,7 @@ function IconControl({
 export default function NotePage({ initialNote = null, returnToHome = false }) {
   // Samler editorens tilstand, så alle ændringer kan gemmes som én note.
   const router = useRouter();
-  const returnHref = initialNote?.board?.name
-    ? getBoardHref(initialNote.board)
-    : "/";
+  const returnHref = "/";
   const [title, setTitle] = useState(initialNote?.title ?? "");
   const [titleFocused, setTitleFocused] = useState(false);
   const [blocks, setBlocks] = useState(() =>
@@ -589,7 +586,7 @@ export default function NotePage({ initialNote = null, returnToHome = false }) {
     underline: Boolean(currentBlock?.underline),
   };
 
-  return (
+  const editor = (
     <main className={styles.screen} style={{ backgroundColor: noteColor }}>
       <h1 className={styles.visuallyHidden}>
         {title || "Redigér note"}
@@ -878,4 +875,6 @@ export default function NotePage({ initialNote = null, returnToHome = false }) {
       )}
     </main>
   );
+
+  return editor;
 }
