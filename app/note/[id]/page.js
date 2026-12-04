@@ -1,4 +1,4 @@
-import { Suspense, ViewTransition } from "react";
+import { Suspense } from "react";
 import { redirect, notFound } from "next/navigation";
 import { createClient, getCurrentUser } from "@/lib/supabase/server";
 import noteStyles from "../page.module.css";
@@ -6,19 +6,13 @@ import NotePage from "../page";
 
 export const instant = false;
 
-function NoteTransitionFallback({ id }) {
+function NoteTransitionFallback() {
   return (
-    <ViewTransition
-      name={`note-${id}`}
-      share="note-morph"
-      default="none"
-    >
-      <main
-        className={noteStyles.screen}
-        aria-label="Indlæser note"
-        aria-busy="true"
-      />
-    </ViewTransition>
+    <main
+      className={noteStyles.screen}
+      aria-label="Indlæser note"
+      aria-busy="true"
+    />
   );
 }
 
@@ -52,7 +46,7 @@ export default async function SpecificNotePage({ params }) {
   const { id } = await params;
 
   return (
-    <Suspense fallback={<NoteTransitionFallback id={id} />}>
+    <Suspense fallback={<NoteTransitionFallback />}>
       <NoteContent id={id} />
     </Suspense>
   );

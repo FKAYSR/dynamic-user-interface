@@ -1,16 +1,22 @@
 .card {
   position: relative;
-  display: flex;
+  display: block;
   width: 100%;
   min-height: 10.3125rem;
   aspect-ratio: 194 / 165;
+  overflow: hidden;
+  color: var(--colors-neutral-950);
+  text-decoration: none;
+}
+
+.paper {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: flex;
   flex-direction: column;
   align-items: stretch;
-  padding: 0;
-  border: 0;
-  color: var(--colors-neutral-950);
   overflow: hidden;
-  text-decoration: none;
   box-shadow: inset 0 0 0 1px rgb(0 0 0 / 4%);
   -webkit-mask-image: url("/images/note-paper-surface.svg");
   mask-image: url("/images/note-paper-surface.svg");
@@ -22,22 +28,57 @@
   mask-repeat: no-repeat;
 }
 
+.flapping .paper {
+  -webkit-mask-image: var(--peel-mask-image);
+  mask-image: var(--peel-mask-image);
+  mask-mode: alpha;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+.peelFlap {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background-color: var(--note-color);
+  background-image: linear-gradient(
+    135deg,
+    transparent 0%,
+    rgb(0 0 0 / 13%) 100%
+  );
+  pointer-events: none;
+  -webkit-mask-image: var(--peel-flap-mask-image);
+  mask-image: var(--peel-flap-mask-image);
+  mask-mode: alpha;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  filter: drop-shadow(0 -1px 2px rgb(0 0 0 / 20%));
+}
+
 .labelsBox {
   display: flex;
   min-height: 1.5625rem;
   flex: 0 0 auto;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: flex-end;
-  gap: 0.5rem;
+  gap: 0.25rem;
+  overflow: hidden;
   padding: 0.125rem;
   background: rgb(0 0 0 / 4%);
 }
 
 .labelPill {
   display: inline-flex;
+  min-width: 0;
+  max-width: 100%;
+  flex: 0 1 auto;
   min-height: 0;
   align-items: center;
+  overflow: hidden;
   padding: 0.125rem 0.25rem;
   border-radius: var(--full-circle);
   background: rgb(255 255 255 / 20%);
@@ -46,7 +87,12 @@
   font-size: 0.75rem;
   line-height: normal;
   letter-spacing: -0.0225rem;
+  text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.labelOverflow {
+  flex: 0 0 auto;
 }
 
 .body {

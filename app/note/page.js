@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, ViewTransition } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
 import styles from "./page.module.css";
@@ -870,13 +870,5 @@ export default function NotePage({ initialNote = null }) {
     </main>
   );
 
-  return initialNote?.id ? (
-    <ViewTransition
-      name={`note-${initialNote.id}`}
-      share="note-morph"
-      default="none"
-    >
-      {editor}
-    </ViewTransition>
-  ) : editor;
+  return editor;
 }
