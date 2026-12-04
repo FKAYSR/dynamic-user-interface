@@ -140,7 +140,7 @@ export default async function Home({ searchParams }) {
       <main className={styles.main}>
         <h1 className={styles.visuallyHidden}>Noter</h1>
         {noteCards.length > 0 ? (
-          <NoteGrid notes={noteCards} />
+          <NoteGrid notes={noteCards} returnToHome={Boolean(query)} />
         ) : (
           <p className={styles.emptyState} role="status">
             {query || colorFilter || typeFilter || labelFilter
@@ -149,7 +149,7 @@ export default async function Home({ searchParams }) {
           </p>
         )}
       </main>
-      <AddNoteButton />
+      <AddNoteButton labelId={selectedLabel?.id} />
     </div>
   );
 }

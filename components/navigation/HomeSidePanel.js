@@ -442,6 +442,7 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
                       key={board.id}
                       aria-current={navigationKey === `board-${board.id}` ? "page" : undefined}
                       prefetch={false}
+                      onClick={() => setOpen(false)}
                     >
                       <BoardIcon color={board.color} />
                       <span>{board.name}</span>
