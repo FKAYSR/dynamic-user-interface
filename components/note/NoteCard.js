@@ -9,7 +9,11 @@ import styles from "./NoteCard.module.css";
 import noteColors from "./noteColors";
 import { getNoteText } from "./noteContent";
 
-export default function NoteCard({ note, interactive = true }) {
+export default function NoteCard({
+  note,
+  interactive = true,
+  returnToHome = false,
+}) {
   // Displays the note preview as an article or makes the whole card a link.
   const router = useRouter();
   const navigationTimer = useRef(null);
