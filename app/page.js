@@ -27,6 +27,7 @@ export default async function Home({ searchParams }) {
   const colorFilter = typeof params?.color === "string" ? params.color : "";
   const typeFilter = typeof params?.type === "string" ? params.type : "";
   const labelFilter = typeof params?.label === "string" ? params.label : "";
+  const isUnfilteredHome = !query && !colorFilter && !typeFilter && !labelFilter;
 
   const supabase = await createClient();
   const [notesResult, boardsResult, labelsResult, linksResult] = await Promise.all([
@@ -116,7 +117,7 @@ export default async function Home({ searchParams }) {
         title={selectedLabel?.name}
         titleIcon={selectedLabel ? (selectedLabel.icon || "tag.svg") : undefined}
       />
-      {!labelFilter && boards?.length > 0 && (
+      {isUnfilteredHome && boards?.length > 0 && (
         <section className={styles.boardCarousel} aria-label="Tavler">
           <h2 className={styles.visuallyHidden}>Tavler</h2>
           <div className={styles.boardCarouselItems}>
