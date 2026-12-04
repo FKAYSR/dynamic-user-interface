@@ -6,7 +6,11 @@ import styles from "./NoteCard.module.css";
 import noteColors from "./noteColors";
 import { getNoteText } from "./noteContent";
 
-export default function NoteCard({ note, interactive = true }) {
+export default function NoteCard({
+  note,
+  interactive = true,
+  returnToHome = false,
+}) {
   // Displays the note preview as an article or makes the whole card a link.
   const title = getNoteText(note.title);
   const content = getNoteText(note.content);
@@ -21,10 +25,11 @@ export default function NoteCard({ note, interactive = true }) {
     noteColors.find((color) => color.id === note.color)
     ?? noteColors.find((color) => color.value === note.color)
     ?? noteColors[0];
+  const noteHref = `/note/${note.id}${returnToHome ? "?fromSearch=1" : ""}`;
 
   return (
     <CardElement
-      {...(interactive ? { href: `/note/${note.id}` } : {})}
+      {...(interactive ? { href: noteHref } : {})}
       className={styles.card}
       style={{ backgroundColor: activeColor.value }}
       aria-label={interactive ? cardLabel : undefined}

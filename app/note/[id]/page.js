@@ -5,13 +5,13 @@ import NotePage from "../page";
 export const instant = false;
 
 // Henter en note, brugeren ejer, og giver den videre til noteeditoren.
-export default async function SpecificNotePage({ params }) {
+export default async function SpecificNotePage({ params, searchParams }) {
   const user = await getCurrentUser();
   if (!user) {
     redirect("/login");
   }
 
-  const { id } = await params;
+  const [{ id }, query] = await Promise.all([params, searchParams]);
   const supabase = await createClient();
   const { data: note, error } = await supabase
     .from("notes")
@@ -29,5 +29,5 @@ export default async function SpecificNotePage({ params }) {
     notFound();
   }
 
-  return <NotePage initialNote={note} />;
+  return <NotePage initialNote={note} returnToHome={query?.fromSearch === "1"} />;
 }

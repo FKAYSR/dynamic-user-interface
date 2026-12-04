@@ -163,7 +163,7 @@ function IconControl({
   );
 }
 
-export default function NotePage({ initialNote = null }) {
+export default function NotePage({ initialNote = null, returnToHome = false }) {
   // Samler editorens tilstand, så alle ændringer kan gemmes som én note.
   const router = useRouter();
   const returnHref = initialNote?.board?.name
@@ -601,14 +601,20 @@ export default function NotePage({ initialNote = null }) {
         <div className={styles.topSection}>
           <nav className={styles.noteNav} aria-label="Notehandling" style={{ backgroundColor: noteColor }}>
             <IconControl
-              href={returnHref}
-              label={initialNote?.board?.name ? "Tilbage til tavlen" : "Tilbage til forsiden"}
+              href={returnToHome ? "/" : returnHref}
+              label={returnToHome ? "Tilbage til forsiden" : "Tilbage"}
               icon="arrow-left.svg"
               className={styles.plainButton}
               onClick={async (event) => {
                 event.preventDefault();
                 await saveNote();
-                router.push(returnHref);
+                if (returnToHome) {
+                  router.replace("/");
+                } else if (window.history.length > 1) {
+                  router.back();
+                } else {
+                  router.push(returnHref);
+                }
               }}
             />
             <span className={styles.saveStatus} role="status" aria-live="polite">

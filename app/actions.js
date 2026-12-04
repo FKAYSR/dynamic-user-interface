@@ -19,7 +19,13 @@ export async function createNote(formData) {
     throw new Error("Ugyldig tavle.");
   }
 
+  const labelIdValue = formData.get("labelId");
+  if (labelIdValue !== null && typeof labelIdValue !== "string") {
+    throw new Error("Ugyldig etiket.");
+  }
+
   const boardId = boardIdValue || null;
+  const labelId = labelIdValue || null;
   let board = null;
   if (boardId) {
     const { data, error: boardError } = await supabase
@@ -32,6 +38,18 @@ export async function createNote(formData) {
     if (boardError) throw boardError;
     if (!data) throw new Error("Tavlen blev ikke fundet.");
     board = data;
+  }
+
+  if (labelId) {
+    const { data: label, error: labelError } = await supabase
+      .from("labels")
+      .select("id")
+      .eq("id", labelId)
+      .eq("user_id", user.id)
+      .maybeSingle();
+
+    if (labelError) throw labelError;
+    if (!label) throw new Error("Etiketten blev ikke fundet.");
   }
 
   const { data: note, error } = await supabase
@@ -52,6 +70,18 @@ export async function createNote(formData) {
 
   if (error) {
     throw new Error("Kunne ikke oprette den nye note.");
+  }
+
+  if (labelId) {
+    const { error: labelLinkError } = await supabase
+      .from("note_labels")
+      .insert({ note_id: note.id, label_id: labelId });
+
+    if (labelLinkError) {
+      throw new Error("Kunne ikke knytte etiketten til den nye note.", {
+        cause: labelLinkError,
+      });
+    }
   }
 
   revalidatePath("/");
