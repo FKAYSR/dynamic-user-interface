@@ -4,6 +4,10 @@ import PreboardingFlow from "./PreboardingFlow";
 
 export const instant = false;
 
+export const metadata = {
+  title: "Kom godt i gang",
+};
+
 // Gemmer brugerens onboardingvalg og sender brugeren videre til noterne.
 async function completePreboarding(formData) {
   "use server";

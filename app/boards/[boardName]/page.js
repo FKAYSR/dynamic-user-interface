@@ -10,6 +10,10 @@ import groupNoteLabels from "@/components/note/noteLabelMap";
 
 export const instant = false;
 
+export const metadata = {
+  title: "Tavle",
+};
+
 // Henter tavlen og dens noter efter at have kontrolleret brugerens adgang.
 export default async function BoardPage({ params, searchParams }) {
   const user = await getCurrentUser();

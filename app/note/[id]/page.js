@@ -6,6 +6,10 @@ import NotePage from "../page";
 
 export const instant = false;
 
+export const metadata = {
+  title: "Note",
+};
+
 function NoteTransitionFallback() {
   return (
     <main
@@ -16,9 +20,8 @@ function NoteTransitionFallback() {
   );
 }
 
-async function NoteContent({ id }) {
-// Henter en note, brugeren ejer, og giver den videre til noteeditoren.
-export default async function SpecificNotePage({ params, searchParams }) {
+// Henter en note, brugeren ejer, og giver den videre til noteeditoren. den videre til noteeditoren.
+async function NoteContent({ params, searchParams }) {
   const user = await getCurrentUser();
   if (!user) {
     redirect("/login");
@@ -45,12 +48,10 @@ export default async function SpecificNotePage({ params, searchParams }) {
   return <NotePage initialNote={note} returnToHome={query?.fromSearch === "1"} />;
 }
 
-export default async function SpecificNotePage({ params }) {
-  const { id } = await params;
-
+export default function SpecificNotePage({ params, searchParams }) {
   return (
     <Suspense fallback={<NoteTransitionFallback />}>
-      <NoteContent id={id} />
+      <NoteContent params={params} searchParams={searchParams} />
     </Suspense>
   );
 }

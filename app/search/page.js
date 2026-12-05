@@ -5,6 +5,10 @@ import SearchBrowser from "@/components/search/SearchBrowser";
 import { iconPath } from "@/lib/iconPath";
 import { sortBoardsByLastAccessed } from "@/components/navigation/boardUtils";
 
+export const metadata = {
+  title: "Søg",
+};
+
 const typeOptions = [
   { id: "text", name: "Tekst", icon: iconPath("Aa.svg") },
   { id: "checklist", name: "Lister", icon: iconPath("checkbox.svg") },
