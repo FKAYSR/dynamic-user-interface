@@ -38,6 +38,11 @@
 }
 
 .moreButton {
+  min-width: 48px;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   padding: 0;
   border: 0;
   color: var(--colors-neutral-500);

@@ -523,7 +523,7 @@
 
 .deleteActions button {
   min-width: 112px;
-  min-height: 44px;
+  min-height: 48px;
   padding: 0 16px;
   border: 1px solid var(--colors-neutral-400);
   border-radius: var(--full-circle);
