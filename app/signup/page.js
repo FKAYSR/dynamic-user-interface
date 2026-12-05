@@ -122,7 +122,7 @@ export default async function SignUpPage({ searchParams }) {
 
         <p className={styles.switchAuth}>
           Har du allerede en bruger?
-          <Link href="/login">Log in</Link>
+          <Link href="/login">Log ind</Link>
         </p>
       </section>
     </main>

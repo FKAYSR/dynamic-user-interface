@@ -11,7 +11,6 @@ import getNotePreview from "@/components/note/notePreview";
 import groupNoteLabels from "@/components/note/noteLabelMap";
 
 export const instant = false;
-
 // Henter brugerens aktive noter og viser dem sammen med tavler og etiketter.
 export default async function Home({ searchParams }) {
   const user = await getCurrentUser();
