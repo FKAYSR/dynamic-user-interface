@@ -1,5 +1,6 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M8 8C4.68629 8 2 10.6863 2 14C2 17.3137 4.68629 20 8 20C11.3137 20 14 17.3137 14 14C14 10.6863 11.3137 8 8 8ZM8 8V3" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M16 8C12.6863 8 10 10.6863 10 14C10 17.3137 12.6863 20 16 20C19.3137 20 22 17.3137 22 14C22 10.6863 19.3137 8 16 8ZM16 8V3" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="rings">
+<path id="Vector" d="M7.64699 8.28238C4.3888 8.38547 1.78098 11.2959 1.89241 14.4168C2.00331 17.5232 4.44757 19.9367 7.92686 19.8266C11.0392 19.7281 14.1518 17.8365 14.0371 14.6256C13.9198 11.3388 10.635 8.18784 7.64699 8.28238ZM7.64699 8.28238C7.67367 6.7512 7.04902 4.56926 6.99795 2.51035" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+<path id="Vector_2" d="M15.471 7.69827C12.0732 7.80578 9.72322 10.5107 9.8375 13.7117C9.9591 17.1173 13.2118 19.8628 16.392 19.7622C19.9756 19.6488 22.3972 17.3805 22.2717 13.8667C22.1611 10.7697 18.5728 7.60013 15.471 7.69827ZM15.471 7.69827C15.5726 6.12035 15.6931 5.01991 15.7526 3.03016" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+</g>
 </svg>
-

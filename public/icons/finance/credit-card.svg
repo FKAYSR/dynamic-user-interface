@@ -1,4 +1,5 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M22 9V17C22 18.1046 21.1046 19 20 19H4C2.89543 19 2 18.1046 2 17V7C2 5.89543 2.89543 5 4 5H20C21.1046 5 22 5.89543 22 7V9ZM22 9H6" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="credit-card">
+<path id="Vector" d="M22.0127 8.20086C22.1743 11.2385 22.5083 14.9984 22.2341 18.174C22.2167 18.3759 22.0486 18.5298 21.846 18.5339C15.2858 18.6659 8.22021 19.4967 2.32966 19.9955C2.09674 20.0152 1.89762 19.8314 1.89864 19.5976C1.91819 15.1405 2.28667 9.9679 2.24065 5.90638C2.23815 5.68541 2.41385 5.503 2.6348 5.49901C9.36302 5.37733 16.0849 5.26966 21.8466 4.66742C22.1037 4.64054 22.3192 4.85971 22.2858 5.11609C22.1527 6.13875 22.0209 7.11425 22.0127 8.20086ZM22.0127 8.20086C16.4626 9.02953 10.5935 9.96339 5.65449 9.71543" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+</g>
 </svg>
-

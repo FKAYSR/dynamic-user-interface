@@ -30,7 +30,13 @@ export default function HomeHeader({ boards, labels, navigationKey, title, title
       ) : (
         <>
           <Searchbar />
-          <Image src={iconPath("sort.svg")} alt="" width={48} height={48} />
+          <Image
+            className={styles.sortIcon}
+            src={iconPath("sort.svg")}
+            alt=""
+            width={48}
+            height={48}
+          />
           <div className={styles.touchArea}>
             <div className={styles.avatar} />
           </div>

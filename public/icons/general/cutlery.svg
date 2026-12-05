@@ -1,7 +1,5 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M6 20H9M12 20H9M9 20V15" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M17 20V12C17 12 19.5 11 19.5 9C19.5 7.24264 19.5 4.5 19.5 4.5" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M17 8.5V4.5" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M4.50005 11C5.49998 13.1281 9.00005 15 9.00005 15C9.00005 15 12.5001 13.1281 13.5 11C14.5796 8.70257 13.5 4.5 13.5 4.5L4.50005 4.5C4.50005 4.5 3.42053 8.70257 4.50005 11Z" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="cutlery">
+<path id="Vector" d="M13.1685 19.9988C11.7834 20.0194 10.5436 19.7686 9.5038 19.9574C8.40905 19.8375 7.43727 19.6838 6.31027 19.7369M9.5038 19.9574C9.28178 18.5189 9.8725 17.0702 9.86896 15.2765M9.86896 15.2765C9.86896 15.2765 5.53044 13.8021 4.43311 11.8339C3.27003 9.74773 4.77183 4.69151 4.77183 4.69151C7.78227 4.4098 10.2076 4.32978 13.297 4C13.297 4 15.3553 8.64294 14.2663 11.0838C13.204 13.4646 9.86896 15.2765 9.86896 15.2765ZM18.3205 19.7106C18.4077 17.4034 18.174 14.4327 17.8129 11.7326C17.8129 11.7326 20.095 10.5158 20.006 8.4306C19.8844 6.91077 19.7733 5.95498 19.615 4.01613M17.6104 8.28264C17.3589 6.76896 17.2027 6.00711 17.2614 4.60515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+</g>
 </svg>
-

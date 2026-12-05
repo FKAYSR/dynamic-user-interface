@@ -1,9 +1,5 @@
-﻿<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="Typografi ikoner">
-<g id="cancel">
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g id="Frame 282">
-<path id="Vector" d="M18.3431 29.6569L24 24M29.6569 18.3431L24 24M24 24L18.3431 18.3431M24 24L29.6569 29.6569" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-</g>
+<path id="Vector" d="M2.15156 13.6261C4.11323 11.8067 6.10048 10.4343 8.075 8.15991M8.075 8.15991C9.91209 6.73464 11.5596 4.38537 13.6552 2.18075M8.075 8.15991C6.2943 6.36344 4.15056 4.98198 1.86058 2.82571M8.075 8.15991C9.75333 9.88866 11.3668 11.5361 13.5706 13.7431" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
 </g>
 </svg>

@@ -1,7 +1,8 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M17.7083 17C19.1334 15.4077 20 13.3051 20 11C20 6.02944 15.9706 2 11 2C6.02944 2 2 6.02944 2 11C2 15.9706 6.02944 20 11 20C13.6655 20 16.0604 18.8412 17.7083 17ZM17.7083 17H19.5C20.8807 17 22 18.1193 22 19.5C22 20.8807 20.8807 22 19.5 22H17" stroke="#262626" stroke-width="2" stroke-linecap="round"/>
-<path d="M11 11.01L11.01 10.9989" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M8 11.01L8.01 10.9989" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M14 11.01L14.01 10.9989" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="google-home">
+<path id="Ellipse" d="M17.1349 17.3913C18.761 15.8561 20.0864 13.8585 20.3165 11.6303C20.8534 6.43147 17.0287 2.50873 11.7463 2.18065C7.16466 1.89609 2.61762 5.21603 2.1366 9.87347C1.61325 14.9407 5.97261 19.625 10.5833 19.9114C13.373 20.0847 15.3268 19.0985 17.1349 17.3913ZM17.1349 17.3913C18.4444 17.4164 20.2751 17.1476 21.6946 17.1403C21.8994 17.1392 22.0664 17.2991 22.072 17.5038C22.1111 18.9318 21.8406 20.9823 21.6381 22.4082C21.6141 22.5769 21.4859 22.7124 21.3172 22.7369C19.8514 22.9499 17.5994 22.8036 15.6268 22.8296" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+<path id="Vector" d="M11.0691 10.9761L11.081 10.9647" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+<path id="Vector_2" d="M8.06973 10.8649L8.08245 10.8522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+<path id="Vector_3" d="M14.0692 11.087L14.0814 11.0775" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+</g>
 </svg>
-

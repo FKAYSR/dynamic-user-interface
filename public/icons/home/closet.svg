@@ -1,6 +1,12 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M9 14L8 14" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M16 14L15 14" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M12 2H20.4C20.7314 2 21 2.26863 21 2.6V21.4C21 21.7314 20.7314 22 20.4 22H12M12 2H3.6C3.26863 2 3 2.26863 3 2.6V21.4C3 21.7314 3.26863 22 3.6 22H12M12 2V22" stroke="#262626" stroke-width="2"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="closet" clip-path="url(#clip0_0_338)">
+<path id="Vector" d="M8.96272 14.1159L7.83464 14.2696" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+<path id="Vector_2" d="M15.9488 13.8785L14.856 13.8247" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+<path id="Vector_3" d="M11.2215 22.2659C8.11066 22.8213 5.27535 22.7669 2.48062 22.7485C2.33947 22.7476 2.22697 22.6302 2.23199 22.4892C2.46468 15.9441 2.32054 9.32813 3.10209 2.84683C3.11642 2.72794 3.213 2.63624 3.33248 2.62818C6.60554 2.40749 10.4462 2.20802 13.106 2.11087C15.8444 2.10197 18.5248 1.42504 21.1959 0.829878C21.3574 0.793888 21.5083 0.922671 21.4994 1.08791C21.1109 8.27926 21.1857 15.0403 20.5185 21.5373C20.5062 21.6574 20.4096 21.7511 20.2892 21.7605C17.2378 21.9987 14.0633 22.3929 11.2215 22.2659ZM13.106 2.11087C12.9521 8.26674 11.8073 15.4533 11.2215 22.2659" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+</g>
+<defs>
+<clipPath id="clip0_0_338">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
 </svg>
-
