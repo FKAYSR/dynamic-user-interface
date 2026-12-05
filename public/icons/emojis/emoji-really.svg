@@ -1,4 +1,5 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M10 9H8M16 9H14M15 15H9M2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12Z" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="emoji-really">
+<path id="Vector" d="M10.0373 8.99939C9.42975 9.05162 8.51964 9.30208 7.82075 9.38308M16.0945 8.88035C15.4886 8.95813 14.6498 8.92984 14.0416 8.95091M15.3241 15.119C13.286 15.3612 10.8308 15.5309 8.69641 15.3627M1.61552 12.7434C1.34541 18.0399 5.7855 22.2769 11.8636 21.8549C18.047 21.4256 21.7471 16.7127 22.0274 11.2168C22.3133 5.6098 18.0501 1.84925 12.3675 2.24376C6.37161 2.66001 1.92028 6.76762 1.61552 12.7434Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+</g>
 </svg>
-
