@@ -33,6 +33,11 @@ export default function TypographyPanel({ onClose, onFormat, activeFormat }) {
 // Tegner én formateringsknap og oplyser, hvis den er valgt.
 function TypographyButton({ tool, onClick, selected = false }) {
   const { ripple, triggerRipple, finishRipple } = useRipple();
+  const iconClassName = tool.icon === "bold.svg"
+    ? styles.boldIcon
+    : tool.icon === "cancel.svg"
+      ? styles.closeIcon
+      : undefined;
 
   return (
     <button
@@ -47,7 +52,7 @@ function TypographyButton({ tool, onClick, selected = false }) {
       }}
     >
       <RippleEffect ripple={ripple} onFinish={finishRipple} />
-      <Image src={iconPath(tool.icon)} alt="" width={48} height={48} />
+      <Image className={iconClassName} src={iconPath(tool.icon)} alt="" width={48} height={48} />
     </button>
   );
 }
