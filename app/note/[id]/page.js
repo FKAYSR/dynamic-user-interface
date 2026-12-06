@@ -16,15 +16,12 @@ function NoteTransitionFallback() {
   );
 }
 
-async function NoteContent({ id }) {
-// Henter en note, brugeren ejer, og giver den videre til noteeditoren.
-export default async function SpecificNotePage({ params, searchParams }) {
-  const user = await getCurrentUser();
+async function NoteContent({ id, searchParams }) {
+  const [user, query] = await Promise.all([getCurrentUser(), searchParams]);
   if (!user) {
     redirect("/login");
   }
 
-  const [{ id }, query] = await Promise.all([params, searchParams]);
   const supabase = await createClient();
   const { data: note, error } = await supabase
     .from("notes")
@@ -45,12 +42,12 @@ export default async function SpecificNotePage({ params, searchParams }) {
   return <NotePage initialNote={note} returnToHome={query?.fromSearch === "1"} />;
 }
 
-export default async function SpecificNotePage({ params }) {
+export default async function SpecificNotePage({ params, searchParams }) {
   const { id } = await params;
 
   return (
     <Suspense fallback={<NoteTransitionFallback />}>
-      <NoteContent id={id} />
+      <NoteContent id={id} searchParams={searchParams} />
     </Suspense>
   );
 }

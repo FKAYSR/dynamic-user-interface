@@ -9,6 +9,8 @@ import HomeHeader from "@/components/navigation/HomeHeader";
 import { getBoardHref, sortBoardsByLastAccessed } from "@/components/navigation/boardUtils";
 import getNotePreview from "@/components/note/notePreview";
 import groupNoteLabels from "@/components/note/noteLabelMap";
+import noteColors from "@/components/note/noteColors";
+import UndoDeleteToast from "@/components/note/UndoDeleteToast";
 
 export const instant = false;
 
@@ -110,6 +112,13 @@ export default async function Home({ searchParams }) {
     color: note.color || "standard",
     labels: labelsByNoteId.get(note.id) ?? [],
   }));
+  const actionColor = noteColors.find(
+    (color) => color.id === user.user_metadata?.default_note_color,
+  )?.value
+    ?? noteColors.find(
+      (color) => color.value === user.user_metadata?.default_note_color_value,
+    )?.value
+    ?? noteColors[0].value;
 
   return (
     <div className={styles.page}>
@@ -154,6 +163,7 @@ export default async function Home({ searchParams }) {
         )}
       </main>
       <AddNoteButton labelId={selectedLabel?.id} />
+      <UndoDeleteToast actionColor={actionColor} />
     </div>
   );
 }
