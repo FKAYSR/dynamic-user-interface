@@ -8,10 +8,7 @@ import { flushSync } from "react-dom";
 import styles from "./NoteCard.module.css";
 import noteColors from "./noteColors";
 import { getNoteText } from "./noteContent";
-import {
-  NOTE_TRANSITION_TIMINGS,
-  rememberNoteTransition,
-} from "./noteTransition";
+import { NOTE_TRANSITION_TIMINGS } from "./noteTransition";
 
 let cardNavigationInProgress = false;
 
@@ -100,19 +97,6 @@ export default function NoteCard({
       width: rect.width,
       height: rect.height,
     };
-    // Gem kildekortets mål og indhold, så noten kan lukkes tilbage til det.
-    rememberNoteTransition({
-      noteId: note.id,
-      rect: cardRect,
-      viewport: { width: window.innerWidth, height: window.innerHeight },
-      scroll: { left: window.scrollX, top: window.scrollY },
-      note: {
-        title: note.title,
-        content: note.content,
-        color: activeColor.value,
-        labels,
-      },
-    });
     setOpening({
       phase: "peeling",
       run: Date.now(),

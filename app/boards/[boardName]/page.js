@@ -6,7 +6,6 @@ import getNotePreview from "@/components/note/notePreview";
 import NoteGrid from "@/components/note/NoteGrid";
 import AddNoteButton from "@/components/note/AddNoteButton";
 import styles from "./page.module.css";
-import groupNoteLabels from "@/components/note/noteLabelMap";
 
 export const instant = false;
 
@@ -64,7 +63,7 @@ export default async function BoardPage({ params, searchParams }) {
   if (accessError) throw accessError;
   if (!accessedBoard) notFound();
 
-  const [notesResult, boardsResult, labelsResult, linksResult] = await Promise.all([
+  const [notesResult, boardsResult, labelsResult] = await Promise.all([
     supabase
       .from("notes")
       .select("id, title, content, color, type, pinned, archived, created_at")
@@ -83,28 +82,21 @@ export default async function BoardPage({ params, searchParams }) {
       .select("id, name, icon")
       .eq("user_id", user.id)
       .order("name", { ascending: true }),
-    supabase
-      .from("note_labels")
-      .select("note_id, label_id"),
   ]);
 
   const { data: notes, error: notesError } = notesResult;
   const { data: boards, error: boardsError } = boardsResult;
   const { data: labels, error: labelsError } = labelsResult;
-  const { data: links, error: linksError } = linksResult;
 
   if (notesError) throw notesError;
   if (boardsError) throw boardsError;
   if (labelsError) throw labelsError;
-  if (linksError) throw linksError;
 
-  const labelsByNoteId = groupNoteLabels(labels ?? [], links ?? []);
   const noteCards = (notes ?? []).map((note) => ({
     id: note.id,
     title: note.title,
     content: getNotePreview(note.content),
     color: note.color || "standard",
-    labels: labelsByNoteId.get(note.id) ?? [],
   }));
   const boardColor = board.color || "var(--colors-neutral-100)";
 
