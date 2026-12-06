@@ -12,6 +12,7 @@ import RippleEffect, { useRipple } from "../../components/note/RippleEffect";
 import MoreMenuPanel from "../../components/note/MoreMenuPanel";
 import PaperLayoutPanel from "../../components/note/PaperLayoutPanel";
 import LabelPanel from "../../components/note/LabelPanel";
+import BoardPanel from "../../components/note/BoardPanel";
 import noteColors from "../../components/note/noteColors";
 import { getNoteBlocks } from "../../components/note/noteContent";
 import {
@@ -584,6 +585,7 @@ export default function NotePage({ initialNote = null, returnToHome = false }) {
   function selectMoreAction(action) {
     if (action === "delete") requestDeleteNote();
     else if (action === "label") setActivePanel("labels");
+    else if (action === "board") setActivePanel("boards");
     else if (action === "paper") setActivePanel("paper");
   }
 
@@ -770,6 +772,7 @@ export default function NotePage({ initialNote = null, returnToHome = false }) {
             colors: "Skift note farve",
             more: "Flere notemuligheder",
             labels: "Etiketter",
+            boards: "Tavler",
             paper: "Vælg papir layout",
           }[activePanel]}
           onKeyDown={handlePanelKeyDown}
@@ -796,6 +799,9 @@ export default function NotePage({ initialNote = null, returnToHome = false }) {
           )}
           {activePanel === "labels" && (
             <LabelPanel noteId={initialNote?.id} onClose={closePanel} />
+          )}
+          {activePanel === "boards" && (
+            <BoardPanel noteId={initialNote?.id} onClose={closePanel} />
           )}
           {activePanel === "paper" && (
             <PaperLayoutPanel

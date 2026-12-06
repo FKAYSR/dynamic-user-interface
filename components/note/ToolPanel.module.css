@@ -99,7 +99,8 @@
   background: transparent;
   color: var(--colors-text);
   text-align: left;
-  font: var(--typography-weight-regular) var(--typography-sizes-16px)/1.4 var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/1.4
+    var(--typography-font-family-tekst);
   letter-spacing: -0.48px;
   cursor: pointer;
   position: relative;
@@ -138,7 +139,7 @@
 }
 
 .morePanel {
-  height: 176px;
+  height: 240px;
   padding: 16px 0 32px;
   display: flex;
   flex-direction: column;
@@ -196,7 +197,8 @@
 }
 
 .fullScreenLabelHeader h2 {
-  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px
+    var(--typography-font-family-tekst);
 }
 
 .fullScreenLabelPanel .labelSearch {
@@ -268,7 +270,8 @@
   align-items: center;
   gap: 16px;
   color: var(--colors-text);
-  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px
+    var(--typography-font-family-tekst);
 }
 
 .fullScreenLabelRow > img {
@@ -338,7 +341,8 @@
   outline: 0;
   background: transparent;
   color: var(--colors-text);
-  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px
+    var(--typography-font-family-tekst);
 }
 
 .labelHeader {
@@ -349,7 +353,8 @@
 
 .labelHeader h2 {
   margin: 0;
-  font: var(--typography-weight-regular) var(--typography-sizes-14px)/20px var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-14px)/20px
+    var(--typography-font-family-tekst);
 }
 
 .labelClose {
@@ -403,7 +408,8 @@
   outline: 0;
   background: transparent;
   color: var(--colors-text);
-  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px
+    var(--typography-font-family-tekst);
 }
 
 .labelClear {
@@ -463,14 +469,16 @@
 }
 
 .iconPickerHeader h3 {
-  font: 500 var(--typography-sizes-16px)/20px var(--typography-font-family-tekst);
+  font: 500 var(--typography-sizes-16px)/20px
+    var(--typography-font-family-tekst);
 }
 
 .iconPickerHeader span {
   display: block;
   margin-top: 2px;
   color: var(--colors-neutral-600);
-  font: var(--typography-weight-regular) var(--typography-sizes-12px)/16px var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-12px)/16px
+    var(--typography-font-family-tekst);
 }
 
 .iconPickerHeader button {
@@ -498,7 +506,8 @@
 
 .iconCategory h4 {
   margin-bottom: 6px;
-  font: 500 var(--typography-sizes-14px)/18px var(--typography-font-family-tekst);
+  font: 500 var(--typography-sizes-14px)/18px
+    var(--typography-font-family-tekst);
   text-transform: capitalize;
 }
 
@@ -530,6 +539,9 @@
 }
 
 .labelList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
   min-height: 0;
   flex: 1;
   overflow-y: auto;
@@ -546,7 +558,8 @@
   background: transparent;
   color: var(--colors-text);
   text-align: left;
-  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px
+    var(--typography-font-family-tekst);
   cursor: pointer;
 }
 
@@ -604,12 +617,48 @@
   padding: 0 12px;
   margin-top: -8px;
   border-top: 1px solid var(--colors-neutral-300);
-  font: var(--typography-weight-regular) var(--typography-sizes-14px)/20px var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-14px)/20px
+    var(--typography-font-family-tekst);
 }
 
 .labelCreate img {
   width: 20px;
   height: 20px;
+}
+
+.boardPanel {
+  gap: 8px;
+}
+
+.boardCreate {
+  flex: 0 0 auto;
+}
+
+.boardOption {
+  width: 100%;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 0;
+  background: transparent;
+  color: var(--colors-text);
+  text-align: left;
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px
+    var(--typography-font-family-tekst);
+  cursor: pointer;
+}
+
+.boardOption > span:nth-child(2) {
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.boardOption:disabled {
+  cursor: default;
 }
 
 .labelSearch button:focus-visible,
@@ -621,6 +670,8 @@
 .iconPicker button:focus-visible,
 .labelOption:focus-visible,
 .labelCreate:focus-visible,
+.boardOption:focus-visible,
+.boardCreate:focus-visible,
 .paperOption:focus-visible {
   outline: 2px solid var(--colors-marked);
   outline-offset: 2px;
@@ -636,7 +687,8 @@
 
 .paperPanel h2 {
   margin: 0;
-  font: var(--typography-weight-regular) var(--typography-sizes-16px)/19px var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/19px
+    var(--typography-font-family-tekst);
 }
 
 .paperOptions {
@@ -688,7 +740,8 @@
 
 .colorPanel h2 {
   margin: 0;
-  font: var(--typography-weight-regular) var(--typography-sizes-16px)/19px var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/19px
+    var(--typography-font-family-tekst);
   letter-spacing: -0.48px;
   color: var(--colors-text);
 }
@@ -748,8 +801,12 @@
 }
 
 @keyframes slideUp {
-  from { transform: translateY(100%); }
-  to { transform: translateY(0); }
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
 }
 
 .typeTool:focus-visible,
@@ -766,5 +823,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .panel { animation-duration: 1ms; }
+  .panel {
+    animation-duration: 1ms;
+  }
 }
