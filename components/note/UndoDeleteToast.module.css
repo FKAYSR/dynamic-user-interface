@@ -1,0 +1,88 @@
+.toast {
+  position: fixed;
+  z-index: 30;
+  right: 1rem;
+  bottom: calc(1.25rem + 3.25rem + 1rem);
+  display: flex;
+  width: calc(100vw - 2rem);
+  min-height: 3rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: #fff;
+  box-shadow: 0 0.25rem 0.25rem rgb(0 0 0 / 8%);
+  color: var(--colors-text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  animation: appear 180ms ease-out both;
+}
+
+.toast:hover:not(:disabled) .undoButton {
+  filter: brightness(0.97);
+}
+
+.toast:disabled {
+  cursor: wait;
+}
+
+.closing {
+  opacity: 0;
+  transform: translateY(0.25rem);
+  transition:
+    opacity 180ms ease,
+    transform 180ms ease;
+}
+
+.message {
+  overflow-wrap: anywhere;
+  font-size: var(--typography-sizes-12px);
+  font-weight: var(--typography-weight-regular);
+  line-height: 1;
+  letter-spacing: -0.0225rem;
+}
+
+.undoButton {
+  flex: 0 0 auto;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid rgb(0 0 0 / 10%);
+  border-radius: var(--full-circle);
+  background: var(--undo-color);
+  box-shadow: 0 0.125rem 0.125rem rgb(0 0 0 / 5%);
+  color: var(--colors-text);
+  font-size: var(--typography-sizes-14px);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02625rem;
+  cursor: pointer;
+}
+
+.toast:focus-visible {
+  outline: 3px solid var(--colors-marked);
+  outline-offset: 3px;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(0.25rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toast {
+    animation: none;
+  }
+
+  .closing {
+    transition: none;
+  }
+}

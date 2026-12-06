@@ -18,6 +18,7 @@ import noteColors from "../../components/note/noteColors";
 import { getNoteBlocks } from "../../components/note/noteContent";
 import {
   NOTE_TRANSITION_TIMINGS,
+  announceDeletedNote,
   takeNoteTransition,
 } from "../../components/note/noteTransition";
 import { iconPath } from "@/lib/iconPath";
@@ -569,11 +570,16 @@ export default function NotePage({ initialNote = null, returnToHome = false }) {
 
     deleteTimeouts.current.push(window.setTimeout(async () => {
       try {
+        if (!await saveNote()) {
+          throw new Error("Kunne ikke gemme noten før sletning.");
+        }
+
         if (initialNote?.id) {
           const response = await fetch(`/api/notes/${initialNote.id}`, {
             method: "DELETE",
           });
           if (!response.ok) throw new Error("Kunne ikke slette noten.");
+          announceDeletedNote(initialNote.id);
         }
 
         router.push(returnHref);

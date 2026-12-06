@@ -9,6 +9,18 @@ export const NOTE_TRANSITION_TIMINGS = {
 
 // Kortets position gemmes ved åbning, så lukningen kan finde tilbage til det.
 let pendingTransition = null;
+let pendingDeletedNote = null;
+
+export function announceDeletedNote(noteId) {
+  pendingDeletedNote = { noteId };
+  window.dispatchEvent(new Event("note-deleted"));
+}
+
+export function takePendingDeletedNote() {
+  const deletedNote = pendingDeletedNote;
+  pendingDeletedNote = null;
+  return deletedNote;
+}
 
 export function rememberNoteTransition(transition) {
   pendingTransition = transition;
