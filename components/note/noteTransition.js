@@ -9,17 +9,25 @@ export const NOTE_TRANSITION_TIMINGS = {
 
 // Kortets position gemmes ved åbning, så lukningen kan finde tilbage til det.
 let pendingTransition = null;
-let pendingDeletedNote = null;
+let pendingNoteAction = null;
 
 export function announceDeletedNote(noteId) {
-  pendingDeletedNote = { noteId };
-  window.dispatchEvent(new Event("note-deleted"));
+  announceNoteAction(noteId, "delete");
 }
 
-export function takePendingDeletedNote() {
-  const deletedNote = pendingDeletedNote;
-  pendingDeletedNote = null;
-  return deletedNote;
+export function announceArchivedNote(noteId) {
+  announceNoteAction(noteId, "archive");
+}
+
+function announceNoteAction(noteId, action) {
+  pendingNoteAction = { noteId, action };
+  window.dispatchEvent(new Event("note-action"));
+}
+
+export function takePendingNoteAction() {
+  const noteAction = pendingNoteAction;
+  pendingNoteAction = null;
+  return noteAction;
 }
 
 export function rememberNoteTransition(transition) {
