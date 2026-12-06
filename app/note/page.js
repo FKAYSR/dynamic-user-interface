@@ -1,7 +1,6 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { flushSync } from "react-dom";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
 import styles from "./page.module.css";
@@ -13,13 +12,8 @@ import RippleEffect, { useRipple } from "../../components/note/RippleEffect";
 import MoreMenuPanel from "../../components/note/MoreMenuPanel";
 import PaperLayoutPanel from "../../components/note/PaperLayoutPanel";
 import LabelPanel from "../../components/note/LabelPanel";
-import NoteCard from "../../components/note/NoteCard";
 import noteColors from "../../components/note/noteColors";
 import { getNoteBlocks } from "../../components/note/noteContent";
-import {
-  NOTE_TRANSITION_TIMINGS,
-  takeNoteTransition,
-} from "../../components/note/noteTransition";
 import { iconPath } from "@/lib/iconPath";
 
 // Normaliserer ét gemt afsnit og genkender også den gamle tjeklistetekst.
@@ -187,16 +181,7 @@ export default function NotePage({ initialNote = null, returnToHome = false }) {
   const [binHalfFull, setBinHalfFull] = useState(false);
   const [paperLayout, setPaperLayout] = useState(initialNote?.paper ?? "blank");
   const [saveStatus, setSaveStatus] = useState("");
-  const [closing, setClosing] = useState(null);
-  const [showHomeBackdrop, setShowHomeBackdrop] = useState(false);
   const saveStatusTimeout = useRef(null);
-  const closingTimer = useRef(null);
-  const closingFrame = useRef(null);
-  const homeBackdropRef = useRef(null);
-  const homeBackdropFrame = useRef(null);
-  const homeBackdropTimeout = useRef(null);
-  const pendingHomeBackdrop = useRef(null);
-  const isClosing = useRef(false);
   const saveRequestId = useRef(0);
   const deleteTimeouts = useRef([]);
   const cancelDeleteButton = useRef(null);
@@ -209,23 +194,6 @@ export default function NotePage({ initialNote = null, returnToHome = false }) {
       if (saveStatusTimeout.current) {
         window.clearTimeout(saveStatusTimeout.current);
       }
-      if (closingTimer.current !== null) {
-        window.clearTimeout(closingTimer.current);
-      }
-      if (closingFrame.current !== null) {
-        window.cancelAnimationFrame(closingFrame.current);
-      }
-      if (homeBackdropFrame.current !== null) {
-        window.cancelAnimationFrame(homeBackdropFrame.current);
-      }
-      if (homeBackdropTimeout.current !== null) {
-        window.clearTimeout(homeBackdropTimeout.current);
-      }
-      if (pendingHomeBackdrop.current) {
-        pendingHomeBackdrop.current.resolve(null);
-        pendingHomeBackdrop.current = null;
-      }
-      isClosing.current = false;
       deleteTimeouts.current.forEach(window.clearTimeout);
     };
   }, []);
@@ -608,185 +576,6 @@ export default function NotePage({ initialNote = null, returnToHome = false }) {
     else if (action === "paper") setActivePanel("paper");
   }
 
-  function waitForClosing(duration) {
-    return new Promise((resolve) => {
-      closingTimer.current = window.setTimeout(() => {
-        closingTimer.current = null;
-        resolve();
-      }, duration);
-    });
-  }
-
-  function waitForClosingFrame() {
-    return new Promise((resolve) => {
-      closingFrame.current = window.requestAnimationFrame(() => {
-        closingFrame.current = null;
-        resolve();
-      });
-    });
-  }
-
-  function setClosingPhase(phase, extra = {}) {
-    setClosing((current) => current && { ...current, ...extra, phase });
-  }
-
-  // Indlæser den rigtige forside og måler kortet, før lukkeanimationen starter.
-  function loadHomeBackdrop(noteId, scroll) {
-    return new Promise((resolve) => {
-      const pending = { noteId, scroll, resolve };
-      pendingHomeBackdrop.current = pending;
-      homeBackdropTimeout.current = window.setTimeout(
-        () => finishHomeBackdrop(pending, null),
-        5000,
-      );
-      setShowHomeBackdrop(true);
-    });
-  }
-
-  function finishHomeBackdrop(pending, rect) {
-    if (pendingHomeBackdrop.current !== pending) return;
-    if (homeBackdropTimeout.current !== null) {
-      window.clearTimeout(homeBackdropTimeout.current);
-      homeBackdropTimeout.current = null;
-    }
-    pendingHomeBackdrop.current = null;
-    pending.resolve(rect);
-  }
-
-  function handleHomeBackdropLoad() {
-    const pending = pendingHomeBackdrop.current;
-    const frameWindow = homeBackdropRef.current?.contentWindow;
-    if (!pending || !frameWindow) return;
-    if (frameWindow.location.href === "about:blank") return;
-
-    if (
-      frameWindow.location.origin !== window.location.origin
-      || frameWindow.location.pathname !== returnHref
-    ) {
-      finishHomeBackdrop(pending, null);
-      return;
-    }
-
-    // Genskab forsidescroll og mål det rigtige kort i stedet for at gætte dets placering.
-    frameWindow.scrollTo(pending.scroll.left, pending.scroll.top);
-    homeBackdropFrame.current = window.requestAnimationFrame(() => {
-      homeBackdropFrame.current = null;
-      if (pendingHomeBackdrop.current !== pending) return;
-
-      const targetHref = `/note/${pending.noteId}`;
-      const targetCard = Array.from(
-        frameWindow.document.querySelectorAll("a[href]"),
-      ).find((anchor) => anchor.getAttribute("href") === targetHref);
-      const rect = targetCard?.getBoundingClientRect();
-      const cardRect = rect && rect.width > 0 && rect.height > 0
-        ? {
-            top: rect.top,
-            left: rect.left,
-            width: rect.width,
-            height: rect.height,
-          }
-        : null;
-
-      finishHomeBackdrop(pending, cardRect);
-    });
-  }
-
-  // Gem noten, indlæs forsiden, og afspil derefter åbneforløbet baglæns.
-  async function closeNote(event) {
-    event.preventDefault();
-    if (isClosing.current) return;
-    isClosing.current = true;
-
-    const transition = initialNote?.id
-      ? takeNoteTransition(initialNote.id)
-      : null;
-    const savePromise = saveNote();
-
-    const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)",
-    ).matches;
-    const rectValues = transition?.rect
-      ? [
-          transition.rect.top,
-          transition.rect.left,
-          transition.rect.width,
-          transition.rect.height,
-        ]
-      : [];
-    const hasValidTransition = transition?.viewport?.width > 0
-      && transition.viewport.height > 0
-      && rectValues.length === 4
-      && rectValues.every(Number.isFinite)
-      && transition.rect.width > 0
-      && transition.rect.height > 0;
-
-    if (!hasValidTransition || prefersReducedMotion) {
-      await savePromise;
-      if (!isClosing.current) return;
-      isClosing.current = false;
-      router.push(returnHref);
-      return;
-    }
-
-    showSaveStatus("Gemmer note og indlæser forsiden...");
-    const [saved, homeRect] = await Promise.all([
-      savePromise,
-      loadHomeBackdrop(
-        transition.noteId,
-        transition.scroll ?? { left: 0, top: 0 },
-      ),
-    ]);
-    if (!isClosing.current) return;
-    if (!homeRect) {
-      setShowHomeBackdrop(false);
-      if (saved) showSaveStatus("Forsiden kunne ikke indlæses");
-    } else if (saved) {
-      showSaveStatus("");
-    }
-
-    const rect = homeRect ?? {
-      top: transition.rect.top
-        * window.innerHeight / transition.viewport.height,
-      left: transition.rect.left
-        * window.innerWidth / transition.viewport.width,
-      width: transition.rect.width
-        * window.innerWidth / transition.viewport.width,
-      height: transition.rect.height
-        * window.innerHeight / transition.viewport.height,
-    };
-    const center = {
-      top: (window.innerHeight - rect.height) / 2,
-      left: (window.innerWidth - rect.width) / 2,
-    };
-    const previewNote = {
-      ...transition.note,
-      title,
-      content: blocks.map((block) => block.text).join("\n"),
-    };
-
-    // Lukningens trin er åbningen baglæns: skjul indhold, krymp, fold, flyt og flad ud.
-    setClosing({ phase: "fading", rect, center, note: previewNote });
-    await waitForClosing(NOTE_TRANSITION_TIMINGS.fade);
-    setClosingPhase("shrinkReady");
-    await waitForClosingFrame();
-    setClosingPhase("shrinking");
-    await waitForClosing(NOTE_TRANSITION_TIMINGS.expand);
-    setClosingPhase("revealing");
-    await waitForClosing(NOTE_TRANSITION_TIMINGS.fade);
-    setClosingPhase("folding", { maskRun: Date.now() });
-    await waitForClosing(NOTE_TRANSITION_TIMINGS.peel);
-    setClosingPhase("returnReady");
-    await waitForClosingFrame();
-    setClosingPhase("returning");
-    await waitForClosing(NOTE_TRANSITION_TIMINGS.center);
-    setClosingPhase("unfolding", { maskRun: Date.now() });
-    await waitForClosing(NOTE_TRANSITION_TIMINGS.reverse);
-
-    flushSync(() => setClosing(null));
-    isClosing.current = false;
-    router.push(returnHref);
-  }
-
   const currentBlock = blocks.find((block) => block.id === activeBlockId);
   const activeFormat = {
     h1: currentBlock?.heading === "h1",
@@ -797,110 +586,11 @@ export default function NotePage({ initialNote = null, returnToHome = false }) {
     underline: Boolean(currentBlock?.underline),
   };
 
-  const closingIsCentered = [
-    "shrinking",
-    "revealing",
-    "folding",
-    "returnReady",
-  ].includes(closing?.phase);
-  const closingIsAtSource = ["returning", "unfolding"].includes(closing?.phase);
-  const closingIsPeeling = [
-    "folding",
-    "returnReady",
-    "returning",
-    "unfolding",
-  ].includes(closing?.phase);
-  const closingMaskSuffix = closing?.phase === "unfolding" ? "-reverse" : "";
-  const closingPeelMaskImage = closingIsPeeling
-    ? `url("/images/note-peel-mask${closingMaskSuffix}.svg?run=${closing.maskRun}")`
-    : undefined;
-  const closingPeelFlapMaskImage = closingIsPeeling
-    ? `url("/images/note-peel-flap${closingMaskSuffix}.svg?run=${closing.maskRun}")`
-    : undefined;
-  // Hvert trin placerer noten på skærmen, i midten eller over det oprindelige kort.
-  const closingStyle = closing
-    ? {
-        position: "fixed",
-        top: closingIsAtSource
-          ? `${closing.rect.top}px`
-          : closingIsCentered
-            ? `${closing.center.top}px`
-            : "0px",
-        left: closingIsAtSource
-          ? `${closing.rect.left}px`
-          : closingIsCentered
-            ? `${closing.center.left}px`
-            : "0px",
-        width: closingIsCentered || closingIsAtSource
-          ? `${closing.rect.width}px`
-          : "100vw",
-        height: closingIsCentered || closingIsAtSource
-          ? `${closing.rect.height}px`
-          : "100dvh",
-        minHeight: 0,
-        padding: 0,
-        overflow: "hidden",
-        zIndex: 1000,
-        isolation: "isolate",
-        transition: [
-          "shrinkReady",
-          "shrinking",
-        ].includes(closing.phase)
-          ? `top ${NOTE_TRANSITION_TIMINGS.expand}ms ease, left ${NOTE_TRANSITION_TIMINGS.expand}ms ease, width ${NOTE_TRANSITION_TIMINGS.expand}ms ease, height ${NOTE_TRANSITION_TIMINGS.expand}ms ease`
-          : ["returnReady", "returning"].includes(closing.phase)
-            ? `top ${NOTE_TRANSITION_TIMINGS.center}ms ease, left ${NOTE_TRANSITION_TIMINGS.center}ms ease`
-            : "none",
-        ...(closingIsPeeling && {
-          "--closing-peel-mask-image": closingPeelMaskImage,
-          "--closing-peel-flap-mask-image": closingPeelFlapMaskImage,
-        }),
-      }
-    : undefined;
-
   const editor = (
     <main
-      className={[
-        styles.screen,
-        closing && styles.closingScreen,
-        showHomeBackdrop && styles.screenAboveBackdrop,
-      ].filter(Boolean).join(" ")}
-      style={{
-        backgroundColor: closing ? "transparent" : noteColor,
-        ...closingStyle,
-      }}
+      className={styles.screen}
+      style={{ backgroundColor: noteColor }}
     >
-      {closing && (
-        <>
-          {/* Papirflade, kortpreview og flap lagdeles over den indlæste forside. */}
-          <div
-            className={`${styles.closingSurface} ${closingIsPeeling ? styles.closingSurfacePeeling : ""}`}
-            style={{ backgroundColor: noteColor }}
-          />
-          <div
-            className={[
-              styles.closingPreview,
-              ["revealing", "folding", "returnReady", "returning", "unfolding"]
-                .includes(closing.phase) && styles.closingPreviewVisible,
-              closingIsPeeling && styles.closingPreviewPeeling,
-            ].filter(Boolean).join(" ")}
-            aria-hidden="true"
-          >
-            <NoteCard
-              note={closing.note}
-              interactive={false}
-              colorOverride={noteColor}
-              peelMaskImage={closingPeelMaskImage}
-            />
-          </div>
-          {closingIsPeeling && (
-            <span
-              className={styles.closingFlap}
-              style={{ backgroundColor: noteColor }}
-              aria-hidden="true"
-            />
-          )}
-        </>
-      )}
       <h1 className={styles.visuallyHidden}>
         {title || "Redigér note"}
       </h1>
@@ -1189,21 +879,5 @@ export default function NotePage({ initialNote = null, returnToHome = false }) {
     </main>
   );
 
-  if (!showHomeBackdrop) return editor;
-
-  return (
-    <div className={styles.transitionRoot}>
-      {/* Forsiden indlæses bag editoren, før den synlige lukkeanimation starter. */}
-      <iframe
-        ref={homeBackdropRef}
-        className={styles.homeBackdrop}
-        src={returnHref}
-        title="Forside med noter"
-        aria-hidden="true"
-        tabIndex={-1}
-        onLoad={handleHomeBackdropLoad}
-      />
-      {editor}
-    </div>
-  );
+  return editor;
 }
