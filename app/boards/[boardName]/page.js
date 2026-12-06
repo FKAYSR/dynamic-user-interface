@@ -2,7 +2,6 @@ import { notFound, redirect } from "next/navigation";
 import { createClient, getCurrentUser } from "@/lib/supabase/server";
 import HomeHeader from "@/components/navigation/HomeHeader";
 import { getBoardSlug } from "@/components/navigation/boardUtils";
-import getNotePreview from "@/components/note/notePreview";
 import NoteGrid from "@/components/note/NoteGrid";
 import AddNoteButton from "@/components/note/AddNoteButton";
 import styles from "./page.module.css";
@@ -95,7 +94,7 @@ export default async function BoardPage({ params, searchParams }) {
   const noteCards = (notes ?? []).map((note) => ({
     id: note.id,
     title: note.title,
-    content: getNotePreview(note.content),
+    content: note.content,
     color: note.color || "standard",
   }));
   const boardColor = board.color || "var(--colors-neutral-100)";

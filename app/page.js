@@ -107,7 +107,7 @@ export default async function Home({ searchParams }) {
   const noteCards = filteredNotes.map((note) => ({
     id: note.id,
     title: note.title,
-    content: getNotePreview(note.content),
+    content: note.content,
     color: note.color || "standard",
     labels: labelsByNoteId.get(note.id) ?? [],
   }));

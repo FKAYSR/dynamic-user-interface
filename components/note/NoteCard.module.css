@@ -228,6 +228,37 @@
   overflow-wrap: anywhere;
 }
 
+.contentLine {
+  display: inline;
+}
+
+.checklistMarker {
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.8rem;
+  margin-right: 0.4rem;
+  border: 1.5px solid currentColor;
+  border-radius: 0.15rem;
+  vertical-align: -0.08rem;
+}
+
+.checklistMarkerChecked {
+  position: relative;
+  background: currentColor;
+}
+
+.checklistMarkerChecked::after {
+  position: absolute;
+  top: 0.05rem;
+  left: 0.18rem;
+  width: 0.22rem;
+  height: 0.4rem;
+  border: solid var(--colors-neutral-50);
+  border-width: 0 1.5px 1.5px 0;
+  content: "";
+  transform: rotate(45deg);
+}
+
 .colorOptions {
   position: absolute;
   z-index: 1;
