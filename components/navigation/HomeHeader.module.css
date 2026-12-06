@@ -23,6 +23,10 @@
   object-fit: contain;
 }
 
+.sortIcon {
+  filter: var(--icons-color-neutral-400-filter);
+}
+
 .touchArea {
   display: flex;
   width: 3rem;

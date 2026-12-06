@@ -1,7 +1,5 @@
-﻿<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="S&#195;&#184;ge side ikoner">
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g id="droplet">
-<path id="Vector" d="M18.7879 19.8591L5.21213 5.31368M18.497 13.6C18.497 10.0654 12.097 4 12.097 4C12.097 4 5.69698 10.0654 5.69698 13.6C5.69698 17.1346 8.56235 20 12.097 20C15.6316 20 18.497 17.1346 18.497 13.6Z" stroke="#262626" stroke-width="2"/>
-</g>
+<path id="Vector" d="M19.402 20C15.362 15.27 9.39354 10.0391 4.59797 5.27602M17.8873 14.0541C17.6315 10.7732 10.9968 4 10.9968 4C10.9968 4 5.31345 9.89293 5.58998 13.4389C5.83934 16.6366 8.95759 19.3036 12.3264 19.5207C15.5904 19.731 18.1592 17.5403 17.8873 14.0541Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
 </g>
 </svg>

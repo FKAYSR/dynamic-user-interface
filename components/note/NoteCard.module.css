@@ -101,7 +101,7 @@
   background: rgb(255 255 255 / 20%);
   color: #3c2b22;
   font-family: var(--font-sticky-note-label), cursive;
-  font-size: 0.75rem;
+  font-size: var(--typography-sizes-12px);
   line-height: normal;
   letter-spacing: -0.0225rem;
   text-overflow: ellipsis;

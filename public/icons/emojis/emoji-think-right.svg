@@ -1,6 +1,7 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M14 15H17M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M8.5 9C8.22386 9 8 8.77614 8 8.5C8 8.22386 8.22386 8 8.5 8C8.77614 8 9 8.22386 9 8.5C9 8.77614 8.77614 9 8.5 9Z" fill="#262626" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M15.5 9C15.2239 9 15 8.77614 15 8.5C15 8.22386 15.2239 8 15.5 8C15.7761 8 16 8.22386 16 8.5C16 8.77614 15.7761 9 15.5 9Z" fill="#262626" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="emoji-think-right">
+<path id="Vector" d="M13.0399 15.1863C14.2804 15.2088 15.5003 15.0039 16.8608 15.0188M22.1482 11.8571C21.7182 17.0909 16.8708 21.3551 10.9733 21.5617C5.29568 21.7606 1.36021 17.3921 1.81188 11.8956C2.29822 5.97721 7.31088 2.16264 12.9663 1.9645C18.1082 1.78436 22.6033 6.31969 22.1482 11.8571Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+<path id="Vector_2" d="M8.65051 9.15515C8.36092 9.16964 8.18017 8.92767 8.18997 8.64278C8.19972 8.35953 8.44865 8.11677 8.73233 8.10257C8.97858 8.09024 9.22512 8.31088 9.21663 8.5576C9.20717 8.83239 8.9038 9.14247 8.65051 9.15515Z" fill="#525252" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+<path id="Vector_3" d="M15.7436 8.80893C15.4669 8.82279 15.1489 8.64514 15.1591 8.34928C15.1678 8.09558 15.4418 7.87505 15.7252 7.86086C16.0069 7.84675 16.2602 7.95665 16.25 8.25189C16.2403 8.53502 16.0009 8.79605 15.7436 8.80893Z" fill="#525252" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+</g>
 </svg>
-

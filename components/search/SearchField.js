@@ -21,7 +21,7 @@ export default function SearchField({
       }}
     >
       <Link className={styles.backButton} href={backHref} aria-label="Tilbage">
-        <Image src={iconPath("arrow-left.svg")} alt="" width={48} height={48} />
+        <Image src={iconPath("arrow-left.svg")} alt="" width={24} height={24} />
       </Link>
       <input
         className={styles.input}

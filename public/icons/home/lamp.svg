@@ -1,4 +1,5 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M9 21H12M15 21H12M12 21L12 11M12 7L12 11M12 11L6 11L9 3H15L18 11H12Z" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="lamp">
+<path id="Vector" d="M9.1473 21.1462C10.3033 21.1651 11.2425 21.4118 12.389 21.399M12.389 21.399C13.2132 21.4003 13.8346 21.2841 14.7707 21.1891M12.389 21.399C11.9975 18.2566 11.7694 14.2191 11.9144 10.9613M11.9144 10.9613C12.2305 9.81897 12.234 8.37727 12.1876 6.95508M11.9144 10.9613C10.2012 11.0207 8.2969 10.7687 6.20206 10.7831C7.26054 8.45123 7.91194 5.7237 8.93028 3.01678C10.5497 2.76786 13.1837 2.60615 14.9492 2.62487C15.9935 5.27786 16.8563 7.87223 17.9514 10.8265C16.2834 10.6839 13.7606 11.0001 11.9144 10.9613Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+</g>
 </svg>
-

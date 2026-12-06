@@ -9,6 +9,10 @@ import styles from "./page.module.css";
 
 export const instant = false;
 
+export const metadata = {
+  title: "Tavle",
+};
+
 // Henter tavlen og dens noter efter at have kontrolleret brugerens adgang.
 export default async function BoardPage({ params, searchParams }) {
   const user = await getCurrentUser();

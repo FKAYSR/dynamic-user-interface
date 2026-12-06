@@ -1,4 +1,5 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2M12 22C6.5 22 2 17.5 2 12C2 6.5 6.5 2 12 2M12 22V12M12 2V12M12 12L17 17.5M12 12L17 7M12 12H19" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="orange-half">
+<path id="Ellipse" d="M11.7019 1.69717C6.59918 1.72525 1.22078 7.69681 1.56953 12.633C1.93735 17.839 6.92163 22.0219 12.6464 21.9904C18.2202 21.9598 22.1149 17.2642 21.7073 11.4949C21.3155 5.94898 17.5658 1.66491 11.7019 1.69717ZM11.7019 1.69717C12.0982 4.62712 11.8101 8.6858 11.8399 12.2526C12.0577 15.4478 12.5959 18.6726 12.6464 21.9904M11.8399 12.2526C13.4927 13.8655 15.0798 15.926 16.9981 18.0876M11.8399 12.2526C13.1396 10.6178 14.9091 8.38054 16.3641 6.66757M11.8399 12.2526C13.7606 11.7216 16.7837 11.8501 19.1484 12.0067" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+</g>
 </svg>
-
