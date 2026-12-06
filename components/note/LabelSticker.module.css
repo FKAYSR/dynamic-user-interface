@@ -1,0 +1,67 @@
+.sticker {
+  position: relative;
+  display: inline-flex;
+  min-width: 0;
+  max-width: 100%;
+  align-items: center;
+  gap: 0;
+  overflow: visible;
+  padding: 0.1875rem 0.5rem;
+  color: var(--icons-stroke-color);
+  font-family: var(--font-sticky-note-label), cursive;
+  font-size: var(--typography-sizes-14px);
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.filterDefinitions {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.wrap {
+  white-space: normal;
+}
+
+.small {
+  gap: 0;
+  padding: 0.0625rem 0.3125rem;
+  font-size: var(--typography-sizes-12px);
+}
+
+.icon {
+  width: 1.125rem;
+  height: 1.125rem;
+  flex: 0 0 auto;
+  background-color: var(--icons-stroke-color);
+  -webkit-mask-image: var(--icon-mask);
+  mask-image: var(--icon-mask);
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
+.small .icon {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+.name {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--icons-stroke-color);
+  font-family: inherit;
+  text-overflow: ellipsis;
+}
+
+.wrap .name {
+  overflow: visible;
+  overflow-wrap: anywhere;
+  text-overflow: clip;
+}

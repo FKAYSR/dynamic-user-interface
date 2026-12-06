@@ -14,6 +14,7 @@
   --colors-marked: hsl(196 100% 27%);
   --colors-text: var(--colors-neutral-950);
 
+  --colors-neutral-0: hsl(0 0% 100%);
   --colors-neutral-50: hsl(0 0% 98%);
   --colors-neutral-100: hsl(0 0% 96%);
   --colors-neutral-200: hsl(0 0% 90%);

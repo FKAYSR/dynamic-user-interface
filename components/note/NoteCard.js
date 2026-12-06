@@ -6,9 +6,11 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { flushSync } from "react-dom";
 import styles from "./NoteCard.module.css";
+import LabelSticker from "./LabelSticker";
 import noteColors from "./noteColors";
 import { getNoteBlocks, getNoteText } from "./noteContent";
 import { NOTE_TRANSITION_TIMINGS } from "./noteTransition";
+import { iconPath } from "@/lib/iconPath";
 
 let cardNavigationInProgress = false;
 
@@ -197,18 +199,24 @@ export default function NoteCard({
             aria-label={labels.length > 0 ? "Etiketter" : undefined}
           >
             {visibleLabels.map((label) => (
-              <span className={styles.labelPill} key={label.id} role="listitem">
-                {label.name}
-              </span>
+              <LabelSticker
+                className={styles.labelPill}
+                icon={iconPath(label.icon)}
+                key={label.id}
+                name={label.name}
+                role="listitem"
+                size="small"
+              />
             ))}
             {hiddenLabels.length > 0 && (
-              <span
+              <LabelSticker
                 className={`${styles.labelPill} ${styles.labelOverflow}`}
+                key="label-overflow"
+                name={`+${hiddenLabels.length}`}
                 role="listitem"
-                aria-label={`${hiddenLabels.length} flere etiketter: ${hiddenLabels.map((label) => label.name).join(", ")}`}
-              >
-                +{hiddenLabels.length}
-              </span>
+                ariaLabel={`${hiddenLabels.length} flere etiketter: ${hiddenLabels.map((label) => label.name).join(", ")}`}
+                size="small"
+              />
             )}
           </div>
 

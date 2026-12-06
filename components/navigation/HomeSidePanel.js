@@ -4,6 +4,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import noteColors from "@/components/note/noteColors";
 import LabelPanel from "@/components/note/LabelPanel";
+import LabelSticker from "@/components/note/LabelSticker";
 import styles from "./HomeSidePanel.module.css";
 import { iconPath } from "@/lib/iconPath";
 import { getBoardHref, sortBoardsByLastAccessed } from "./boardUtils";
@@ -392,14 +393,10 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
                         router.push(`/?label=${encodeURIComponent(label.id)}`);
                       }}
                     >
-                      <Image
-                        className={styles.labelIcon}
-                        src={iconPath(label.icon)}
-                        alt=""
-                        width={24}
-                        height={24}
+                      <LabelSticker
+                        icon={iconPath(label.icon)}
+                        name={label.name}
                       />
-                      <span>{label.name}</span>
                     </button>
                   ))}
                 </div>

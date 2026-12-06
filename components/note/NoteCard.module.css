@@ -78,34 +78,18 @@
 
 .labelsBox {
   display: flex;
-  min-height: 1.5625rem;
+  min-height: 2rem;
   flex: 0 0 auto;
   align-items: center;
   justify-content: flex-end;
   gap: 0.25rem;
-  overflow: hidden;
+  overflow: visible;
   padding: 0.125rem;
   background: rgb(0 0 0 / 4%);
 }
 
 .labelPill {
-  display: inline-flex;
-  min-width: 0;
-  max-width: 100%;
   flex: 0 1 auto;
-  min-height: 0;
-  align-items: center;
-  overflow: hidden;
-  padding: 0.125rem 0.25rem;
-  border-radius: var(--full-circle);
-  background: rgb(255 255 255 / 20%);
-  color: #3c2b22;
-  font-family: var(--font-sticky-note-label), cursive;
-  font-size: var(--typography-sizes-12px);
-  line-height: normal;
-  letter-spacing: -0.0225rem;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 
 .labelOverflow {

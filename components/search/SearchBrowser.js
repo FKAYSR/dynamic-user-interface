@@ -56,12 +56,13 @@ export default function SearchBrowser({ labels, boards, types, colors }) {
             <div className={styles.sectionHeading}>
               <h2 id="search-labels">Etiketter</h2>
             </div>
-            <div className={styles.itemRow}>
+            <div className={`${styles.itemRow} ${styles.labelItemRow}`}>
               {filteredLabels.map((label) => (
                 <SearchItem
                   key={label.id}
                   title={label.name}
                   icon={iconPath(label.icon)}
+                  sticker
                   onClick={() => router.push(`/?label=${encodeURIComponent(label.id)}`)}
                 />
               ))}

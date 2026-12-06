@@ -13,6 +13,12 @@
   cursor: pointer;
 }
 
+.stickerItem {
+  max-width: 100%;
+  flex-direction: row;
+  align-items: center;
+}
+
 .iconCircle {
   display: flex;
   flex: 0 0 56px;
