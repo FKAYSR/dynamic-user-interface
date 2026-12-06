@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import styles from "./UndoDeleteToast.module.css";
-import { takePendingDeletedNote } from "./noteTransition";
+import { takePendingNoteAction } from "./noteTransition";
 
 const DISMISS_DELAY = 8000;
 const FADE_DURATION = 180;
@@ -48,8 +48,8 @@ export default function UndoDeleteToast({ actionColor }) {
       }, FADE_DURATION);
     }
 
-    function showPendingDeletion() {
-      const pending = takePendingDeletedNote();
+    function showPendingAction() {
+      const pending = takePendingNoteAction();
       if (!pending) return;
 
       clearTimeouts();
@@ -61,13 +61,29 @@ export default function UndoDeleteToast({ actionColor }) {
       dismissTimeout.current = window.setTimeout(dismiss, DISMISS_DELAY);
     }
 
-    window.addEventListener("note-deleted", showPendingDeletion);
-    window.addEventListener("scroll", dismiss, { capture: true, passive: true });
-    showPendingDeletion();
+    function dismissOnScrollIntent(event) {
+      if (event.type === "keydown") {
+        const scrollKeys = ["ArrowDown", "ArrowUp", "PageDown", "PageUp", "Home", "End", " "];
+        const target = event.target;
+        const isInteractive = target instanceof Element
+          && target.closest("button, a, input, textarea, select, [contenteditable='true']");
+        if (!scrollKeys.includes(event.key) || isInteractive) return;
+      }
+
+      dismiss();
+    }
+
+    window.addEventListener("note-action", showPendingAction);
+    window.addEventListener("wheel", dismissOnScrollIntent, { passive: true });
+    window.addEventListener("touchmove", dismissOnScrollIntent, { passive: true });
+    window.addEventListener("keydown", dismissOnScrollIntent);
+    showPendingAction();
 
     return () => {
-      window.removeEventListener("note-deleted", showPendingDeletion);
-      window.removeEventListener("scroll", dismiss, true);
+      window.removeEventListener("note-action", showPendingAction);
+      window.removeEventListener("wheel", dismissOnScrollIntent);
+      window.removeEventListener("touchmove", dismissOnScrollIntent);
+      window.removeEventListener("keydown", dismissOnScrollIntent);
       clearTimeouts();
     };
   }, []);
@@ -82,7 +98,9 @@ export default function UndoDeleteToast({ actionColor }) {
       const response = await fetch(`/api/notes/${noteId}`, {
         method: "PATCH",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "restore" }),
+        body: JSON.stringify({
+          action: deletionRef.current.action === "archive" ? "unarchive" : "restore",
+        }),
       });
 
       if (!response.ok) {
@@ -124,7 +142,11 @@ export default function UndoDeleteToast({ actionColor }) {
       disabled={isUndoing}
     >
       <span className={styles.message}>
-        {errorMessage || "Noten er flyttet til papirkurven"}
+        {errorMessage || (
+          deletion.action === "archive"
+            ? "Noten er arkiveret"
+            : "Noten er flyttet til papirkurven"
+        )}
       </span>
       <span className={styles.undoButton}>
         {isUndoing ? "Fortryder..." : "Fortryd"}

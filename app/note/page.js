@@ -16,6 +16,7 @@ import noteColors from "../../components/note/noteColors";
 import { getNoteBlocks } from "../../components/note/noteContent";
 import {
   NOTE_TRANSITION_TIMINGS,
+  announceArchivedNote,
   announceDeletedNote,
   takeNoteTransition,
 } from "../../components/note/noteTransition";
@@ -517,8 +518,8 @@ export default function NotePage({ initialNote = null, returnToHome = false }) {
 
       if (!response.ok) throw new Error("Kunne ikke arkivere noten.");
 
-      router.push(returnHref);
-      router.refresh();
+      announceArchivedNote(initialNote.id);
+      router.replace(returnHref);
     } catch {
       setArchiveError(true);
     }
