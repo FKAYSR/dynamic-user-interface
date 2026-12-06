@@ -20,21 +20,44 @@ export function getNoteText(content) {
 
 // Omdanner gemt noteindhold til de blokke, noteeditoren arbejder med.
 export function getNoteBlocks(content) {
+  if (typeof content === "string" && content.startsWith("[")) {
+    try {
+      const parsed = JSON.parse(content);
+      if (Array.isArray(parsed)) {
+        content = parsed;
+      }
+    } catch {
+      // Invalid JSON remains ordinary note text.
+    }
+  }
+
   if (Array.isArray(content)) {
     return content
       .map((block, index) => {
         if (typeof block === "string") {
+          const legacyChecklist = block.match(/^-\s*\[([ xX])\]\s*(.*)$/);
+          if (legacyChecklist) {
+            return {
+              id: index + 1,
+              type: "checklist",
+              text: legacyChecklist[2],
+              checked: legacyChecklist[1].toLowerCase() === "x",
+            };
+          }
+
           return { id: index + 1, type: "paragraph", text: block, checked: false };
         }
 
         const text = getNoteText(block);
-        if (!text && block?.type !== "checklist") {
+        const hasChecklistState = block && typeof block === "object"
+          && ("checked" in block || block.type === "checklist");
+        if (!text && !hasChecklistState) {
           return null;
         }
 
         return {
           id: block.id ?? index + 1,
-          type: block.type === "checklist" ? "checklist" : "paragraph",
+          type: hasChecklistState ? "checklist" : "paragraph",
           text,
           checked: Boolean(block.checked),
           heading: block.heading,

@@ -7,7 +7,7 @@ import { useRouter } from "next/navigation";
 import { flushSync } from "react-dom";
 import styles from "./NoteCard.module.css";
 import noteColors from "./noteColors";
-import { getNoteText } from "./noteContent";
+import { getNoteBlocks, getNoteText } from "./noteContent";
 import { NOTE_TRANSITION_TIMINGS } from "./noteTransition";
 
 let cardNavigationInProgress = false;
@@ -27,6 +27,7 @@ export default function NoteCard({
   const [opening, setOpening] = useState(null);
   const title = getNoteText(note.title);
   const content = getNoteText(note.content);
+  const contentBlocks = getNoteBlocks(note.content);
   const CardElement = interactive ? Link : "article";
   const preview = content.slice(0, 100).trim();
   const labels = note.labels ?? [];
@@ -229,7 +230,22 @@ export default function NoteCard({
               {title && <h2 className={styles.title}>{title}</h2>}
             </div>
 
-            {content && <p className={styles.content}>{content}</p>}
+            {content && (
+              <p className={styles.content}>
+                {contentBlocks.map((block, index) => (
+                  <span className={styles.contentLine} key={block.id}>
+                    {block.type === "checklist" && (
+                      <span
+                        className={`${styles.checklistMarker} ${block.checked ? styles.checklistMarkerChecked : ""}`}
+                        aria-hidden="true"
+                      />
+                    )}
+                    {block.text}
+                    {index < contentBlocks.length - 1 && <br />}
+                  </span>
+                ))}
+              </p>
+            )}
           </div>
         </div>
 
