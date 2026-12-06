@@ -1,11 +1,10 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g clip-path="url(#clip0_45_2489)">
-<path d="M10.6115 10.1109L18.3896 2.33276C22.6854 6.62853 22.6854 13.5933 18.3896 17.8891C14.0939 22.1849 7.12907 22.1849 2.8333 17.8891L10.6115 10.1109ZM10.6115 10.1109L10.2579 18.2427M10.6115 10.1109H18.3896M10.6115 10.1109L15.9148 15.4142" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="orange-slice" clip-path="url(#clip0_0_82)">
+<path id="Ellipse" d="M9.72323 10.2147C12.7408 7.31152 15.8215 4.75434 18.3432 2.02167C22.9156 6.60059 22.29 13.2291 18.1 17.4733C13.7039 21.9265 6.58743 21.8203 2.62598 17.8532C5.27005 15.0962 7.13025 12.8166 9.72323 10.2147ZM9.72323 10.2147C9.20511 12.4281 9.55852 14.7946 9.69904 17.9051M9.72323 10.2147C12.454 9.84121 15.8 10.0137 18.8956 10.1604M9.72323 10.2147C11.5787 11.5352 13.8309 13.7324 15.7091 15.5103" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
 </g>
 <defs>
-<clipPath id="clip0_45_2489">
+<clipPath id="clip0_0_82">
 <rect width="24" height="24" fill="white"/>
 </clipPath>
 </defs>
 </svg>
-

@@ -36,7 +36,7 @@
 .notice {
   margin: 8px 8px 16px;
   color: var(--colors-neutral-600);
-  font-size: 14px;
+  font-size: var(--typography-sizes-14px);
 }
 
 .boardCarousel {
@@ -71,7 +71,7 @@
   border: 0;
   background: transparent;
   color: var(--colors-text);
-  font: 400 16px/1 var(--typography-font-family-tekst);
+  font: var(--typography-weight-regular) var(--typography-sizes-16px)/1 var(--typography-font-family-tekst);
   text-align: center;
   cursor: pointer;
 }

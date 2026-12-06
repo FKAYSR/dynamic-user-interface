@@ -24,10 +24,17 @@
 .input {
   flex: 1;
   min-width: 0;
+  min-height: 48px;
   border: 0;
   color: var(--colors-text);
   background: transparent;
-  font: 400 15px/1 var(--typography-font-family-tekst);
+  font-size: var(--typography-sizes-længere-tekst);
+  font-weight: var(--typography-weight-regular);
+  line-height: 1;
+}
+
+.input:focus-visible {
+  outline: none;
 }
 
 .input::placeholder {

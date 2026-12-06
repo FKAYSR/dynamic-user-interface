@@ -39,7 +39,7 @@ export default function PreboardingFlow({
           aria-label="Tidligere login-side"
           aria-hidden="true"
         >
-          <h2>Log in</h2>
+          <h2>Log ind</h2>
           <p>Skriv email og adgangskode for at logge ind</p>
           <div className={styles.previewField}>
             <span>Email</span>
@@ -55,7 +55,7 @@ export default function PreboardingFlow({
       {step === 1 ? (
         <section className={styles.welcomeCard} data-node-id="545:2464">
           <h1>Velkommen!</h1>
-          <p>Vi er så glade for at du har valgt at bruge Notes.</p>
+          <p>Vi er så glade for, at du har valgt at bruge Dynamiske Noter.</p>
           <p>
             For at sikre den bedste oplevelse, skal du vælge dit personlige
             udseende til appen

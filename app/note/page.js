@@ -14,7 +14,12 @@ import PaperLayoutPanel from "../../components/note/PaperLayoutPanel";
 import LabelPanel from "../../components/note/LabelPanel";
 import noteColors from "../../components/note/noteColors";
 import { getNoteBlocks } from "../../components/note/noteContent";
-import { getBoardHref } from "@/components/navigation/boardUtils";
+import {
+  NOTE_TRANSITION_TIMINGS,
+  announceArchivedNote,
+  announceDeletedNote,
+  takeNoteTransition,
+} from "../../components/note/noteTransition";
 import { iconPath } from "@/lib/iconPath";
 
 // Normaliserer ét gemt afsnit og genkender også den gamle tjeklistetekst.
@@ -117,7 +122,7 @@ const iconSizes = {
 };
 
 const editingActions = [
-  { label: "Tilføj indhold", icon: "add-item.svg", panel: "items" },
+  { label: "Tilføj indhold", icon: "add-item.svg", panel: "items", className: styles.neutralIcon },
   { label: "Skift farve", icon: "palette.svg", panel: "colors" },
   { label: "Tekstformatering", icon: "A.svg", panel: "typography" },
   { label: "Tilføj checkliste", icon: "checkbox.svg", command: "checklist" },
@@ -163,12 +168,10 @@ function IconControl({
   );
 }
 
-export default function NotePage({ initialNote = null }) {
+export default function NotePage({ initialNote = null, returnToHome = false }) {
   // Samler editorens tilstand, så alle ændringer kan gemmes som én note.
   const router = useRouter();
-  const returnHref = initialNote?.board?.name
-    ? getBoardHref(initialNote.board)
-    : "/";
+  const returnHref = "/";
   const [title, setTitle] = useState(initialNote?.title ?? "");
   const [titleFocused, setTitleFocused] = useState(false);
   const [blocks, setBlocks] = useState(() =>
@@ -515,8 +518,8 @@ export default function NotePage({ initialNote = null }) {
 
       if (!response.ok) throw new Error("Kunne ikke arkivere noten.");
 
-      router.push(returnHref);
-      router.refresh();
+      announceArchivedNote(initialNote.id);
+      router.replace(returnHref);
     } catch {
       setArchiveError(true);
     }
@@ -540,11 +543,16 @@ export default function NotePage({ initialNote = null }) {
 
     deleteTimeouts.current.push(window.setTimeout(async () => {
       try {
+        if (!await saveNote()) {
+          throw new Error("Kunne ikke gemme noten før sletning.");
+        }
+
         if (initialNote?.id) {
           const response = await fetch(`/api/notes/${initialNote.id}`, {
             method: "DELETE",
           });
           if (!response.ok) throw new Error("Kunne ikke slette noten.");
+          announceDeletedNote(initialNote.id);
         }
 
         router.push(returnHref);
@@ -589,8 +597,11 @@ export default function NotePage({ initialNote = null }) {
     underline: Boolean(currentBlock?.underline),
   };
 
-  return (
-    <main className={styles.screen} style={{ backgroundColor: noteColor }}>
+  const editor = (
+    <main
+      className={styles.screen}
+      style={{ backgroundColor: noteColor }}
+    >
       <h1 className={styles.visuallyHidden}>
         {title || "Redigér note"}
       </h1>
@@ -601,14 +612,20 @@ export default function NotePage({ initialNote = null }) {
         <div className={styles.topSection}>
           <nav className={styles.noteNav} aria-label="Notehandling" style={{ backgroundColor: noteColor }}>
             <IconControl
-              href={returnHref}
-              label={initialNote?.board?.name ? "Tilbage til tavlen" : "Tilbage til forsiden"}
+              href={returnToHome ? "/" : returnHref}
+              label={returnToHome ? "Tilbage til forsiden" : "Tilbage"}
               icon="arrow-left.svg"
               className={styles.plainButton}
               onClick={async (event) => {
                 event.preventDefault();
                 await saveNote();
-                router.push(returnHref);
+                if (returnToHome) {
+                  router.replace("/");
+                } else if (window.history.length > 1) {
+                  router.back();
+                } else {
+                  router.push(returnHref);
+                }
               }}
             />
             <span className={styles.saveStatus} role="status" aria-live="polite">
@@ -678,9 +695,9 @@ export default function NotePage({ initialNote = null }) {
                     rows={1}
                     style={{
                       fontSize: block.heading === "h1"
-                        ? "2rem"
+                        ? "var(--typography-sizes-h1)"
                         : block.heading === "h2"
-                          ? "1.5rem"
+                          ? "var(--typography-sizes-24px)"
                           : undefined,
                       fontWeight: block.heading || block.bold
                         ? "var(--typography-weight-bold)"
@@ -853,10 +870,12 @@ export default function NotePage({ initialNote = null }) {
         </div>
       )}
       {isDeleting && (
-        <img
+        <Image
           className={styles.paperBall}
           src="/images/curled-paper.svg"
           alt=""
+          width={500}
+          height={500}
           aria-hidden="true"
         />
       )}
@@ -870,4 +889,6 @@ export default function NotePage({ initialNote = null }) {
       )}
     </main>
   );
+
+  return editor;
 }

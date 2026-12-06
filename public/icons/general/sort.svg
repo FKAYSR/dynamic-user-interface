@@ -1,11 +1,3 @@
-﻿<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="Forside ikon">
-<g id="Component 1">
-<g id="Property 1=Default">
-<g id="Frame 20">
-<path id="Vector" d="M21.2732 16.25V24.75M24.7503 20.25L21.2732 16.25L17.7962 20.25M26.7267 31.75V23.25M30.2038 27.75L26.7267 31.75L23.2497 27.75" stroke="#A9ABB8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-</g>
-</g>
-</g>
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M21.273 16.3969C21.1357 19.1043 21.4108 22.4403 21.7202 25.4796M24.8286 20.4133C23.4259 19.2507 22.2786 17.7205 21.273 16.3969C20.3595 17.7049 19.0411 19.631 17.6187 21.1138M27.5227 31.6031C27.5816 28.8932 26.8194 25.7071 26.2787 22.6389M30.3814 28.1828C29.2236 29.73 28.2784 30.4316 27.5227 31.6031C26.5899 30.1831 24.6169 28.7461 23.1764 27.3177" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
 </svg>

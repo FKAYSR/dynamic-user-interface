@@ -1,7 +1,6 @@
 .page {
   width: 100%;
   min-height: 100vh;
-  padding-top: 40px;
   background: var(--colors-background);
 }
 
@@ -33,18 +32,23 @@
 
 .sectionHeading h2 {
   color: var(--colors-text);
-  font-size: 12px;
+  font-size: var(--typography-sizes-16px);
   font-weight: var(--typography-weight-bold);
   line-height: 1;
 }
 
 .moreButton {
+  min-width: 48px;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   padding: 0;
   border: 0;
   color: var(--colors-neutral-500);
   background: transparent;
   font: inherit;
-  font-size: 12px;
+  font-size: var(--typography-sizes-14px);
   cursor: pointer;
 }
 
@@ -74,7 +78,7 @@
 
 .colorSection h2 {
   color: var(--colors-text);
-  font-size: 12px;
+  font-size: var(--typography-sizes-16px);
   font-weight: var(--typography-weight-bold);
   letter-spacing: 0;
   line-height: 1.2;

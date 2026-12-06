@@ -1,4 +1,5 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M10 9H8M16 9H14M18 15H6M2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12Z" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="emoji-ball">
+<path id="Vector" d="M10.2319 8.95761C9.64172 8.90122 8.61658 9.1944 7.92679 9.22685M16.1092 9.09773C15.383 9.11335 14.63 8.92863 13.9113 8.87097M18.4484 15.563C14.6308 15.5552 9.99013 15.1368 5.89411 14.8279M1.79287 12.1779C1.58382 17.5425 5.42212 22.0564 11.2165 22.1298C16.8364 22.201 21.437 17.556 21.6626 11.7668C21.8722 6.38758 17.1971 1.90527 11.9613 1.83892C6.10276 1.76467 2.00478 6.74001 1.79287 12.1779Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+</g>
 </svg>
-

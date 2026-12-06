@@ -6,7 +6,7 @@ import styles from "./page.module.css";
 export const instant = false;
 
 export const metadata = {
-  title: "Sign Up",
+  title: "Tilmeld",
 };
 
 // Opretter en konto og sender den nye bruger videre til onboarding.
@@ -122,7 +122,7 @@ export default async function SignUpPage({ searchParams }) {
 
         <p className={styles.switchAuth}>
           Har du allerede en bruger?
-          <Link href="/login">Log in</Link>
+          <Link href="/login">Log ind</Link>
         </p>
       </section>
     </main>

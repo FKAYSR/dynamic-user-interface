@@ -39,7 +39,7 @@
   max-width: 100%;
   overflow: hidden;
   color: var(--icons-stroke-color);
-  font-size: 12px;
+  font-size: var(--typography-sizes-14px);
   line-height: 1.2;
   text-overflow: ellipsis;
   white-space: nowrap;

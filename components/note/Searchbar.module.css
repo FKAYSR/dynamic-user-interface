@@ -4,7 +4,7 @@
   align-items: center;
   justify-content: center;
   flex: 1 0 0;
-  border-radius: 62.4375rem;
+  border-radius: var(--full-circle);
   background: var(--colors-neutral-200, #e5e5e5);
   cursor: pointer;
 }
@@ -16,10 +16,9 @@
   align-items: center;
   gap: 0.5rem;
   color: var(--colors-neutral-700, #404040);
-  font-family: Inter;
-  font-size: var(--typography-sizes-lngere-tekst, 1rem);
+  font-size: var(--typography-sizes-længere-tekst);
   font-style: normal;
-  font-weight: 400;
+  font-weight: var(--typography-weight-regular);
   line-height: normal;
   letter-spacing: -0.03rem;
 }

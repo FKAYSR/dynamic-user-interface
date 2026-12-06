@@ -9,6 +9,10 @@ import styles from "./page.module.css";
 
 export const instant = false;
 
+export const metadata = {
+  title: "Tavle",
+};
+
 // Henter tavlen og dens noter efter at have kontrolleret brugerens adgang.
 export default async function BoardPage({ params, searchParams }) {
   const user = await getCurrentUser();
@@ -108,10 +112,6 @@ export default async function BoardPage({ params, searchParams }) {
           className={styles.boardTitle}
           style={{ "--board-color": boardColor }}
         >
-          <div
-            className={styles.boardLine}
-            style={{ "--board-color": boardColor }}
-          ></div>
           <div className={styles.boardTitleContainer}>
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -145,6 +145,10 @@ export default async function BoardPage({ params, searchParams }) {
               />
             </svg>
           </div>
+          <div
+            className={styles.boardLine}
+            style={{ "--board-color": boardColor }}
+          ></div>
         </div>
         <main className={styles.main} aria-labelledby="board-title">
           {noteCards.length > 0 ? (

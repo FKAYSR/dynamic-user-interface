@@ -331,7 +331,7 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
             aria-modal="true"
             aria-labelledby={`${panelId}-title`}
           >
-            <h2 id={`${panelId}-title`} className={styles.appName}>Notes</h2>
+            <h2 id={`${panelId}-title`} className={styles.appName}>Dynamiske Noter</h2>
 
             <nav className={styles.primaryNav} aria-label="Primær navigation">
               <Link
@@ -442,6 +442,7 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
                       key={board.id}
                       aria-current={navigationKey === `board-${board.id}` ? "page" : undefined}
                       prefetch={false}
+                      onClick={() => setOpen(false)}
                     >
                       <BoardIcon color={board.color} />
                       <span>{board.name}</span>

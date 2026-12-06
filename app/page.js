@@ -8,9 +8,11 @@ import { BoardIcon } from "@/components/navigation/HomeSidePanel";
 import HomeHeader from "@/components/navigation/HomeHeader";
 import { getBoardHref, sortBoardsByLastAccessed } from "@/components/navigation/boardUtils";
 import getNotePreview from "@/components/note/notePreview";
+import groupNoteLabels from "@/components/note/noteLabelMap";
+import noteColors from "@/components/note/noteColors";
+import UndoDeleteToast from "@/components/note/UndoDeleteToast";
 
 export const instant = false;
-
 // Henter brugerens aktive noter og viser dem sammen med tavler og etiketter.
 export default async function Home({ searchParams }) {
   const user = await getCurrentUser();
@@ -27,6 +29,7 @@ export default async function Home({ searchParams }) {
   const colorFilter = typeof params?.color === "string" ? params.color : "";
   const typeFilter = typeof params?.type === "string" ? params.type : "";
   const labelFilter = typeof params?.label === "string" ? params.label : "";
+  const isUnfilteredHome = !query && !colorFilter && !typeFilter && !labelFilter;
 
   const supabase = await createClient();
   const [notesResult, boardsResult, labelsResult, linksResult] = await Promise.all([
@@ -64,6 +67,7 @@ export default async function Home({ searchParams }) {
   if (labelsError) throw labelsError;
   if (linksError) throw linksError;
 
+  const labelsByNoteId = groupNoteLabels(labels ?? [], links ?? []);
   let filteredNotes = notes ?? [];
   const selectedLabel = (labels ?? []).find((label) => label.id === labelFilter);
   if (colorFilter) {
@@ -105,7 +109,15 @@ export default async function Home({ searchParams }) {
     title: note.title,
     content: getNotePreview(note.content),
     color: note.color || "standard",
+    labels: labelsByNoteId.get(note.id) ?? [],
   }));
+  const actionColor = noteColors.find(
+    (color) => color.id === user.user_metadata?.default_note_color,
+  )?.value
+    ?? noteColors.find(
+      (color) => color.value === user.user_metadata?.default_note_color_value,
+    )?.value
+    ?? noteColors[0].value;
 
   return (
     <div className={styles.page}>
@@ -116,7 +128,7 @@ export default async function Home({ searchParams }) {
         title={selectedLabel?.name}
         titleIcon={selectedLabel ? (selectedLabel.icon || "tag.svg") : undefined}
       />
-      {!labelFilter && boards?.length > 0 && (
+      {isUnfilteredHome && boards?.length > 0 && (
         <section className={styles.boardCarousel} aria-label="Tavler">
           <h2 className={styles.visuallyHidden}>Tavler</h2>
           <div className={styles.boardCarouselItems}>
@@ -140,7 +152,7 @@ export default async function Home({ searchParams }) {
       <main className={styles.main}>
         <h1 className={styles.visuallyHidden}>Noter</h1>
         {noteCards.length > 0 ? (
-          <NoteGrid notes={noteCards} />
+          <NoteGrid notes={noteCards} returnToHome={Boolean(query)} />
         ) : (
           <p className={styles.emptyState} role="status">
             {query || colorFilter || typeFilter || labelFilter
@@ -149,7 +161,8 @@ export default async function Home({ searchParams }) {
           </p>
         )}
       </main>
-      <AddNoteButton />
+      <AddNoteButton labelId={selectedLabel?.id} />
+      <UndoDeleteToast actionColor={actionColor} />
     </div>
   );
 }

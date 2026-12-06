@@ -1,6 +1,7 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M10 14L9 14" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M10 6L9 6" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M5 10V2.6C5 2.26863 5.26863 2 5.6 2H18.4C18.7314 2 19 2.26863 19 2.6V10M5 10V21.4C5 21.7314 5.26863 22 5.6 22H18.4C18.7314 22 19 21.7314 19 21.4V10M5 10H19" stroke="#262626" stroke-width="2"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="fridge">
+<path id="Vector" d="M10.0414 14.0764L9.10874 14.0038" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+<path id="Vector_2" d="M9.7636 5.90194L8.56031 5.81666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+<path id="Vector_3" d="M18.8651 11.1079C18.8711 14.8253 19.5806 18.5498 19.9812 21.8513C19.9999 22.0057 19.8736 22.1388 19.7183 22.13C14.8849 21.8537 10.4297 21.9388 6.16232 21.8192C6.03874 21.8158 5.93665 21.7229 5.92161 21.6002C5.43587 17.6359 4.70092 12.8905 4.41913 8.90393C4.40661 6.36915 4.64781 4.27264 4.15672 1.82466C4.12466 1.66487 4.24819 1.51451 4.41111 1.51862C8.89902 1.63174 13.3481 1.50332 17.4646 1.73141C17.5788 1.73774 17.6735 1.82043 17.6948 1.93272C18.2198 4.70059 18.6815 8.3545 18.8651 11.1079ZM4.41913 8.90393C8.82482 9.31362 13.9191 10.6492 18.8651 11.1079" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+</g>
 </svg>
-

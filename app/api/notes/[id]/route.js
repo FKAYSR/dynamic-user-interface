@@ -34,6 +34,64 @@ export async function PATCH(request, { params }) {
   }
   const supabase = await createClient();
 
+  if (body?.action === "unarchive") {
+    if (typeof id !== "string") {
+      return NextResponse.json({ error: "Invalid note ID" }, { status: 400 });
+    }
+
+    const { data: note, error } = await supabase
+      .from("notes")
+      .update({ archived: false })
+      .eq("id", id)
+      .eq("user_id", user.id)
+      .eq("archived", true)
+      .is("deleted_at", null)
+      .select("id")
+      .maybeSingle();
+
+    if (error) {
+      return NextResponse.json({ error: "Could not unarchive note" }, { status: 500 });
+    }
+    if (!note) {
+      return NextResponse.json({ error: "Note not found in archive" }, { status: 404 });
+    }
+
+    revalidatePath("/");
+    revalidatePath("/archive");
+    revalidatePath(`/note/${id}`);
+
+    return NextResponse.json({ id: note.id });
+  }
+
+  if (body?.action === "restore") {
+    if (typeof id !== "string") {
+      return NextResponse.json({ error: "Invalid note ID" }, { status: 400 });
+    }
+
+    const { data: note, error } = await supabase
+      .from("notes")
+      .update({ archived: false, deleted_at: null })
+      .eq("id", id)
+      .eq("user_id", user.id)
+      .not("deleted_at", "is", null)
+      .select("id")
+      .maybeSingle();
+
+    if (error) {
+      return NextResponse.json({ error: "Could not restore note" }, { status: 500 });
+    }
+    if (!note) {
+      return NextResponse.json({ error: "Note not found in recycle bin" }, { status: 404 });
+    }
+
+    revalidatePath("/");
+    revalidatePath("/archive");
+    revalidatePath("/trash");
+    revalidatePath(`/note/${id}`);
+
+    return NextResponse.json({ id: note.id });
+  }
+
   if (body?.action === "archive") {
     if (typeof id !== "string") {
       return NextResponse.json({ error: "Invalid note ID" }, { status: 400 });
