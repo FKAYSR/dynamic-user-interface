@@ -99,6 +99,7 @@
 }
 
 .remember {
+  min-height: 48px;
   display: flex;
   align-items: center;
   gap: 4px;
@@ -113,6 +114,9 @@
 }
 
 .forgotPassword {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
   color: var(--colors-marked);
 }
 
@@ -192,6 +196,9 @@
 }
 
 .switchAuth a {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
   color: var(--colors-marked);
 }
 

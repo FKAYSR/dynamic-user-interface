@@ -55,7 +55,7 @@ export default async function logInPage({ searchParams }) {
       <section className={styles.card} data-node-id="545:1392">
         <div className={styles.topContent}>
           <header className={styles.heading}>
-            <h1>Log in</h1>
+            <h1>Log ind</h1>
             <p>Skriv email og adgangskode for at logge ind</p>
           </header>
 
@@ -109,7 +109,7 @@ export default async function logInPage({ searchParams }) {
             </div>
 
             <button className={styles.primaryButton} type="submit">
-              Log in
+              Log ind
             </button>
           </form>
         </div>

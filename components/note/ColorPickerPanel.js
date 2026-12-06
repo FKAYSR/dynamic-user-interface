@@ -24,7 +24,6 @@ export default function ColorPickerPanel({ selectedColor, onSelectColor }) {
               style={{ backgroundColor: color.value }}
               onClick={() => onSelectColor(color.value)}
             >
-              {color.icon && <Image className={styles.dropletIcon} src={iconPath(color.icon)} alt="" width={24} height={24} />}
               {selected && <Image className={styles.selectedMark} src={iconPath("color-selected.svg")} alt="" width={20} height={20} />}
             </button>
           );

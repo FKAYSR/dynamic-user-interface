@@ -39,7 +39,7 @@ export default function PreboardingFlow({
           aria-label="Tidligere login-side"
           aria-hidden="true"
         >
-          <h2>Log in</h2>
+          <h2>Log ind</h2>
           <p>Skriv email og adgangskode for at logge ind</p>
           <div className={styles.previewField}>
             <span>Email</span>

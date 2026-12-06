@@ -13,7 +13,6 @@ import noteColors from "@/components/note/noteColors";
 import UndoDeleteToast from "@/components/note/UndoDeleteToast";
 
 export const instant = false;
-
 // Henter brugerens aktive noter og viser dem sammen med tavler og etiketter.
 export default async function Home({ searchParams }) {
   const user = await getCurrentUser();

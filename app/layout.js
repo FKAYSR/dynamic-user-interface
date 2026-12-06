@@ -10,7 +10,10 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "Dynamiske Noter",
+  title: {
+    default: "Dynamiske Noter",
+    template: "%s | Dynamiske Noter",
+  },
   description: "App lavet i et skole eksamens projekt",
 };
 

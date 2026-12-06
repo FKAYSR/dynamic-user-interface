@@ -1,4 +1,4 @@
-// Tider i millisekunder; samme værdier holder åbning og omvendt lukning synkroniseret.
+// Tider i millisekunder til åbneanimationens synkroniserede faser.
 export const NOTE_TRANSITION_TIMINGS = {
   peel: 187.5,
   center: 156.25,

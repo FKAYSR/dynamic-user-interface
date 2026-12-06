@@ -1,4 +1,5 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M14.2718 10.445L18 2M9.31612 10.6323L5 2M12.7615 10.0479L8.835 2M14.36 2L13.32 4.5M6 16C6 19.3137 8.68629 22 12 22C15.3137 22 18 19.3137 18 16C18 12.6863 15.3137 10 12 10C8.68629 10 6 12.6863 6 16Z" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="medal">
+<path id="Vector" d="M14.5633 11.1034C15.2698 7.81749 16.6453 5.07636 18.1892 1.55931M9.5697 11.1278C8.04253 8.64471 6.14323 5.31369 4.39055 2.27863M12.5911 9.99679C11.2291 7.16257 10.0629 5.38935 8.31968 2.3788M13.8361 1.54321C13.4701 2.28387 13.0761 3.3764 12.7142 4.28018M6.51939 16.127C6.66925 19.5278 9.85009 22.4855 12.9235 22.2884C16.0816 22.0858 18.5177 18.3558 18.3768 15.1584C18.2451 12.1691 15.3728 9.96939 11.91 10.1915C8.47871 10.4115 6.38191 13.007 6.51939 16.127Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+</g>
 </svg>
-

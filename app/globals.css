@@ -39,6 +39,7 @@
 
   --icons-background: transparent;
   --icons-stroke-color: var(--colors-neutral-800);
+  --icons-color-neutral-800-filter: brightness(0) saturate(100%) invert(15%);
   --icons-color-neutral-400-filter: brightness(0) saturate(100%) invert(63%);
 
   --s-border-radius: 1rem;

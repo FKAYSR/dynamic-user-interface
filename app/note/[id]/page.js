@@ -6,6 +6,10 @@ import NotePage from "../page";
 
 export const instant = false;
 
+export const metadata = {
+  title: "Note",
+};
+
 function NoteTransitionFallback() {
   return (
     <main

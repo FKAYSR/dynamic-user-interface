@@ -1,4 +1,5 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M8.61093 15.8891L20.6317 3.86829M8.61093 15.8891H5.7825L2.95407 18.7175H5.7825V21.546L8.61093 18.7175V15.8891ZM20.6317 6.69671V3.86829H17.8033" stroke="#262626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="arrow-archery">
+<path id="Vector" d="M8.71283 15.5597C12.1669 12.5094 16.3235 8.30269 20.0007 4.1334M8.71283 15.5597C7.73332 15.5909 6.86406 15.6451 5.8869 15.5765C5.21932 16.5051 4.65327 17.5105 3.75998 18.426C4.65993 18.3669 5.34023 18.237 6.32582 18.2832C6.41116 19.1199 6.42293 20.4709 6.48228 21.4357C7.56464 20.7934 8.53586 19.3731 9.35346 18.334C9.33839 17.4108 8.86902 16.5175 8.71283 15.5597ZM20.1607 6.95265C20.1128 5.92589 20.1319 5.00964 20.0007 4.1334C19.0965 4.10868 17.8221 4.16192 16.8828 4.11626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#525252"/>
+</g>
 </svg>
-
