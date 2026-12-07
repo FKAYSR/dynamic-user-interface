@@ -14,7 +14,6 @@
   --colors-marked: hsl(196 100% 27%);
   --colors-text: var(--colors-neutral-950);
 
-  --colors-neutral-0: hsl(0 0% 100%);
   --colors-neutral-50: hsl(0 0% 98%);
   --colors-neutral-100: hsl(0 0% 96%);
   --colors-neutral-200: hsl(0 0% 90%);
@@ -38,10 +37,8 @@
   --colors-sticky-notes-lavendel: hsl(254 100% 87%);
   --colors-sticky-notes-beige: hsl(41 50% 72%);
 
-  --icons-background: transparent;
+  --icons-background: var(--colors-neutral-200);
   --icons-stroke-color: var(--colors-neutral-800);
-  --icons-color-neutral-800-filter: brightness(0) saturate(100%) invert(15%);
-  --icons-color-neutral-400-filter: brightness(0) saturate(100%) invert(63%);
 
   --s-border-radius: 1rem;
   --full-circle: 62.5rem;

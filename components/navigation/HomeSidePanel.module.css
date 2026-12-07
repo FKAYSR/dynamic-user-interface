@@ -10,7 +10,7 @@
   cursor: pointer;
 }
 
-.menuButton img {
+.menuButton :global(.uiIcon) {
   width: 48px;
   height: 48px;
 }
@@ -76,8 +76,8 @@
   cursor: pointer;
 }
 
-.navItem img,
-.secondaryNav img {
+.navItem :global(.uiIcon),
+.secondaryNav :global(.uiIcon) {
   width: 22px;
   height: 22px;
 }
@@ -106,8 +106,8 @@
   color: var(--colors-neutral-400);
 }
 
-.unavailable img {
-  filter: var(--icons-color-neutral-400-filter);
+.unavailable :global(.uiIcon) {
+  --icons-stroke-color: var(--colors-neutral-400);
 }
 
 .section {

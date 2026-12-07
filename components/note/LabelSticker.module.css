@@ -32,26 +32,6 @@
   font-size: var(--typography-sizes-12px);
 }
 
-.icon {
-  width: 1.125rem;
-  height: 1.125rem;
-  flex: 0 0 auto;
-  background-color: var(--icons-stroke-color);
-  -webkit-mask-image: var(--icon-mask);
-  mask-image: var(--icon-mask);
-  -webkit-mask-position: center;
-  mask-position: center;
-  -webkit-mask-repeat: no-repeat;
-  mask-repeat: no-repeat;
-  -webkit-mask-size: contain;
-  mask-size: contain;
-}
-
-.small .icon {
-  width: 0.875rem;
-  height: 0.875rem;
-}
-
 .name {
   min-width: 0;
   overflow: hidden;

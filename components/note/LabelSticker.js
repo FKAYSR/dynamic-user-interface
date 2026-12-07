@@ -1,5 +1,6 @@
 import { useId } from "react";
 import styles from "./LabelSticker.module.css";
+import Icon from "@/components/icon/Icon";
 
 const STICKER_SPREAD = 5;
 const STICKER_CORNER_ROUNDING = 4;
@@ -55,7 +56,7 @@ export default function LabelSticker({
             <feComponentTransfer in="roundedShape" result="stickerShape">
               <feFuncA type="discrete" tableValues="0 1" />
             </feComponentTransfer>
-            <feFlood floodColor="var(--colors-neutral-0)" result="white" />
+            <feFlood floodColor="var(--icons-background)" result="white" />
             <feComposite
               in="white"
               in2="stickerShape"
@@ -87,10 +88,10 @@ export default function LabelSticker({
         </defs>
       </svg>
       {icon && (
-        <span
-          aria-hidden="true"
-          className={styles.icon}
-          style={{ "--icon-mask": `url("${icon}")` }}
+        <Icon
+          src={icon}
+          width={size === "small" ? 14 : 18}
+          height={size === "small" ? 14 : 18}
         />
       )}
       <span className={styles.name}>{name}</span>

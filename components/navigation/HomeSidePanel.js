@@ -8,8 +8,8 @@ import LabelSticker from "@/components/note/LabelSticker";
 import styles from "./HomeSidePanel.module.css";
 import { iconPath } from "@/lib/iconPath";
 import { getBoardHref, sortBoardsByLastAccessed } from "./boardUtils";
-import Image from "next/image";
 import Link from "next/link";
+import Icon from "@/components/icon/Icon";
 
 // Holder tastaturfokus inde i en åben dialog, indtil brugeren lukker den.
 function keepTabFocusInside(event, container) {
@@ -312,7 +312,7 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
         aria-haspopup="dialog"
         onClick={() => setOpen(true)}
       >
-        <Image src={iconPath("burger-menu.svg")} alt="" width={48} height={48} />
+        <Icon src={iconPath("burger-menu.svg")} width={48} height={48} />
       </button>
 
       {open && (
@@ -341,7 +341,7 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
                 aria-current={navigationKey === "home" ? "page" : undefined}
                 onClick={() => setOpen(false)}
               >
-                <Image src={iconPath("light-bulb.svg")} alt="" width={24} height={24} />
+                <Icon src={iconPath("light-bulb.svg")} width={24} height={24} />
                 <span>Noter</span>
               </Link>
               <Link
@@ -349,7 +349,7 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
                 href="/404"
                 onClick={() => setOpen(false)}
               >
-                <Image src={iconPath("bell.svg")} alt="" width={24} height={24} />
+                <Icon src={iconPath("bell.svg")} width={24} height={24} />
                 <span>Påmindelser</span>
               </Link>
             </nav>
@@ -372,9 +372,8 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
                 aria-expanded={createLabelOpen}
                 onClick={() => setCreateLabelOpen(true)}
               >
-                <Image
+                <Icon
                   src={iconPath("plus.svg")}
-                  alt=""
                   width={48}
                   height={48}
                   className={styles.createIcon}
@@ -422,9 +421,8 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
                   aria-expanded={createBoardOpen}
                   onClick={() => setCreateBoardOpen(true)}
                 >
-                  <Image
+                  <Icon
                     src={iconPath("plus.svg")}
-                    alt=""
                     width={48}
                     height={48}
                     className={styles.createIcon}
@@ -456,7 +454,7 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
                 aria-current={navigationKey === "archive" ? "page" : undefined}
                 onClick={() => setOpen(false)}
               >
-                <Image src={iconPath("archive.svg")} alt="" width={24} height={24} />
+                <Icon src={iconPath("archive.svg")} width={24} height={24} />
                 <span>Arkiv</span>
               </Link>
               <Link
@@ -465,7 +463,7 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
                 aria-current={navigationKey === "trash" ? "page" : undefined}
                 onClick={() => setOpen(false)}
               >
-                <Image src={iconPath("bin.svg")} alt="" width={24} height={24} />
+                <Icon src={iconPath("bin.svg")} width={24} height={24} />
                 <span>Papirkurv</span>
               </Link>
               <Link
@@ -473,7 +471,7 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
                 href="/404"
                 onClick={() => setOpen(false)}
               >
-                <Image src={iconPath("settings.svg")} alt="" width={24} height={24} />
+                <Icon src={iconPath("settings.svg")} width={24} height={24} />
                 <span>Indstillinger</span>
               </Link>
               <Link
@@ -481,7 +479,7 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
                 href="/404"
                 onClick={() => setOpen(false)}
               >
-                <Image src={iconPath("question.svg")} alt="" width={24} height={24} />
+                <Icon src={iconPath("question.svg")} width={24} height={24} />
                 <span>Hjælp & feedback</span>
               </Link>
             </nav>

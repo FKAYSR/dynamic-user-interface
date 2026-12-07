@@ -57,7 +57,7 @@
   background: color-mix(in srgb, var(--colors-neutral-200) 70%, transparent);
 }
 
-.typeTool img {
+.typeTool :global(.uiIcon) {
   display: block;
   width: 48px;
   height: 48px;
@@ -67,11 +67,11 @@
   z-index: 2;
 }
 
-.typeTool img.boldIcon {
+.typeTool :global(.uiIcon).boldIcon {
   transform: scale(0.58, 0.42);
 }
 
-.typeTool img.closeIcon {
+.typeTool :global(.uiIcon).closeIcon {
   transform: scale(0.47);
 }
 
@@ -118,11 +118,11 @@
   cursor: default;
 }
 
-.itemRow:disabled img {
-  filter: var(--icons-color-neutral-400-filter);
+.itemRow:disabled :global(.uiIcon) {
+  --icons-stroke-color: var(--colors-neutral-400);
 }
 
-.itemRow img {
+.itemRow :global(.uiIcon) {
   display: block;
   width: var(--icons-dimensions);
   height: var(--icons-dimensions);
@@ -190,7 +190,7 @@
   cursor: pointer;
 }
 
-.fullScreenBack img {
+.fullScreenBack :global(.uiIcon) {
   width: 48px;
   height: 48px;
 }
@@ -235,7 +235,7 @@
   line-height: 1;
 }
 
-.fullScreenSubmit img {
+.fullScreenSubmit :global(.uiIcon) {
   width: 32px;
   height: 32px;
 }
@@ -252,7 +252,7 @@
   cursor: pointer;
 }
 
-.fullScreenEditIcon img {
+.fullScreenEditIcon :global(.uiIcon) {
   width: 24px;
   height: 24px;
 }
@@ -271,7 +271,7 @@
   font: var(--typography-weight-regular) var(--typography-sizes-16px)/24px var(--typography-font-family-tekst);
 }
 
-.fullScreenLabelRow > img {
+.fullScreenLabelRow > :global(.uiIcon) {
   width: 32px;
   height: 32px;
 }
@@ -291,7 +291,7 @@
   cursor: pointer;
 }
 
-.fullScreenLabelRow button img {
+.fullScreenLabelRow button :global(.uiIcon) {
   width: 24px;
   height: 24px;
 }
@@ -310,9 +310,9 @@
   cursor: pointer;
 }
 
-.fullScreenLabelRow .inlineEditIcon img,
-.fullScreenLabelRow .inlineDeleteButton img,
-.fullScreenLabelRow .inlineSaveButton img {
+.fullScreenLabelRow .inlineEditIcon :global(.uiIcon),
+.fullScreenLabelRow .inlineDeleteButton :global(.uiIcon),
+.fullScreenLabelRow .inlineSaveButton :global(.uiIcon) {
   width: 24px;
   height: 24px;
 }
@@ -323,10 +323,6 @@
 
 .fullScreenLabelRow .inlineSaveButton {
   margin-left: -8px;
-}
-
-.inlineDeleteButton img {
-  filter: none;
 }
 
 .inlineEditInput {
@@ -391,7 +387,7 @@
   height: 48px;
 }
 
-.labelIconButton img {
+.labelIconButton :global(.uiIcon) {
   width: 20px;
   height: 20px;
 }
@@ -524,7 +520,7 @@
   background: var(--colors-neutral-200);
 }
 
-.iconCategory img {
+.iconCategory :global(.uiIcon) {
   width: 24px;
   height: 24px;
 }
@@ -550,7 +546,7 @@
   cursor: pointer;
 }
 
-.labelOption > img {
+.labelOption > :global(.uiIcon) {
   width: 20px;
   height: 20px;
 }
@@ -583,7 +579,7 @@
   border: 2px solid var(--icons-stroke-color);
 }
 
-.labelCheckbox img {
+.labelCheckbox :global(.uiIcon) {
   width: 32px;
   height: 32px;
   display: block;
@@ -607,7 +603,7 @@
   font: var(--typography-weight-regular) var(--typography-sizes-14px)/20px var(--typography-font-family-tekst);
 }
 
-.labelCreate img {
+.labelCreate :global(.uiIcon) {
   width: 20px;
   height: 20px;
 }

@@ -30,13 +30,13 @@
   background: var(--item-color, color-mix(in srgb, var(--colors-neutral-200) 70%, transparent));
 }
 
-.iconCircle img {
+.iconCircle :global(.uiIcon) {
   display: block;
   width: 24px;
   height: 24px;
 }
 
-.iconCircle img.textIcon {
+.iconCircle :global(.uiIcon).textIcon {
   width: 48px;
   height: 48px;
 }

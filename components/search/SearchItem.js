@@ -1,6 +1,6 @@
 import styles from "./SearchItem.module.css";
-import Image from "next/image";
 import LabelSticker from "@/components/note/LabelSticker";
+import Icon from "@/components/icon/Icon";
 
 // Viser et klikbart filterforslag med et beskrivende navn for skærmlæsere.
 export default function SearchItem({
@@ -25,10 +25,9 @@ export default function SearchItem({
         <>
           <span className={styles.iconCircle} style={color ? { "--item-color": color } : undefined}>
             {iconElement ?? (
-              <Image
+              <Icon
                 className={title === "Tekst" ? styles.textIcon : undefined}
                 src={icon}
-                alt=""
                 width={24}
                 height={24}
               />

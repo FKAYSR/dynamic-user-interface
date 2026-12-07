@@ -24,7 +24,7 @@
 }
 
 .sortIcon {
-  filter: var(--icons-color-neutral-400-filter);
+  --icons-stroke-color: var(--colors-neutral-400);
 }
 
 .touchArea {

@@ -3,7 +3,7 @@
 import styles from "./ToolPanel.module.css";
 import RippleEffect, { useRipple } from "./RippleEffect";
 import { iconPath } from "@/lib/iconPath";
-import Image from "next/image";
+import Icon from "@/components/icon/Icon";
 
 // Viser én knap i et værktøjspanel med ikon, tekst og trykanimation.
 export default function PanelAction({ icon, label, onClick, disabled = false }) {
@@ -22,7 +22,7 @@ export default function PanelAction({ icon, label, onClick, disabled = false }) 
       }}
     >
       <RippleEffect ripple={ripple} onFinish={finishRipple} />
-      <Image src={iconPath(icon)} alt="" width={48} height={48} />
+      <Icon src={iconPath(icon)} width={48} height={48} />
       <span>{label}</span>
     </button>
   );

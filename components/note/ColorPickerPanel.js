@@ -1,7 +1,7 @@
 import styles from "./ToolPanel.module.css";
 import { iconPath } from "@/lib/iconPath";
 import noteColors from "./noteColors";
-import Image from "next/image";
+import Icon from "@/components/icon/Icon";
 
 // Viser farver, så brugeren kan ændre notens baggrund.
 export default function ColorPickerPanel({ selectedColor, onSelectColor }) {
@@ -24,7 +24,7 @@ export default function ColorPickerPanel({ selectedColor, onSelectColor }) {
               style={{ backgroundColor: color.value }}
               onClick={() => onSelectColor(color.value)}
             >
-              {selected && <Image className={styles.selectedMark} src={iconPath("color-selected.svg")} alt="" width={20} height={20} />}
+              {selected && <Icon className={styles.selectedMark} src={iconPath("color-selected.svg")} width={20} height={20} />}
             </button>
           );
         })}

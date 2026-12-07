@@ -111,7 +111,7 @@
   background: var(--swatch-color);
 }
 
-.colorSwatch img {
+.colorSwatch :global(.uiIcon) {
   display: block;
   width: 24px;
   height: 24px;
