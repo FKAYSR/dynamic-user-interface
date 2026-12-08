@@ -2,7 +2,6 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import noteColors from "@/components/note/noteColors";
 import LabelPanel from "@/components/note/LabelPanel";
 import LabelSticker from "@/components/note/LabelSticker";
 import styles from "./HomeSidePanel.module.css";
@@ -183,22 +182,11 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
   const panelRef = useRef(null);
   const createLabelButtonRef = useRef(null);
   const createBoardButtonRef = useRef(null);
-  const boardDialogRef = useRef(null);
-  const boardNameFieldRef = useRef(null);
-  const colorPickerButtonRef = useRef(null);
-  const colorPanelRef = useRef(null);
   const [open, setOpen] = useState(false);
   const [initialLabels, setInitialLabels] = useState(labels);
   const [createLabelOpen, setCreateLabelOpen] = useState(false);
   const [createBoardOpen, setCreateBoardOpen] = useState(false);
   const [boards, setBoards] = useState(initialBoards);
-  const [name, setName] = useState("");
-  const [selectedColor, setSelectedColor] = useState(
-    noteColors.find((color) => color.id === "peach") ?? noteColors[0],
-  );
-  const [colorPanelOpen, setColorPanelOpen] = useState(false);
-  const [saving, setSaving] = useState(false);
-  const [error, setError] = useState("");
 
   useEffect(() => {
     if (!open) return;
@@ -216,88 +204,28 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
     // Lukker det øverste åbne vindue eller holder fokus i sidemenuen.
     function handleMenuKeys(event) {
       if (event.key === "Escape") {
-        if (colorPanelOpen) setColorPanelOpen(false);
-        else if (createLabelOpen) setCreateLabelOpen(false);
+        if (createLabelOpen) setCreateLabelOpen(false);
         else if (createBoardOpen) setCreateBoardOpen(false);
         else setOpen(false);
         return;
       }
 
-      if (!createLabelOpen && !createBoardOpen && !colorPanelOpen) {
+      if (!createLabelOpen && !createBoardOpen) {
         keepTabFocusInside(event, panelRef.current);
       }
     }
 
     document.addEventListener("keydown", handleMenuKeys);
     return () => document.removeEventListener("keydown", handleMenuKeys);
-  }, [open, colorPanelOpen, createLabelOpen, createBoardOpen]);
+  }, [open, createLabelOpen, createBoardOpen]);
 
   useEffect(() => {
-    if (createBoardOpen) {
-      boardNameFieldRef.current?.focus();
-    } else {
-      createBoardButtonRef.current?.focus();
-    }
+    if (!createBoardOpen) createBoardButtonRef.current?.focus();
   }, [createBoardOpen]);
 
   useEffect(() => {
     if (!createLabelOpen) createLabelButtonRef.current?.focus();
   }, [createLabelOpen]);
-
-  useEffect(() => {
-    if (colorPanelOpen) {
-      colorPanelRef.current?.querySelector("button")?.focus();
-    } else if (open) {
-      colorPickerButtonRef.current?.focus();
-    }
-  }, [colorPanelOpen, open]);
-
-  // Holder tastaturfokus i den dialog, der er åben oven på navigationen.
-  function handleDialogKeyDown(event) {
-    const container = colorPanelOpen ? colorPanelRef.current : boardDialogRef.current;
-    keepTabFocusInside(event, container);
-  }
-
-  // Opretter en tavle og viser en fejl i formularen, hvis serveren ikke lykkes.
-  async function createBoard(event) {
-    event.preventDefault();
-    const boardName = name.trim();
-    if (!boardName) {
-      setError("Skriv et navn til tavlen.");
-      boardNameFieldRef.current?.focus();
-      return;
-    }
-
-    setSaving(true);
-    setError("");
-
-    try {
-      const response = await fetch("/api/boards", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name: boardName, color: selectedColor.id }),
-      });
-
-      if (!response.ok) {
-        setError("Tavlen kunne ikke oprettes.");
-        return;
-      }
-
-      const { board } = await response.json();
-      if (!board) {
-        throw new Error("Serveren returnerede ikke den nye tavle.");
-      }
-      setBoards((current) => [board, ...current]);
-      setName("");
-      setCreateBoardOpen(false);
-      setColorPanelOpen(false);
-    } catch (requestError) {
-      console.error("Tavlen kunne ikke oprettes:", requestError);
-      setError("Tavlen kunne ikke oprettes. Kontrollér forbindelsen, og prøv igen.");
-    } finally {
-      setSaving(false);
-    }
-  }
 
   return (
     <>
@@ -327,7 +255,7 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
             id={panelId}
             className={styles.panel}
             ref={panelRef}
-            inert={createBoardOpen || createLabelOpen || colorPanelOpen || undefined}
+            inert={createBoardOpen || createLabelOpen || undefined}
             role="dialog"
             aria-modal="true"
             aria-labelledby={`${panelId}-title`}
@@ -509,147 +437,12 @@ export default function HomeSidePanel({ boards: initialBoards, labels, navigatio
         />
       )}
 
-      {createBoardOpen && (
-        <div
-          className={styles.modalLayer}
-          role="presentation"
-          inert={colorPanelOpen || undefined}
-        >
-          <button
-            className={styles.modalBackdrop}
-            type="button"
-            aria-label="Luk oprettelsesvindue"
-            onClick={() => {
-              setColorPanelOpen(false);
-              setCreateBoardOpen(false);
-            }}
-          />
-          <form
-            className={styles.modal}
-            ref={boardDialogRef}
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="create-board-title"
-            aria-busy={saving}
-            onKeyDown={handleDialogKeyDown}
-            onSubmit={createBoard}
-          >
-            <h2 id="create-board-title">Opret ny Tavle</h2>
-
-            <label className={styles.nameField}>
-              <span>Tavle titel</span>
-              <small id="board-name-description">
-                Noter oprettet inde for en tavle vil automatisk få titlen som
-                kategori
-              </small>
-              <input
-                ref={boardNameFieldRef}
-                name="name"
-                type="text"
-                placeholder="Tavletitel"
-                value={name}
-                aria-invalid={error ? true : undefined}
-                aria-describedby={error
-                  ? "board-name-description board-create-error"
-                  : "board-name-description"}
-                onChange={(event) => setName(event.target.value)}
-                required
-              />
-            </label>
-
-            <div className={styles.colorChoice}>
-              <div>
-                <strong>Farve</strong>
-                <span>Farvetemaet for tavlen</span>
-              </div>
-              <button
-                className={styles.colorPicker}
-                type="button"
-                aria-label={`Vælg tavlefarve, ${selectedColor.name}`}
-                aria-expanded={colorPanelOpen}
-                aria-controls="board-color-panel"
-                aria-haspopup="dialog"
-                ref={colorPickerButtonRef}
-                onClick={() => setColorPanelOpen(true)}
-              >
-                <span
-                  className={styles.colorCircle}
-                  style={{ backgroundColor: selectedColor.value }}
-                />
-                <small>{selectedColor.name}</small>
-              </button>
-            </div>
-
-            {error && (
-              <p id="board-create-error" className={styles.formError} role="alert">
-                {error}
-              </p>
-            )}
-
-            <div className={styles.modalActions}>
-              <button
-                className={styles.cancelButton}
-                type="button"
-                onClick={() => {
-                  setColorPanelOpen(false);
-                  setCreateBoardOpen(false);
-                }}
-              >
-                Annuller
-              </button>
-              <button
-                className={styles.createButtonPrimary}
-                type="submit"
-                disabled={saving}
-              >
-                {saving ? "Gemmer..." : "Gem"}
-              </button>
-            </div>
-          </form>
-        </div>
-      )}
-
-      {createBoardOpen && colorPanelOpen && (
-        <>
-          <button
-            className={styles.colorBackdrop}
-            type="button"
-            aria-label="Luk farvevalg"
-            onClick={() => setColorPanelOpen(false)}
-          />
-          <section
-            id="board-color-panel"
-            className={styles.colorPanel}
-            ref={colorPanelRef}
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="board-color-title"
-            onKeyDown={handleDialogKeyDown}
-          >
-            <h2 id="board-color-title">Vælg tavlefarve</h2>
-            <div className={styles.colorOptions}>
-              {noteColors.map((color) => (
-                <button
-                  type="button"
-                  key={color.id}
-                  aria-label={color.name}
-                  aria-pressed={selectedColor.id === color.id}
-                  className={styles.colorOption}
-                  style={{ backgroundColor: color.value }}
-                  onClick={() => {
-                    setSelectedColor(color);
-                    setColorPanelOpen(false);
-                  }}
-                >
-                  {selectedColor.id === color.id && (
-                    <span aria-hidden="true">✓</span>
-                  )}
-                </button>
-              ))}
-            </div>
-          </section>
-        </>
-      )}
+      <BoardCreateDialog
+        open={createBoardOpen}
+        onClose={() => setCreateBoardOpen(false)}
+        onCreated={(board) => setBoards((current) => [board, ...current])}
+        triggerRef={createBoardButtonRef}
+      />
     </>
   );
 }

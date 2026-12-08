@@ -4,6 +4,7 @@ import PanelAction from "./PanelAction";
 const actions = [
   { id: "delete", label: "Slet note", icon: "bin.svg" },
   { id: "label", label: "Tilføj etiket", icon: "tag.svg" },
+  { id: "board", label: "Tilføj tavle", icon: "organization/board-icon.svg" },
   { id: "paper", label: "Skift papir layout", icon: "layout/table-rows.svg" },
 ];
 
