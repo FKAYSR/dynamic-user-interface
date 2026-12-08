@@ -2,10 +2,9 @@ import { useId } from "react";
 import styles from "./LabelSticker.module.css";
 import Icon from "@/components/icon/Icon";
 
-const STICKER_SPREAD = 5;
-const STICKER_CORNER_ROUNDING = 4;
-const SHADOW_BLUR = 2;
-const SHADOW_OPACITY = 0.38;
+const STICKER_SPREAD = 2; // luft omkring tekst og ikon
+const STICKER_ROUNDING = 2; // hvor blød formen er
+const EDGE_WIDTH = 1; // den lyse kant
 
 export default function LabelSticker({
   name,
@@ -16,13 +15,15 @@ export default function LabelSticker({
   ariaLabel,
   wrap = false,
 }) {
-  const filterId = `label-sticker-shadow-${useId().replace(/:/g, "")}`;
+  const filterId = `label-sticker-${useId().replace(/:/g, "")}`;
   const stickerClassName = [
     styles.sticker,
     size === "small" && styles.small,
     wrap && styles.wrap,
     className,
-  ].filter(Boolean).join(" ");
+  ]
+    .filter(Boolean)
+    .join(" ");
 
   return (
     <span
@@ -31,67 +32,60 @@ export default function LabelSticker({
       aria-label={ariaLabel}
       style={{ filter: `url(#${filterId})` }}
     >
-      <svg aria-hidden="true" className={styles.filterDefinitions} focusable="false">
-        <defs>
-          <filter
-            id={filterId}
-            colorInterpolationFilters="sRGB"
-            primitiveUnits="userSpaceOnUse"
-            x="-100%"
-            y="-100%"
-            width="300%"
-            height="300%"
-          >
-            <feMorphology
-              in="SourceAlpha"
-              operator="dilate"
-              radius={STICKER_SPREAD}
-              result="expandedShape"
-            />
-            <feGaussianBlur
-              in="expandedShape"
-              stdDeviation={STICKER_CORNER_ROUNDING}
-              result="roundedShape"
-            />
-            <feComponentTransfer in="roundedShape" result="stickerShape">
-              <feFuncA type="discrete" tableValues="0 1" />
-            </feComponentTransfer>
-            <feFlood floodColor="var(--icons-background)" result="white" />
-            <feComposite
-              in="white"
-              in2="stickerShape"
-              operator="in"
-              result="sticker"
-            />
-            <feGaussianBlur
-              in="stickerShape"
-              stdDeviation={SHADOW_BLUR}
-              result="blurredShadow"
-            />
-            <feFlood
-              floodColor="#000000"
-              floodOpacity={SHADOW_OPACITY}
-              result="shadowColor"
-            />
-            <feComposite
-              in="shadowColor"
-              in2="blurredShadow"
-              operator="in"
-              result="shadow"
-            />
-            <feMerge>
-              <feMergeNode in="shadow" />
-              <feMergeNode in="sticker" />
-              <feMergeNode in="SourceGraphic" />
-            </feMerge>
-          </filter>
-        </defs>
+      <svg
+        aria-hidden="true"
+        className={styles.filterDefinitions}
+        focusable="false"
+      >
+        <filter
+          id={filterId}
+          colorInterpolationFilters="sRGB"
+          x="-50%"
+          y="-100%"
+          width="200%"
+          height="300%"
+        >
+          {/* Form der følger tekst og ikon */}
+          <feMorphology
+            in="SourceAlpha"
+            operator="dilate"
+            radius={STICKER_SPREAD}
+          />
+          <feGaussianBlur stdDeviation={STICKER_ROUNDING} />
+          <feComponentTransfer result="innerShape">
+            <feFuncA type="linear" slope="10" intercept="-3" />
+          </feComponentTransfer>
+
+          {/* Lys kant udenom */}
+          <feMorphology in="innerShape" operator="dilate" radius={EDGE_WIDTH} />
+          <feGaussianBlur stdDeviation="0.01" result="outerShape" />
+
+          <feFlood style={{ floodColor: "var(--sticker-edge, #ffffff)" }} />
+          <feComposite in2="outerShape" operator="in" result="edge" />
+
+          <feFlood style={{ floodColor: "var(--icons-background)" }} />
+          <feComposite in2="innerShape" operator="in" result="fill" />
+
+          {/* Skygge */}
+          <feGaussianBlur in="outerShape" stdDeviation="1" />
+          <feOffset dy="1.5" />
+          <feComponentTransfer result="shadow">
+            <feFuncA type="linear" slope="0.4" />
+          </feComponentTransfer>
+
+          <feMerge>
+            <feMergeNode in="shadow" />
+            <feMergeNode in="edge" />
+            <feMergeNode in="fill" />
+            <feMergeNode in="SourceGraphic" />
+          </feMerge>
+        </filter>
       </svg>
       {icon && (
         <Icon
           src={icon}
-          width={size === "small" ? 14 : 18}
-          height={size === "small" ? 14 : 18}
+          width={size === "small" ? 12 : 14}
+          height={size === "small" ? 12 : 14}
         />
       )}
       <span className={styles.name}>{name}</span>

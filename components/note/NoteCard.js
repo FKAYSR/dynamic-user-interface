@@ -33,7 +33,7 @@ export default function NoteCard({
   const CardElement = interactive ? Link : "article";
   const preview = content.slice(0, 100).trim();
   const labels = note.labels ?? [];
-  const visibleLabels = labels.slice(0, 3);
+  const visibleLabels = labels.slice(0, 1);
   const hiddenLabels = labels.slice(visibleLabels.length);
   const labelsDescription = labels.length
     ? `, etiketter: ${labels.map((label) => label.name).join(", ")}`

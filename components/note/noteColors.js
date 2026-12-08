@@ -1,5 +1,5 @@
 const noteColors = [
-  { id: "standard", name: "Standard", value: "var(--colors-sticky-notes-standard)", icon: "droplet.svg" },
+  { id: "standard", name: "Standard", value: "var(--colors-sticky-notes-standard)" },
   { id: "pink", name: "Lyserød", value: "var(--colors-sticky-notes-lyserød)" },
   { id: "peach", name: "Fersken", value: "var(--colors-sticky-notes-fersken)" },
   { id: "yellow", name: "Gul", value: "var(--colors-sticky-notes-gul)" },

@@ -112,6 +112,7 @@ const topActions = [
 ];
 
 const iconSizes = {
+  "arrow-left.svg": { width: 24, height: 24 },
   "pin.svg": { width: 48, height: 48 },
   "add-user.svg": { width: 48, height: 48 },
   "archive.svg": { width: 24, height: 24 },

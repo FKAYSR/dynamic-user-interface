@@ -2,15 +2,15 @@
   position: relative;
   display: inline-flex;
   min-width: 0;
-  max-width: 100%;
+  max-width: calc(100% - 0.5rem);
   align-items: center;
-  gap: 0;
-  overflow: visible;
-  padding: 0.1875rem 0.5rem;
+  gap: 0.125rem;
+  margin: 0.25rem; /* plads til kant og skygge */
+  padding: 0 0.125rem;
   color: var(--icons-stroke-color);
   font-family: var(--font-sticky-note-label), cursive;
   font-size: var(--typography-sizes-14px);
-  line-height: 1.1;
+  line-height: 1.25;
   white-space: nowrap;
 }
 
@@ -27,21 +27,31 @@
 }
 
 .small {
-  gap: 0;
-  padding: 0.0625rem 0.3125rem;
   font-size: var(--typography-sizes-12px);
 }
 
 .name {
-  min-width: 0;
-  overflow: hidden;
-  color: var(--icons-stroke-color);
   font-family: inherit;
+  min-width: 0;
+  padding: 0 0.125em 0.15em;
+  overflow: hidden;
   text-overflow: ellipsis;
+  /* Gør skriften tykkere. */
+  -webkit-text-stroke: 0.35px currentColor;
 }
 
 .wrap .name {
   overflow: visible;
   overflow-wrap: anywhere;
-  text-overflow: clip;
+}
+
+.list {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-width: 0;
+}
+
+.more {
+  flex-shrink: 0;
 }
