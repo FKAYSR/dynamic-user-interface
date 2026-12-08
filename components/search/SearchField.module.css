@@ -17,7 +17,7 @@
   height: 48px;
 }
 
-.backButton img {
+.backButton :global(.uiIcon) {
   display: block;
 }
 

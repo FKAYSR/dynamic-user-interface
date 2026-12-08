@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import Image from "next/image";
 import styles from "./page.module.css";
 import Link from "next/link";
+import Icon from "@/components/icon/Icon";
 import TypographyPanel from "../../components/note/TypographyPanel";
 import NoteAddItemsPanel from "../../components/note/NoteAddItemsPanel";
 import ColorPickerPanel from "../../components/note/ColorPickerPanel";
@@ -112,10 +113,11 @@ const topActions = [
 ];
 
 const iconSizes = {
-  "pin.svg": { width: 13, height: 18 },
-  "add-user.svg": { width: 18, height: 18 },
+  "arrow-left.svg": { width: 24, height: 24 },
+  "pin.svg": { width: 48, height: 48 },
+  "add-user.svg": { width: 48, height: 48 },
   "archive.svg": { width: 24, height: 24 },
-  "more-vert.svg": { width: 48, height: 48 },
+  "more-vert.svg": { width: 24, height: 24 },
   "add-item.svg": { width: 48, height: 48 },
   "palette.svg": { width: 48, height: 48 },
   "A.svg": { width: 48, height: 48 },
@@ -158,12 +160,10 @@ function IconControl({
       aria-expanded={expanded}
     >
       <RippleEffect ripple={ripple} onFinish={finishRipple} />
-      <Image
+      <Icon
         src={iconPath(icon)}
-        alt=""
         width={iconSizes[icon]?.width ?? 48}
         height={iconSizes[icon]?.height ?? 48}
-        sizes="48px"
       />
     </Control>
   );
@@ -865,12 +865,10 @@ export default function NotePage({ initialNote = null, returnToHome = false }) {
             </>
           )}
           <div className={styles.trashCan} aria-hidden="true">
-            <Image
+            <Icon
               src={iconPath(binHalfFull ? "bin-half-full.svg" : "bin.svg")}
-              alt=""
               width={512}
               height={512}
-              sizes="512px"
             />
           </div>
         </div>

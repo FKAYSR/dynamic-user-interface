@@ -37,10 +37,8 @@
   --colors-sticky-notes-lavendel: hsl(254 100% 87%);
   --colors-sticky-notes-beige: hsl(41 50% 72%);
 
-  --icons-background: transparent;
+  --icons-background: var(--colors-neutral-200);
   --icons-stroke-color: var(--colors-neutral-800);
-  --icons-color-neutral-800-filter: brightness(0) saturate(100%) invert(15%);
-  --icons-color-neutral-400-filter: brightness(0) saturate(100%) invert(63%);
 
   --s-border-radius: 1rem;
   --full-circle: 62.5rem;

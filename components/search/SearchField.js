@@ -1,7 +1,7 @@
 import Link from "next/link";
-import Image from "next/image";
 import { iconPath } from "@/lib/iconPath";
 import styles from "./SearchField.module.css";
+import Icon from "@/components/icon/Icon";
 
 // Viser et søgefelt med tilbage-link og sender formularen videre til søgeren.
 export default function SearchField({
@@ -21,7 +21,7 @@ export default function SearchField({
       }}
     >
       <Link className={styles.backButton} href={backHref} aria-label="Tilbage">
-        <Image src={iconPath("arrow-left.svg")} alt="" width={24} height={24} />
+        <Icon src={iconPath("arrow-left.svg")} width={24} height={24} />
       </Link>
       <input
         className={styles.input}

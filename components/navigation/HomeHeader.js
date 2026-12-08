@@ -1,8 +1,8 @@
-import Image from "next/image";
 import Searchbar from "@/components/note/Searchbar";
 import HomeSidePanel from "./HomeSidePanel";
 import styles from "./HomeHeader.module.css";
 import { iconPath } from "@/lib/iconPath";
+import Icon from "@/components/icon/Icon";
 
 // Samler sidemenuen med søgning eller overskriften for den aktuelle visning.
 export default function HomeHeader({ boards, labels, navigationKey, title, titleIcon }) {
@@ -17,10 +17,9 @@ export default function HomeHeader({ boards, labels, navigationKey, title, title
       {title ? (
         <h1 className={styles.pageTitle}>
           {titleIcon && (
-            <Image
+            <Icon
               className={styles.pageTitleIcon}
               src={iconPath(titleIcon)}
-              alt=""
               width={24}
               height={24}
             />
@@ -30,10 +29,9 @@ export default function HomeHeader({ boards, labels, navigationKey, title, title
       ) : (
         <>
           <Searchbar />
-          <Image
+          <Icon
             className={styles.sortIcon}
             src={iconPath("sort.svg")}
-            alt=""
             width={48}
             height={48}
           />

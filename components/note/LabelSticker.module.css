@@ -1,0 +1,57 @@
+.sticker {
+  position: relative;
+  display: inline-flex;
+  min-width: 0;
+  max-width: calc(100% - 0.5rem);
+  align-items: center;
+  gap: 0.125rem;
+  margin: 0.25rem; /* plads til kant og skygge */
+  padding: 0 0.125rem;
+  color: var(--icons-stroke-color);
+  font-family: var(--font-sticky-note-label), cursive;
+  font-size: var(--typography-sizes-14px);
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.filterDefinitions {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.wrap {
+  white-space: normal;
+}
+
+.small {
+  font-size: var(--typography-sizes-12px);
+}
+
+.name {
+  font-family: inherit;
+  min-width: 0;
+  padding: 0 0.125em 0.15em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  /* Gør skriften tykkere. */
+  -webkit-text-stroke: 0.35px currentColor;
+}
+
+.wrap .name {
+  overflow: visible;
+  overflow-wrap: anywhere;
+}
+
+.list {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-width: 0;
+}
+
+.more {
+  flex-shrink: 0;
+}

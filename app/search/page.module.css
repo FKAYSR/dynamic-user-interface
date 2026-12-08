@@ -62,6 +62,13 @@
   scrollbar-width: none;
 }
 
+.labelItemRow {
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 16px;
+  overflow: visible;
+}
+
 .itemRow::-webkit-scrollbar,
 .colorRow::-webkit-scrollbar {
   display: none;
@@ -104,7 +111,7 @@
   background: var(--swatch-color);
 }
 
-.colorSwatch img {
+.colorSwatch :global(.uiIcon) {
   display: block;
   width: 24px;
   height: 24px;
