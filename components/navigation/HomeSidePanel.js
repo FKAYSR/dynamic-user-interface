@@ -4,6 +4,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import LabelPanel from "@/components/note/LabelPanel";
 import LabelSticker from "@/components/note/LabelSticker";
+import BoardCreateDialog from "./BoardCreateDialog";
 import styles from "./HomeSidePanel.module.css";
 import { iconPath } from "@/lib/iconPath";
 import { getBoardHref, sortBoardsByLastAccessed } from "./boardUtils";
